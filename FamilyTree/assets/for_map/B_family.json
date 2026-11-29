@@ -129,6 +129,36 @@
           "longitude": 13.716267659497934
         }
       ],
+      "motherId": "LHDK-N5Y",
+      "fatherId": "2WNL-S2S"
+    },
+    {
+      "id": "2WNL-S2S",
+      "name": "Mårten Gertsson",
+      "birthYear": 1772,
+      "deathYear": 1832,
+        "locations": [
+        {
+          "place": "Skårby, Skåne, Sverige",
+          "latitude": 55.487610354146774, 
+          "longitude": 13.713558935252175
+        }
+      ],
+      "motherId": null,
+      "fatherId": null
+    },
+    {
+      "id": "LHDK-N5Y",
+      "name": "Bengta Nilsdotter",
+      "birthYear": 1767,
+      "deathYear": 1824,
+        "locations": [
+        {
+          "place": "Skårby, Skåne, Sverige",
+          "latitude": 55.487610354146774, 
+          "longitude": 13.713558935252175
+        }
+      ],
       "motherId": null,
       "fatherId": null
     },
@@ -147,6 +177,43 @@
           "place": "(Fattighuset,?) Balkåkra, Sverige",
           "latitude": 55.44736268445586, 
           "longitude": 13.716267659497934
+        }
+      ],
+      "motherId": "MM15-HSX",
+      "fatherId": "PJ4T-9RK"
+    },
+    {
+      "id": "PJ4T-9RK",
+      "name": "Nils Jönsson",
+      "birthYear": 1772,
+      "deathYear": 1838,
+        "locations": [
+        {
+          "place": "Hunnestad, Skårby, Skåne, Sverige",
+          "latitude": 55.47588924054356, 
+          "longitude": 13.721111719784352
+        }
+      ],
+      "motherId": null,
+      "motherStatus":"unknown",
+      "fatherId": null,
+      "fatherStatus":"unknown"
+    },
+    {
+      "id": "MM15-HSX",
+      "name": "Ingar Andersdotter",
+      "birthYear": 1781,
+      "deathYear": 1840,
+        "locations": [
+        {
+          "place": "Skårby, Skåne, Sverige",
+          "latitude": 55.487610354146774, 
+          "longitude": 13.713558935252175
+        },
+        {
+          "place": "Hunnestad, Skårby, Skåne, Sverige",
+          "latitude": 55.47588924054356, 
+          "longitude": 13.721111719784352
         }
       ],
       "motherId": null,
@@ -180,10 +247,8 @@
         "locations": [
         {
           "place": "Hurva",
-          "latitude": 59.8586,
-          "longitude": 17.6389,
-          "fromYear": 1900,
-          "toYear": 1925
+          "latitude": 55.79611814456245, 
+          "longitude": 13.439200130341383
         },
         {
           "place": "Gudmundtorp, Skåne",
@@ -211,6 +276,38 @@
           "place": "Gudmundtorp, Skåne",
           "latitude": 55.81800510090301, 
           "longitude": 13.482772322480479
+        }
+      ],
+      "motherId": "KHWW-LVQ",
+      "fatherId": "G7MG-Z2N"
+    },
+    {
+      "id": "G7MG-Z2N",
+      "name": "Nils Nilsson",
+      "birthYear": 1782,
+      "deathYear": null,
+        "locations": [
+        {
+          "place": "Westerstad",
+          "latitude": 55.773447115947896,  
+          "longitude": 13.64006717038495
+        }
+      ],
+      "motherId": null,
+      "motherStatus":"unknown",
+      "fatherId": null,
+      "fatherStatus":"unknown"
+    },
+    {
+      "id": "KHWW-LVQ",
+      "name": "Beretha Nilsdotter",
+      "birthYear": 1783,
+      "deathYear": null,
+        "locations": [
+        {
+          "place": "Lilla Skeglinge, Skarhult, Skåne, Sverige",
+          "latitude": 55.79155767839368,  
+          "longitude": 13.322302617343844
         }
       ],
       "motherId": null,
@@ -268,6 +365,46 @@
           "longitude": 13.306
         }
       ],
+      "motherId": "K622-526",
+      "fatherId": "KLB1-VH4"
+    },
+    {
+      "id": "KLB1-VH4",
+      "name": "Håkan Nilsson",
+      "birthYear": 1764,
+      "deathYear": 1812,
+        "locations": [
+        {
+          "place": "Lindby, Svenstorp, Skurup, Skåne, Sverige",
+          "latitude": 55.44795989006557, 
+          "longitude": 13.498483596960527
+        },
+        {
+          "place": "Norra Åby, Södra Åby, Skåne, Sverige",
+          "latitude": 55.404, 
+          "longitude": 13.306
+        }
+      ],
+      "motherId": null,
+      "fatherId": null
+    },
+    {
+      "id": "K622-526",
+      "name": "Karna Nilsdotter",
+      "birthYear": 1756,
+      "deathYear": 1838,
+        "locations": [
+        {
+          "place": "Norra Åby, Södra Åby, Skåne, Sverige",
+          "latitude": 55.404, 
+          "longitude": 13.306
+        },
+        {
+          "place": "Örsjö,Skurup, Skåne, Sverige",
+          "latitude": 55.46687227931718, 
+          "longitude": 13.563705354200673
+        }
+      ],
       "motherId": null,
       "fatherId": null
     },
@@ -289,7 +426,9 @@
         }
       ],
       "motherId": null,
-      "fatherId": null
+      "motherStatus":"unknown",
+      "fatherId": null,
+      "fatherStatus":"unknown"
     },
     {
       "id": "PJ45-BWM",
@@ -406,6 +545,36 @@
           "longitude": 15.535482663350951
         }
       ],
+      "motherId": "MB66-JBN",
+      "fatherId": "94VH-DK9"
+    },
+    {
+      "id": "94VH-DK9",
+      "name": "Anders Hansson",
+      "birthYear": 1746,
+      "deathYear": 1827,
+        "locations": [
+        {
+          "place": "Fridlevstad, Blekinge, Sverige",
+          "latitude": 56.27361102689089, 
+          "longitude": 15.535482663350951
+        }
+      ],
+      "motherId": null,
+      "fatherId": null
+    },
+    {
+      "id": "MB66-JBN",
+      "name": "Maria Hansdotter",
+      "birthYear": 1751,
+      "deathYear": 1826,
+        "locations": [
+        {
+          "place": "Fridlevstad, Blekinge, Sverige",
+          "latitude": 56.27361102689089, 
+          "longitude": 15.535482663350951
+        }
+      ],
       "motherId": null,
       "fatherId": null
     },
@@ -416,7 +585,7 @@
       "deathYear": 1872,
         "locations": [
         {
-          "place": "Nafrajol, Fridlestadt, Blekinge",
+          "place": "Nävragöl, Fridlevstadt, Blekinge",
           "latitude": 56.27361102689089, 
           "longitude": 15.535482663350951
         },
@@ -424,6 +593,46 @@
           "place": "Allaboda, Fridlevstad, Blekinge, Sverige",
           "latitude": 56.34731228699567, 
           "longitude": 15.545064009039478
+        }
+      ],
+      "motherId": "K424-LLF",
+      "fatherId": "LHC1-CXX"
+    },
+    {
+      "id": "LHC1-CXX",
+      "name": "Ygge Jönsson",
+      "birthYear": 1767,
+      "deathYear": 1823,
+        "locations": [
+        {
+          "place": "Fridlevstad, Blekinge, Sverige",
+          "latitude": 56.27361102689089, 
+          "longitude": 15.535482663350951
+        },
+        {
+          "place": "Nävragöl, Fridlevstadt, Blekinge",
+          "latitude": 56.27361102689089, 
+          "longitude": 15.535482663350951
+        }
+      ],
+      "motherId": null,
+      "fatherId": null
+    },
+    {
+      "id": "K424-LLF",
+      "name": "Kerstin Larsdotter",
+      "birthYear": 1769,
+      "deathYear": 1840,
+        "locations": [
+        {
+          "place": "Fridlevstad, Blekinge, Sverige",
+          "latitude": 56.27361102689089, 
+          "longitude": 15.535482663350951
+        },
+        {
+          "place": "Nävragöl, Fridlevstadt, Blekinge",
+          "latitude": 56.27361102689089, 
+          "longitude": 15.535482663350951
         }
       ],
       "motherId": null,
@@ -498,12 +707,47 @@
           "longitude": 15.67688914706271
         }
       ],
+      "motherId": "LBNN-QVC",
+      "fatherId": "MPJV-5GH"
+    },
+    {
+      "id": "MPJV-5GH",
+      "name": "Sven Ingemarsson Härstad",
+      "birthYear": 1791,
+      "deathYear": 1857,
+        "locations": [
+        {
+          "place": "Nättraby, Blekinge, Sverige",
+          "latitude": 56.20119655731894, 
+          "longitude": 15.53651662843529
+        }
+      ],
+      "motherId": null,
+      "fatherId": null
+    },
+    {
+      "id": "LBNN-QVC",
+      "name": "Kerstin Månsdotter",
+      "birthYear": 1792,
+      "deathYear": 1846,
+        "locations": [
+        {
+          "place": "Ledja, Rödeby, Blekinge, Sverige",
+          "latitude": 56.41657456249491, 
+          "longitude": 15.66677644902811
+        },
+        {
+          "place": "Nättraby, Blekinge, Sverige",
+          "latitude": 56.20119655731894, 
+          "longitude": 15.53651662843529
+        }
+      ],
       "motherId": null,
       "fatherId": null
     },
     {
       "id": "9FQG-5P4",
-      "name": "Ingelöf Pettersdotter",
+      "name": "Ingelöf Petersdotter",
       "birthYear": 1818,
       "deathYear": 1893,
         "locations": [
@@ -514,6 +758,46 @@
         },
         {
           "place": "Augerum, Blekinge, Sverige",
+          "latitude": 56.216885293720296, 
+          "longitude": 15.67688914706271
+        }
+      ],
+      "motherId": "LTCN-GT5",
+      "fatherId": "G33V-RV5"
+    },
+    {
+      "id": "G33V-RV5",
+      "name": "Peter Svensson",
+      "birthYear": null,
+      "deathYear": null,
+        "locations": [
+        {
+          "place": "Buggamåla, Rödeby, Blekinge, Sverige",
+          "latitude": 56.37402,  
+          "longitude": 15.6460905
+        },
+        {
+          "place": "(Kråksmåla,) Augerum, Blekinge, Sverige",
+          "latitude": 56.216885293720296, 
+          "longitude": 15.67688914706271
+        }
+      ],
+      "motherId": null,
+      "fatherId": null
+    },
+    {
+      "id": "LTCN-GT5",
+      "name": "Ingrid Pehrsdotter",
+      "birthYear": 1785,
+      "deathYear": 1864,
+        "locations": [
+        {
+          "place": "Långemåla, Rödeby, Blekinge, Sverige",
+          "latitude": 56.38742081070642, 
+          "longitude": 15.686476469049548
+        },
+        {
+          "place": "(Kråksmåla Nr.8 ,) Augerum, Blekinge, Sverige",
           "latitude": 56.216885293720296, 
           "longitude": 15.67688914706271
         }
@@ -613,6 +897,46 @@
           "longitude": 14.32293368042315
         }
       ],
+      "motherId": "LXWF-DZ8",
+      "fatherId": "LXWF-D6N"
+    },
+    {
+      "id": "LXWF-D6N",
+      "name": "Pehr Olsson Gillström",
+      "birthYear": 1745,
+      "deathYear": 1789,
+        "locations": [
+        {
+          "place": "Gissleboda torp, Örkened",
+          "latitude": 56.398122977314564, 
+          "longitude": 14.32293368042315
+        },
+        {
+          "place": "Karlskrona, Blekinge, Sverige",
+          "latitude": 56.16121560080343, 
+          "longitude": 15.586579203375843
+        }
+      ],
+      "motherId": null,
+      "fatherId": null
+    },
+    {
+      "id": "LXWF-DZ8",
+      "name": "Truen Nilsdotter",
+      "birthYear": 1750,
+      "deathYear": 1828,
+        "locations": [
+        {
+          "place": "Gissleboda torp, Örkened",
+          "latitude": 56.38329209856429, 
+          "longitude": 14.316718776770985
+        },
+        {
+          "place": "Norra Esseboda (coord?), Örkened, Skåne, Sverige",
+          "latitude": 56.36837981824044, 
+          "longitude": 14.379381295888338
+        }
+      ],
       "motherId": null,
       "fatherId": null
     },
@@ -631,6 +955,41 @@
           "place": "Jämshög, Blekinge, Sverige",
           "latitude": 56.240356217587575, 
           "longitude": 14.530911607264942
+        }
+      ],
+      "motherId": "KJPN-MVJ",
+      "fatherId": "LZ8M-R23"
+    },
+    {
+      "id": "LZ8M-R23",
+      "name": "Per Johansson",
+      "birthYear": 1716,
+      "deathYear": 1794,
+        "locations": [
+        {
+          "place": "Hjärsås, Östra Göinge, Skåne, Sverige",
+          "latitude": 56.207230718262856, 
+          "longitude": 14.149942176062776
+        },
+        {
+          "place": "Kaffatorp, Oppmanna, Skåne Sverige",
+          "latitude": 56.19422, 
+          "longitude": 14.29392
+        }
+      ],
+      "motherId": null,
+      "fatherId": null
+    },
+    {
+      "id": "KJPN-MVJ",
+      "name": "Berta Erlandsdotter",
+      "birthYear": 1742,
+      "deathYear": 1800,
+        "locations": [
+        {
+          "place": "Brunstorp - Arkelstorp nr 4, Oppmanna, Skåne Sverige",
+          "latitude": 56.18750726626772, 
+          "longitude": 14.290915770296492
         }
       ],
       "motherId": null,
@@ -677,6 +1036,43 @@
       "birthYear": 1778,
       "deathYear": 1813,
         "locations": [
+        {
+          "place": "Emmislöv, Skåne, Sverige",
+          "latitude": 56.22335558488937,
+          "longitude": 14.107872603398336
+        }
+      ],
+      "motherId": "PX8H-6PL",
+      "fatherId": "27N8-9GB"
+    },
+    {
+      "id": "27N8-9GB",
+      "name": "Ola Olsson",
+      "birthYear": 1749,
+      "deathYear": 1799,
+        "locations": [
+        {
+          "place": "Emmislöv, Skåne, Sverige",
+          "latitude": 56.22335558488937,
+          "longitude": 14.107872603398336
+        }
+      ],
+      "motherId": null,
+      "motherStatus":"unknown",
+      "fatherId": null,
+      "fatherStatus":"unknown"
+    },
+    {
+      "id": "PX8H-6PL",
+      "name": "Lusse Nilsdotter",
+      "birthYear": 1756,
+      "deathYear": 1810,
+        "locations": [
+        {
+          "place": "Hillestorp, Knislinge, Kristianstad, Sverige",
+          "latitude": 56.184288, 
+          "longitude": 14.205065
+        },
         {
           "place": "Emmislöv, Skåne, Sverige",
           "latitude": 56.22335558488937,
@@ -763,6 +1159,41 @@
           "longitude": 14.69995065611212
         }
       ],
+      "motherId": "GWX5-R5X",
+      "fatherId": "MGQ5-9NR"
+    },
+    {
+      "id": "MGQ5-9NR",
+      "name": "Johannes Johan Jönsson",
+      "birthYear": 1746,
+      "deathYear": 1815,
+        "locations": [
+        {
+          "place": "Sunnerö, Kalvsvik,",
+          "latitude": 56.74377,  
+          "longitude": 14.721761
+        },
+        {
+          "place": "Hjortatorp, Kalvsvik, Kronoberg, Småland, Sverige",
+          "latitude": 56.73518685370961, 
+          "longitude": 14.67813963027413
+        }
+      ],
+      "motherId": null,
+      "fatherId": null
+    },
+    {
+      "id": "GWX5-R5X",
+      "name": "Gertrud Nilsdotter",
+      "birthYear": 1755,
+      "deathYear": 1825,
+        "locations": [
+        {
+          "place": "Hjortatorp, Kalvsvik, Kronoberg, Småland, Sverige",
+          "latitude": 56.73518685370961, 
+          "longitude": 14.67813963027413
+        }
+      ],
       "motherId": null,
       "fatherId": null
     },
@@ -770,7 +1201,7 @@
       "id": "GWX5-994",
       "name": "Cajsa Persdotter",
       "birthYear": 1798,
-      "deathYear": null,
+      "deathYear": 1867,
         "locations": [
         {
           "place": "Geboda Berg, Kronoberg, Småland, Sverige",
@@ -781,6 +1212,36 @@
           "place": "Kalvsvik, Kronoberg, Småland, Sverige",
           "latitude": 56.71665263337457, 
           "longitude": 14.69995065611212
+        }
+      ],
+      "motherId": "GWX5-65J",
+      "fatherId": "GWX5-2TK"
+    },
+    {
+      "id": "GWX5-2TK",
+      "name": "Per Johnasson",
+      "birthYear": 1777,
+      "deathYear": 1800,
+        "locations": [
+        {
+          "place": "Geboda Berg, Kronoberg, Småland, Sverige",
+          "latitude": 57.042862, 
+          "longitude": 14.654799
+        }
+      ],
+      "motherId": null,
+      "fatherId": null
+    },
+    {
+      "id": "GWX5-65J",
+      "name": "Ingrid Carlsdotter",
+      "birthYear": 1777,
+      "deathYear": 1837,
+        "locations": [
+        {
+          "place": "Skatelöv",
+          "latitude": 56.75569450169904, 
+          "longitude": 14.57933434815131
         }
       ],
       "motherId": null,
@@ -818,8 +1279,36 @@
           "longitude": 14.74453116675724
         }
       ],
+      "motherId": "PJZJ-LK5",
+      "fatherId": "PJZV-SNL"
+    },
+    {
+      "id": "PJZV-SNL",
+      "name": "Jacob Ericsson",
+      "birthYear": 1780,
+      "deathYear": null,
+        "locations": null,
       "motherId": null,
-      "fatherId": null
+      "motherStatus":"unknown",
+      "fatherId": null,
+      "fatherStatus":"unknown"
+    },
+    {
+      "id": "PJZJ-LK5",
+      "name": "Martha Olofsdotter",
+      "birthYear": 1777,
+      "deathYear": null,
+        "locations": [
+        {
+          "place": "Dänningelanda, Kronoberg, Sverige",
+          "latitude": 56.79641971056436, 
+          "longitude": 14.788973122793449
+        }
+      ],
+      "motherId": null,
+      "motherStatus":"unknown",
+      "fatherId": null,
+      "fatherStatus":"unknown"
     },
     {
       "id": "PJZV-9DG",
@@ -839,7 +1328,9 @@
         }
       ],
       "motherId": null,
-      "fatherId": null
+      "motherStatus":"unknown",
+      "fatherId": null,
+      "fatherStatus":"unknown"
     },
     {
       "id": "GMMB-Y68",
@@ -898,6 +1389,41 @@
           "longitude": 14.33923255793062
         }
       ],
+      "motherId": "KC3B-NMQ",
+      "fatherId": "LB9D-GCR"
+    },
+    {
+      "id": "LB9D-GCR",
+      "name": "Måns Persson",
+      "birthYear": 1745,
+      "deathYear": 1829,
+        "locations": [
+        {
+          "place": "Gylteboda, Virestad, Kronobergs län, Sverige",
+          "latitude": 56.603283,  
+          "longitude": 14.4075575
+        }
+      ],
+      "motherId": null,
+      "fatherId": null
+    },
+    {
+      "id": "KC3B-NMQ",
+      "name": "Kierstin Persdotter",
+      "birthYear": 1754,
+      "deathYear": 1838,
+        "locations": [
+        {
+          "place": "Brommeshult, Kronoberg, Sverige",
+          "latitude": 56.61468420610832, 
+          "longitude": 14.406006540396714
+        },
+        {
+          "place": "Horshult Södregård, Kronoberg, Sverige",
+          "latitude": 56.61557, 
+          "longitude": 14.366823
+        }
+      ],
       "motherId": null,
       "fatherId": null
     },
@@ -916,6 +1442,41 @@
           "place": "Virestad, Kronoberg, Småland",
           "latitude": 56.62565616376341, 
           "longitude": 14.33923255793062
+        }
+      ],
+      "motherId": "GHX4-2RX",
+      "fatherId": "LB9D-6P4"
+    },
+    {
+      "id": "LB9D-6P4",
+      "name": "Jon Persson",
+      "birthYear": 1759,
+      "deathYear": 1842,
+        "locations": [
+        {
+          "place": "Apelhult, Virestad, Kronoberg, Sverige",
+          "latitude": 56.57195, 
+          "longitude": 14.272806
+        },
+        {
+          "place": "Härlunda, Kronoberg, Sverige",
+          "latitude": 56.499813, 
+          "longitude": 14.520197
+        }
+      ],
+      "motherId": null,
+      "fatherId": null
+    },
+    {
+      "id": "GHX4-2RX",
+      "name": "Martha Johansdotter",
+      "birthYear": 1758,
+      "deathYear": 1802,
+        "locations": [
+        {
+          "place": "Häradsbäck, Härlunda, Kronoberg",
+          "latitude": 56.532288,
+          "longitude": 14.452223
         }
       ],
       "motherId": null,
@@ -938,48 +1499,42 @@
           "longitude": 14.327881
         }
       ],
-      "motherId": null,
-      "fatherId": null
+      "motherId": "PJN6-QRD",
+      "fatherId": "PJN6-XVL"
     },
     {
-      "id": "F",
-      "name": "exempel",
-      "birthYear": 1820,
-      "deathYear": 1873,
+      "id": "PJN6-XVL",
+      "name": "Pehr Jönsson",
+      "birthYear": 1791,
+      "deathYear": 1862,
         "locations": [
         {
-          "place": "Tås, Sverige",
-          "latitude": 56.306917550536205, 
-          "longitude": 13.08946826953288
-        },
-        {
-          "place": "Re, Sverige",
-          "latitude": 56.2500497478763, 
-          "longitude": 12.86662403703795
+          "place": "Virestad, Kronoberg, Småland",
+          "latitude": 56.62565616376341, 
+          "longitude": 14.33923255793062
         }
       ],
       "motherId": null,
-      "fatherId": null
+      "motherStatus":"unknown",
+      "fatherId": null,
+      "fatherStatus":"unknown"
     },
     {
-      "id": "F",
-      "name": "exempel",
-      "birthYear": 1820,
-      "deathYear": 1873,
+      "id": "PJN6-QRD",
+      "name": "Ingrid Bengtsdotter",
+      "birthYear": 1792,
+      "deathYear": 1866,
         "locations": [
-        {
-          "place": "Tås",
-          "latitude": 56.306917550536205, 
-          "longitude": 13.08946826953288
-        },
-        {
-          "place": "Re",
-          "latitude": 56.2500497478763, 
-          "longitude": 12.86662403703795
+         {
+          "place": "Virestad, Kronoberg, Småland",
+          "latitude": 56.62565616376341, 
+          "longitude": 14.33923255793062
         }
       ],
       "motherId": null,
-      "fatherId": null
+      "motherStatus":"unknown",
+      "fatherId": null,
+      "fatherStatus":"unknown"
     },
     {
       "id": "PZKY-PX1",
@@ -1081,7 +1636,9 @@
         }
       ],
       "motherId": null,
-      "fatherId": null
+      "motherStatus":"unknown",
+      "fatherId": null,
+      "fatherStatus":"unknown"
     },
     {
       "id": "PJZ4-9JB",
@@ -1102,7 +1659,9 @@
         }
       ],
       "motherId": null,
-      "fatherId": null
+      "motherStatus":"unknown",
+      "fatherId": null,
+      "fatherStatus":"unknown"
     },
     {
       "id": "LKFK-YYB",
@@ -1131,6 +1690,121 @@
           "longitude": 12.668611
         }
       ],
+      "motherId": "LKF6-8WR",
+      "fatherId": "LKXV-TZZ"
+    },
+    {
+      "id": "LKXV-TZZ",
+      "name": "Nils Andersson",
+      "birthYear": 1794,
+      "deathYear": 1875,
+        "locations": [
+        {
+          "place": "Barkåkra, Ängelholm, Sverige",
+          "latitude": 56.29468372782158, 
+          "longitude": 12.835342713448648
+        },
+        {
+          "place": "Ramsjö 3, Västra Karup, Skåne, Sverige",
+          "latitude": 56.395833, 
+          "longitude": 12.668611
+        }
+      ],
+      "motherId": "GMVK-7MZ",
+      "fatherId": "27FW-CRN"
+    },
+    {
+      "id": "27FW-CRN",
+      "name": "Anders Hansson",
+      "birthYear": 1762,
+      "deathYear": 1814,
+        "locations": [
+        {
+          "place": "Barkåkra, Ängelholm, Sverige",
+          "latitude": 56.29468372782158, 
+          "longitude": 12.835342713448648
+        },
+        {
+          "place": "(Valhall,Errarp, )Barkåkra, Ängelholm, Sverige",
+          "latitude": 56.29468372782158, 
+          "longitude": 12.835342713448648
+        }
+      ],
+      "motherId": null,
+      "fatherId": null
+    },
+    {
+      "id": "GMVK-7MZ",
+      "name": "Elna Nilsdotter",
+      "birthYear": 1758,
+      "deathYear": 1799,
+        "locations": [
+        {
+          "place": "Vejby, Barkåkra, Ängelholm, Sverige",
+          "latitude": 56.31670722963072, 
+          "longitude": 12.792709973330568
+        },
+        {
+          "place": "Barkåkra, Ängelholm, Sverige",
+          "latitude": 56.29468372782158, 
+          "longitude": 12.835342713448648
+        }
+      ],
+      "motherId": null,
+      "fatherId": null
+    },
+    {
+      "id": "LKF6-8WR",
+      "name": "Bengta Olsdotter",
+      "birthYear": 1795,
+      "deathYear": 1857,
+        "locations": [
+        {
+          "place": "Västra Karup, Skåne, Sverige",
+          "latitude": 56.41209395675938, 
+          "longitude": 12.74567076442228
+        },
+        {
+          "place": "Ramsjö 3, Västra Karup, Skåne, Sverige",
+          "latitude": 56.395833, 
+          "longitude": 12.668611
+        }
+      ],
+      "motherId": "PJJD-JM7",
+      "fatherId": "PJJD-TQJ"
+    },
+    {
+      "id": "PJJD-TQJ",
+      "name": "Ola Andersson",
+      "birthYear": 1763,
+      "deathYear": 1822,
+        "locations": [
+        {
+          "place": "Ramsjö, Västra Karup, Skåne, Sverige",
+          "latitude": 56.39649868813077, 
+          "longitude": 12.66887122091452
+        }
+      ],
+      "motherId": null,
+      "fatherId": null
+    },
+    {
+      "id": "PJJD-JM7",
+      "name": "Pernilla Bengtsdotter",
+      "birthYear": 1764,
+      "deathYear": 1827,
+        "locations": [
+        {
+          "place": "Mäsinge, Västra Karup, Skåne, Sverige",
+          "latitude": 56.4016, 
+          "longitude": 12.697222
+        },
+        {
+          "place": "Ramsjö, Västra Karup, Skåne, Sverige",
+          "latitude": 56.39649868813077, 
+          "longitude": 12.66887122091452
+        }
+      ],
       "motherId": null,
       "fatherId": null
     },
@@ -1149,6 +1823,76 @@
           "place": "Ramsjö 3, Västra Karup, Skåne, Sverige",
           "latitude": 56.395833, 
           "longitude": 12.668611
+        }
+      ],
+      "motherId": "P3SP-SS7",
+      "fatherId": "PJNX-3HQ"
+    },
+    {
+      "id": "PJNX-3HQ",
+      "name": "Nils Petersson",
+      "birthYear": 1807,
+      "deathYear": 1865,
+        "locations": [
+        {
+          "place": "Västra Karup, Skåne, Sverige",
+          "latitude": 56.41209395675938, 
+          "longitude": 12.74567076442228
+        }
+      ],
+      "motherId": "P3S4-KL7",
+      "fatherId": "K4XW-91X"
+    },
+    {
+      "id": "K4XW-91X",
+      "name": "Pehr Jönsson",
+      "birthYear": 1773,
+      "deathYear": 1825,
+        "locations": [
+        {
+          "place": "Vegalt 2, Västra Karup, Skåne, Sverige",
+          "latitude": 56.39691239907146, 
+          "longitude": 12.686920025891714
+        }
+      ],
+      "motherId": null,
+      "fatherId": null
+    },
+    {
+      "id": "P3S4-KL7",
+      "name": "Thora Svensdotter",
+      "birthYear": 1788,
+      "deathYear": 1884,
+        "locations": [
+        {
+          "place": "Ramsjö, Västra Karup, Skåne, Sverige",
+          "latitude": 56.39649868813077, 
+          "longitude": 12.66887122091452
+        },
+        {
+          "place": "Vegalt 2, Västra Karup, Skåne, Sverige",
+          "latitude": 56.39691239907146, 
+          "longitude": 12.686920025891714
+        }
+      ],
+      "motherId": null,
+      "fatherId": null
+    },
+    {
+      "id": "P3SP-SS7",
+      "name": "Kerstin Nilsdotter",
+      "birthYear": 1805,
+      "deathYear": 1870,
+        "locations": [
+        {
+          "place": "Ramsjö 1, Västra Karup, Skåne, Sverige",
+          "latitude": 56.395833, 
+          "longitude": 12.668611
+        },
+        {
+          "place": "Västra Karup, Skåne, Sverige",
+          "latitude": 56.41209395675938, 
+          "longitude": 12.74567076442228
         }
       ],
       "motherId": null,
@@ -1226,6 +1970,41 @@
           "longitude": 12.946276086575079
         }
       ],
+      "motherId": "27NG-3SV",
+      "fatherId": "GHM9-QWD"
+    },
+    {
+      "id": "GHM9-QWD",
+      "name": "Anders Christiansson",
+      "birthYear": 1796,
+      "deathYear": 1843,
+        "locations": [
+        {
+          "place": "Margretetorp, Ängelholm",
+          "latitude": 56.334924822204, 
+          "longitude": 12.892991204756262
+        },
+        {
+          "place": "Hjärnarp, Skåne, Sverige",
+          "latitude": 56.32315898733875, 
+          "longitude": 12.908377595099328
+        }
+      ],
+      "motherId": null,
+      "fatherId": null
+    },
+    {
+      "id": "27NG-3SV",
+      "name": "Ingar Nilsdotter",
+      "birthYear": 1801,
+      "deathYear": 1878,
+        "locations": [
+        {
+          "place": "Hjärnarp, Skåne, Sverige",
+          "latitude": 56.32315898733875, 
+          "longitude": 12.908377595099328
+        }
+      ],
       "motherId": null,
       "fatherId": null
     },
@@ -1246,8 +2025,40 @@
           "longitude": 12.946276086575079
         }
       ],
+      "motherId": "27N6-6V4",
+      "fatherId": "G415-V5N"
+    },
+    {
+      "id": "G415-V5N",
+      "name": "Jöns Larsson Patrik",
+      "birthYear": 1788,
+      "deathYear": 1844,
+        "locations": [
+        {
+          "place": "Hjärnarp, Skåne, Sverige",
+          "latitude": 56.32315898733875, 
+          "longitude": 12.908377595099328
+        }
+      ],
       "motherId": null,
       "fatherId": null
+    },
+    {
+      "id": "27N6-6V4",
+      "name": "Kjersti Påhlsdotter",
+      "birthYear":1801,
+      "deathYear": null,
+        "locations": [
+        {
+          "place": "Munka-Ljungby, Skåne, Sverige",
+          "latitude": 56.25747931709005, 
+          "longitude": 12.970186863699126
+        }
+      ],
+      "motherId": null,
+      "motherStatus": "unknown",
+      "fatherId": null,
+      "fatherStatus": "unknown"
     },
     {
       "id": "LY99-H8T",
@@ -1281,6 +2092,46 @@
           "longitude": 12.971184084316736
         }
       ],
+      "motherId": "9KB6-XMQ",
+      "fatherId": "PJN5-LB4"
+    },
+    {
+      "id": "PJN5-LB4",
+      "name": "Bengt Nilsson",
+      "birthYear": 1774,
+      "deathYear": 1832,
+        "locations": [
+        {
+          "place": "Gråmanstorp, Skåne, Sverige",
+          "latitude": 56.14952131683811, 
+          "longitude": 13.101494738351452
+        },
+        {
+          "place": "Östra Ljungby, Skåne, Sverige",
+          "latitude": 56.189645079931836, 
+          "longitude": 13.062773210456651
+        }
+      ],
+      "motherId": null,
+      "fatherId": null
+    },
+    {
+      "id": "9KB6-XMQ",
+      "name": "Elna Svensdotter",
+      "birthYear": 1785,
+      "deathYear": 1837,
+        "locations": [
+        {
+          "place": "Bläsinge, Östra Ljungby, Skåne, Sverige",
+          "latitude": 56.18413965402908, 
+          "longitude": 13.058518041064994
+        },
+        {
+          "place": "Östra Ljungby, Skåne, Sverige",
+          "latitude": 56.189645079931836, 
+          "longitude": 13.062773210456651
+        }
+      ],
       "motherId": null,
       "fatherId": null
     },
@@ -1290,6 +2141,46 @@
       "birthYear": 1825,
       "deathYear": 1902,
         "locations": [
+        {
+          "place": "Munka-Ljungby, Skåne, Sverige",
+          "latitude": 56.25747931709005, 
+          "longitude": 12.970186863699126
+        }
+      ],
+      "motherId": "9XLS-T5M",
+      "fatherId": "9XLS-TP1"
+    },
+    {
+      "id": "9XLS-TP1",
+      "name": "Andreas Wallgren",
+      "birthYear": 1794,
+      "deathYear": 1883,
+        "locations": [
+        {
+          "place": "Hillarp, Munka-Ljungby, Skåne, Sverige",
+          "latitude": 56.27046909818862, 
+          "longitude": 12.971184084316736
+        },
+        {
+          "place": "Munka-Ljungby, Skåne, Sverige",
+          "latitude": 56.25747931709005, 
+          "longitude": 12.970186863699126
+        }
+      ],
+      "motherId": null,
+      "fatherId": null
+    },
+    {
+      "id": "9XLS-T5M",
+      "name": "Sissela Olasdotter",
+      "birthYear": 1790,
+      "deathYear": 1857,
+        "locations": [
+        {
+          "place": "Tåssjö, Munka-Ljungby, Skåne, Sverige",
+          "latitude": 56.306917550536205, 
+          "longitude": 13.08946826953288
+        },
         {
           "place": "Munka-Ljungby, Skåne, Sverige",
           "latitude": 56.25747931709005, 
@@ -1321,9 +2212,9 @@
     },
     {
       "id": "27X4-PRV",
-      "name": "Johan Petter Larsson",
-      "birthYear": null,
-      "deathYear": null,
+      "name": "Johan Peter Larsson",
+      "birthYear": 1829,
+      "deathYear": 1893,
         "locations": [
         {
           "place": "Rebbelberga, Skåne, Sverige",
@@ -1356,6 +2247,36 @@
           "longitude": 13.27884299365003
         }
       ],
+      "motherId": "27TD-RDG",
+      "fatherId": "LYZ2-3QF"
+    },
+    {
+      "id": "LYZ2-3QF",
+      "name": "Per Persson",
+      "birthYear": 1773,
+      "deathYear": 1847,
+        "locations": [
+        {
+          "place": "Turagården, Hjärnarp, Skåne, Sverige",
+          "latitude": 56.318336, 
+          "longitude": 12.930168
+        }
+      ],
+      "motherId": null,
+      "fatherId": null
+    },
+    {
+      "id": "27TD-RDG",
+      "name": "Carna Larsdotter",
+      "birthYear": 1773,
+      "deathYear": 1844,
+        "locations": [
+        {
+          "place": "Skorstensgården (Werjesby Nr 6), Värsjöby, Hjärnarp",
+          "latitude": 56.298237, 
+          "longitude": 12.889583
+        }
+      ],
       "motherId": null,
       "fatherId": null
     },
@@ -1366,7 +2287,7 @@
       "deathYear": 1884,
         "locations": [
         {
-          "place": "Barkåkra",
+          "place": "Barkåkra, Ängelholm, Sverige",
           "latitude": 56.29468372782158, 
           "longitude": 12.835342713448648
         },
@@ -1374,6 +2295,41 @@
           "place": "Östra Ringarp, Örkelljunga",
           "latitude": 56.266361276620245, 
           "longitude": 13.31863981690566
+        }
+      ],
+      "motherId": "G4RW-6V3",
+      "fatherId": "G4RW-81B"
+    },
+    {
+      "id": "G4RW-81B",
+      "name": "Bengt Hammarlund",
+      "birthYear": 1765,
+      "deathYear": 1844,
+        "locations": [
+        {
+          "place": "Håslöv, Gustav Adolf, Kristianstad, Sverige",
+          "latitude": 56.017329721305835,  
+          "longitude": 14.233131577736838
+        },
+        {
+          "place": "Barkåkra, Ängelholm, Sverige",
+          "latitude": 56.29468372782158, 
+          "longitude": 12.835342713448648
+        }
+      ],
+      "motherId": null,
+      "fatherId": null
+    },
+    {
+      "id": "G4RW-6V3",
+      "name": "Karna Jönsdotter",
+      "birthYear": 1776,
+      "deathYear": 1830,
+        "locations": [
+        {
+          "place": "Barkåkra, Ängelholm, Sverige",
+          "latitude": 56.29468372782158, 
+          "longitude": 12.835342713448648
         }
       ],
       "motherId": null,
@@ -1411,6 +2367,41 @@
           "longitude": 12.835342713448648
         }
       ],
+      "motherId": "LCDH-4ZM",
+      "fatherId": "ML4X-V79"
+    },
+    {
+      "id": "ML4X-V79",
+      "name": "Gudmund Nilsson",
+      "birthYear": 1783,
+      "deathYear": 1863,
+        "locations": [
+        {
+          "place": "Tåstarp, Skåne, Sverige",
+          "latitude": 56.28118306477425, 
+          "longitude": 12.946276086575079
+        }
+      ],
+      "motherId": null,
+      "fatherId": null
+    },
+    {
+      "id": "LCDH-4ZM",
+      "name": "Hanna Gudmundsdotter",
+      "birthYear": 1785,
+      "deathYear": 1856,
+        "locations": [
+        {
+          "place": "Hjärnarp, Skåne, Sverige",
+          "latitude": 56.32315898733875, 
+          "longitude": 12.908377595099328
+        },
+        {
+          "place": "Tåstarp, Skåne, Sverige",
+          "latitude": 56.28118306477425, 
+          "longitude": 12.946276086575079
+        }
+      ],
       "motherId": null,
       "fatherId": null
     },
@@ -1431,6 +2422,41 @@
           "longitude": 12.86662403703795
         }
       ],
+      "motherId": "G3LD-RKB",
+      "fatherId": "G3LD-J6L"
+    },
+    {
+      "id": "G3LD-J6L",
+      "name": "Pehr Johansson",
+      "birthYear": 1786,
+      "deathYear": 1844,
+        "locations": [
+        {
+          "place": "Rya, Örkelljunga(?), Skåne, Sverige",
+          "latitude": 56.27744290105157, 
+          "longitude": 13.259718978617636
+        },
+        {
+          "place": "Tåssjö, Munka-Ljungby, Skåne, Sverige",
+          "latitude": 56.306917550536205, 
+          "longitude": 13.08946826953288
+        }
+      ],
+      "motherId": null,
+      "fatherId": null
+    },
+    {
+      "id": "G3LD-RKB",
+      "name": "Bengta Svensdotter",
+      "birthYear": 1776,
+      "deathYear": 1828,
+        "locations": [
+        {
+          "place": "Lärkeröd, Tåssjö, Munka-Ljungby, Skåne, Sverige",
+          "latitude": 56.31288862612911, 
+          "longitude": 13.139555940971547
+        }
+      ],
       "motherId": null,
       "fatherId": null
     },
@@ -1442,13 +2468,13 @@
         "locations": [
         {
           "place": "Tås",
-          "latitude": 56.306917550536205, 
-          "longitude": 13.08946826953288
+          "latitude": 56.35, 
+          "longitude": 13.8
         },
         {
           "place": "Re",
-          "latitude": 56.2500497478763, 
-          "longitude": 12.86662403703795
+          "latitude": 56.2763, 
+          "longitude": 12.3795
         }
       ],
       "motherId": null,
