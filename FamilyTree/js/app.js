@@ -113,7 +113,7 @@ function updateHeaderStyle() {
   }
 }
 
-function renderSideMenu() {
+/*function renderSideMenu() {
   const sideMenu = document.getElementById("sideMenu");
 
   if (!sideMenu) {
@@ -152,7 +152,56 @@ function renderSideMenu() {
     sideMenu.appendChild(item);
   });
 }
+*/
+function renderSideMenu() {
+  const sideMenu = document.getElementById("sideMenu");
 
+  if (!sideMenu) {
+    return;
+  }
+
+  sideMenu.innerHTML = "";
+
+  const pages = getVisiblePages(currentSection);
+
+  pages.forEach(pageKey => {
+    const page = getPage(currentSection, pageKey);
+
+    if (!page) {
+      return;
+    }
+
+    const item = document.createElement(
+      page.href ? "a" : "div"
+    );
+
+    item.className = "side-menu-item";
+    item.textContent =
+      page.menuTitle ||
+      page.title ||
+      pageKey;
+
+    if (page.href) {
+      item.href = page.href;
+      item.style.color = "inherit";
+      item.style.textDecoration = "none";
+      item.style.display = "block";
+    } else {
+      if (pageKey === currentPage) {
+        item.classList.add("active");
+      }
+
+      item.onclick = function () {
+        navigateTo(
+          currentSection,
+          pageKey
+        );
+      };
+    }
+
+    sideMenu.appendChild(item);
+  });
+}
 
 function renderContent() {
   const main = document.getElementById("content");

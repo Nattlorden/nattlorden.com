@@ -28,6 +28,10 @@ const contentSV = {
     }*/
   ],
       showPlaceholder: false
+    },
+    kartaTrad: {
+      menuTitle: "Karta/Träd",
+      href: "map.html"
     }
   },
 
