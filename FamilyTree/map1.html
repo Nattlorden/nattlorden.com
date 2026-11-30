@@ -1,0 +1,186 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Family map</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<style>
+html,body{margin:0;height:100%;background:var(--background-color-default,#fff);color:var(--text-color-default,#1f2328);font:13px var(--font-sans,Segoe UI,sans-serif)}
+body{display:flex;flex-direction:column}
+header{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:8px 10px;border-bottom:1px solid var(--border-color-default,#d0d7de)}
+input,select,button{font:inherit;padding:4px 8px;border:1px solid var(--border-color-default,#d0d7de);border-radius:6px;background:transparent;color:inherit}
+select option{color:#000}
+button{cursor:pointer}
+#fname{font-family:monospace;opacity:.8}
+#map{flex:1}
+#msg{padding:2px 10px;min-height:16px;font-size:12px}
+#msg.err{color:#d1242f}
+body.drop{outline:3px dashed #2f7de1;outline-offset:-6px}
+.gen{width:22px;height:22px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 3px #0009;color:#fff;font-weight:700;font-size:11px;line-height:18px;text-align:center}
+.legend{display:flex;gap:2px;align-items:center}
+.legend i{width:12px;height:12px;display:inline-block;border-radius:50%}
+</style></head><body>
+<header>
+<button id="open" title="Choose a family .json file (or drop one on the page)">&#x1F4C2; Open file…</button>
+<input id="file" type="file" accept=".json,application/json" hidden>
+<span id="fname">no file</span>
+<button id="reload" title="Re-read the chosen file">&#x21bb; Reload</button>
+<label>Start from <select id="root"></select></label>
+<label>Generations back <input id="gens" type="number" min="0" value="0" style="width:56px"> <span id="maxg"></span></label>
+<label><input id="only" type="checkbox"> Only this generation</label>
+<button id="view" title="Switch between map and family tree">&#x1F333; Tree view</button>
+<label id="unkL" style="display:none"><input id="unk" type="checkbox"> Show unknown parents</label>
+<span class="legend" id="legend"></span>
+</header>
+<div id="msg">Open or drop a family .json file to begin.</div><div id="map"></div><div id="tree" style="display:none;flex:1;overflow:hidden;min-height:0"></div>
+<script>
+const map=L.map('map').setView([55.6,13],6);
+const inCanvas=!!window.FAMILY_MAP_CANVAS;
+L.tileLayer(inCanvas?'https://tile.openstreetmap.org/{z}/{x}/{y}.png':'https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}',{maxZoom:19,attribution:inCanvas?'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors':'Tiles © Esri — Source: Esri, HERE, Garmin, OpenStreetMap contributors'}).addTo(map);
+const layer=L.layerGroup().addTo(map);
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let people=[],byId=new Map(),gen=new Map(),maxGen=0,first=true,src=null;
+const color=g=>'hsl('+Math.round(210-g*28)%360+',70%,'+(g===0?'35%':'45%')+')';
+function msg(t,err){$('msg').textContent=t;$('msg').className=err?'err':''}
+
+function parse(text){
+  const d=JSON.parse(text.replace(/^\uFEFF/,''));
+  if(!d||!Array.isArray(d.people))throw new Error('Invalid file: missing "people" array');
+  return d.people;
+}
+function ingest(list,name){
+  people=list;byId=new Map(people.map(p=>[p.id,p]));$('fname').textContent=name;
+  const prev=$('root').value;
+  $('root').innerHTML=[...people].sort((a,b)=>(a.name||'').localeCompare(b.name||'')).map(p=>'<option value="'+esc(p.id)+'">'+esc(p.name)+(p.birthYear?' ('+p.birthYear+')':'')+'</option>').join('');
+  if(byId.has(prev))$('root').value=prev;else if(people[0])$('root').value=people[0].id;
+  computeGens(first);first=false;
+  msg(people.length+' people loaded from '+name);
+}
+async function fromFile(f,handle){
+  try{src=handle?{kind:'handle',h:handle}:{kind:'file'};ingest(parse(await f.text()),f.name)}
+  catch(e){msg(e.message,true)}
+}
+async function openPicker(){
+  if(window.showOpenFilePicker){
+    try{const [h]=await showOpenFilePicker({types:[{description:'Family JSON',accept:{'application/json':['.json']}}]});
+      await fromFile(await h.getFile(),h)}
+    catch(e){if(e.name!=='AbortError')msg(e.message,true)}
+  }else $('file').click();
+}
+async function reload(){
+  try{
+    if(!src)return openPicker();
+    if(src.kind==='handle')return fromFile(await src.h.getFile(),src.h);
+    if(src.kind==='server'){const d=await (await fetch('api/data')).json();if(d.error)throw new Error(d.error);ingest(d.people,d.path);return}
+    if(src.kind==='url')return loadDefault();
+    openPicker();
+  }catch(e){msg(e.message,true)}
+}
+$('open').onclick=openPicker;
+$('file').onchange=e=>{const f=e.target.files[0];e.target.value='';if(f)fromFile(f)};
+$('reload').onclick=reload;
+addEventListener('dragover',e=>{e.preventDefault();document.body.classList.add('drop')});
+addEventListener('dragleave',e=>{if(!e.relatedTarget)document.body.classList.remove('drop')});
+addEventListener('drop',async e=>{
+  e.preventDefault();document.body.classList.remove('drop');
+  const it=e.dataTransfer.items&&e.dataTransfer.items[0];let h=null;
+  if(it&&it.getAsFileSystemHandle){try{h=await it.getAsFileSystemHandle();if(h.kind!=='file')h=null}catch{}}
+  const f=h?await h.getFile():e.dataTransfer.files[0];
+  if(f)fromFile(f,h);
+});
+
+function computeGens(resetGens){
+  gen=new Map();const r=$('root').value;if(!r)return;
+  gen.set(r,0);let q=[r];maxGen=0;
+  while(q.length){const n=[];for(const id of q){const p=byId.get(id);if(!p)continue;const g=gen.get(id);
+    for(const pid of [p.motherId,p.fatherId]){if(pid&&byId.has(pid)&&!gen.has(pid)){gen.set(pid,g+1);maxGen=Math.max(maxGen,g+1);n.push(pid)}}}q=n}
+  $('gens').max=maxGen;$('maxg').textContent='(max '+maxGen+')';
+  if(resetGens||+$('gens').value>maxGen)$('gens').value=maxGen;
+  $('legend').innerHTML=Array.from({length:maxGen+1},(_,g)=>'<span class="legend"><i style="background:'+color(g)+'"></i>'+g+'</span>').join(' ');
+  draw();
+}
+function draw(){
+  if(tree){drawTree();return}
+  layer.clearLayers();
+  const n=Math.max(0,Math.min(maxGen,+$('gens').value||0)),only=$('only').checked;
+  const shown=[...gen].filter(([id,g])=>only?g===n:g<=n);
+  const spots=new Map(),bounds=[];
+  for(const [id,g] of shown){
+    const p=byId.get(id);const locs=(p.locations||[]).filter(l=>l.latitude!=null&&l.longitude!=null);
+    if(locs.length>1)L.polyline(locs.map(l=>[l.latitude,l.longitude]),{color:color(g),weight:3,opacity:.8,dashArray:'6 4'}).addTo(layer)
+      .bindTooltip(esc(p.name)+' (gen '+g+')');
+    locs.forEach(l=>{const k=l.latitude+','+l.longitude;let s=spots.get(k);
+      if(!s)spots.set(k,s={lat:l.latitude,lon:l.longitude,items:[]});s.items.push({p,g,place:l.place})});
+  }
+  for(const s of spots.values()){
+    s.items.sort((a,b)=>a.g-b.g);const g=s.items[0].g;
+    const icon=L.divIcon({className:'',html:'<div class="gen" style="background:'+color(g)+'">'+g+'</div>',iconSize:[22,22],iconAnchor:[11,11]});
+    const body='<b>'+esc(s.items[0].place||'')+'</b><br>'+s.items.map(i=>'['+i.g+'] '+esc(i.p.name)+' ('+(i.p.birthYear??'?')+'–'+(i.p.deathYear??'')+')').join('<br>');
+    L.marker([s.lat,s.lon],{icon}).addTo(layer).bindTooltip(body);
+    bounds.push([s.lat,s.lon]);
+  }
+  if(bounds.length)map.fitBounds(bounds,{padding:[40,40],maxZoom:13});
+  msg(shown.length+' people, '+spots.size+' places shown');
+}
+let tree=false,needFit=true,treeSize={W:1,H:1},view={x:0,y:0,k:1};
+function applyView(){const g=$('vp');if(g)g.setAttribute('transform','translate('+view.x+','+view.y+') scale('+view.k+')')}
+function fitTree(){const el=$('tree'),w=el.clientWidth||600,h=el.clientHeight||400;
+  const k=Math.min(1,w/treeSize.W,h/treeSize.H);view={k,x:(w-treeSize.W*k)/2,y:Math.max(0,(h-treeSize.H*k)/2)};applyView()}
+(function(){const el=$('tree');let drag=null;
+  el.addEventListener('wheel',e=>{e.preventDefault();const r=el.getBoundingClientRect(),mx=e.clientX-r.left,my=e.clientY-r.top;
+    const k=Math.min(4,Math.max(0.1,view.k*(e.deltaY<0?1.15:1/1.15))),f=k/view.k;
+    view.x=mx-(mx-view.x)*f;view.y=my-(my-view.y)*f;view.k=k;applyView()},{passive:false});
+  el.addEventListener('mousedown',e=>{drag={x:e.clientX-view.x,y:e.clientY-view.y};el.style.cursor='grabbing'});
+  window.addEventListener('mousemove',e=>{if(drag){view.x=e.clientX-drag.x;view.y=e.clientY-drag.y;applyView()}});
+  window.addEventListener('mouseup',()=>{drag=null;el.style.cursor='grab'});
+  el.addEventListener('dblclick',fitTree);el.style.cursor='grab';el.style.userSelect='none'})();
+function drawTree(){
+  const n=Math.max(0,Math.min(maxGen,+$('gens').value||0)),only=$('only').checked,unk=$('unk').checked;
+  const BW=170,BH=42,CW=210,RH=52;let row=0;
+  const nodes=[],edges=[];
+  function build(id,d){
+    const p=id?byId.get(id):null;const node={p,d,kids:[]};
+    if(d<n){[[p&&p.motherId,'m'],[p&&p.fatherId,'f']].forEach(([pid,role])=>{
+      if(pid&&byId.has(pid)){const c=build(pid,d+1);c.role=role;node.kids.push(c)}
+      else if(unk)node.kids.push({p:null,d:d+1,kids:[],role,flag:!!p&&(role==='m'?p.motherStatus:p.fatherStatus)==='unknown'});});}
+    return node;
+  }
+  if(!$('root').value)return;
+  const root=build($('root').value,0);
+  (function lay(x){
+    if(x.kids.length){x.kids.forEach(lay);x.y=x.kids.reduce((a,k)=>a+k.y,0)/x.kids.length}else x.y=row++;
+    nodes.push(x);x.kids.forEach(k=>edges.push([x,k]));
+  })(root);
+  const vis=nodes.filter(x=>!only||x.d===n);
+  const W=(n+1)*CW+20,H=Math.max(row,1)*RH+20;
+  let o='<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" style="font:12px sans-serif;display:block"><g id="vp">';
+  if(!only)for(const [a,b] of edges){const x1=a.d*CW+10,x2=b.d*CW+10,y1=a.y*RH+10+BH/2,y2=b.y*RH+10+BH/2;
+    o+='<path d="M'+(x1+BW)+' '+y1+'C'+(x1+BW+20)+' '+y1+' '+(x2-20)+' '+y2+' '+x2+' '+y2+'" fill="none" stroke-width="2" stroke="'+(b.role==='m'?'#e5509a':'#2f7de1')+'"/>'}
+  const ys=vis.map(x=>x.y).sort((a,b)=>a-b);
+  for(const x of vis){
+    const px=x.d*CW+10,py=(only?ys.indexOf(x.y)*RH:x.y*RH)+10,p=x.p;
+    const unkP=!p&&x.flag;
+    o+='<g><rect x="'+px+'" y="'+py+'" width="'+BW+'" height="'+BH+'" rx="6" fill="'+(unkP?'#000':!p?'#e6e8eb':color(x.d))+'" stroke="'+(p?'#fff':'#c0c6cc')+'"/>';
+    o+='<text x="'+(px+8)+'" y="'+(py+17)+'" fill="'+(p||unkP?'#fff':'#6e7781')+'" font-weight="600">'+esc(p?(p.name||'?').slice(0,24):'Unknown')+'</text>';
+    if(p)o+='<text x="'+(px+8)+'" y="'+(py+33)+'" fill="#fff">'+(p.birthYear??'?')+'–'+(p.deathYear??'')+'</text>';
+    o+='</g>';
+  }
+  $('tree').innerHTML=o+'</g></svg>';
+  treeSize={W,H};
+  if(needFit){needFit=false;fitTree()}else applyView();
+  msg(vis.filter(x=>x.p).length+' people shown in tree');
+}
+$('view').onclick=()=>{tree=!tree;needFit=true;$('map').style.display=tree?'none':'';$('tree').style.display=tree?'block':'none';
+  $('unkL').style.display=tree?'':'none';$('view').textContent=tree?'🗺 Map view':'🌳 Tree view';draw();if(!tree)setTimeout(()=>{map.invalidateSize();draw()},50)};
+$('unk').onchange=draw;
+$('root').onchange=()=>{needFit=true;computeGens(true)};
+$('gens').oninput=draw;$('only').onchange=draw;
+
+const DEFAULT_URL='assets/for_map/B_family.json';
+async function loadDefault(){
+  const r=await fetch(DEFAULT_URL,{cache:'no-store'});
+  if(!r.ok)throw new Error('HTTP '+r.status);
+  src={kind:'url'};ingest(parse(await r.text()),DEFAULT_URL);
+}
+// Extension mode: preload the backend's file; otherwise (static page) try the default file next to index.html.
+fetch('api/data').then(r=>r.json()).then(d=>{if(d&&Array.isArray(d.people)&&!src){src={kind:'server'};ingest(d.people,d.path)}else throw 0})
+  .catch(()=>loadDefault().catch(()=>{if(!src)msg('Open or drop a family .json file to begin (default '+DEFAULT_URL+' not available).')}));
+</script></body></html>

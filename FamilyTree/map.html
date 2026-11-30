@@ -1,6 +1,7 @@
 <!doctype html><html><head><meta charset="utf-8"><title>Family map</title>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet-polylinedecorator@1.6.0/dist/leaflet.polylineDecorator.js"></script>
 <style>
 html,body{margin:0;height:100%;background:var(--background-color-default,#fff);color:var(--text-color-default,#1f2328);font:13px var(--font-sans,Segoe UI,sans-serif)}
 body{display:flex;flex-direction:column}
@@ -59,6 +60,14 @@ async function fromFile(f,handle){
   catch(e){msg(e.message,true)}
 }
 async function openPicker(){
+  if(inCanvas){
+    try{msg('Waiting for file dialog…');const d=await (await fetch('api/pick')).json();
+      if(d.cancelled){msg('Cancelled');return}
+      if(d.error)throw new Error(d.error);
+      src={kind:'server',path:d.path};ingest(d.people,d.path)}
+    catch(e){msg(e.message,true)}
+    return;
+  }
   if(window.showOpenFilePicker){
     try{const [h]=await showOpenFilePicker({types:[{description:'Family JSON',accept:{'application/json':['.json']}}]});
       await fromFile(await h.getFile(),h)}
@@ -69,7 +78,7 @@ async function reload(){
   try{
     if(!src)return openPicker();
     if(src.kind==='handle')return fromFile(await src.h.getFile(),src.h);
-    if(src.kind==='server'){const d=await (await fetch('api/data')).json();if(d.error)throw new Error(d.error);ingest(d.people,d.path);return}
+    if(src.kind==='server'){const d=await (await fetch('api/data'+(src.path?'?path='+encodeURIComponent(src.path):''))).json();if(d.error)throw new Error(d.error);ingest(d.people,d.path);return}
     if(src.kind==='url')return loadDefault();
     openPicker();
   }catch(e){msg(e.message,true)}
@@ -105,8 +114,11 @@ function draw(){
   const spots=new Map(),bounds=[];
   for(const [id,g] of shown){
     const p=byId.get(id);const locs=(p.locations||[]).filter(l=>l.latitude!=null&&l.longitude!=null);
-    if(locs.length>1)L.polyline(locs.map(l=>[l.latitude,l.longitude]),{color:color(g),weight:3,opacity:.8,dashArray:'6 4'}).addTo(layer)
-      .bindTooltip(esc(p.name)+' (gen '+g+')');
+    if(locs.length>1){
+      const pts=locs.map(l=>[l.latitude,l.longitude]);
+      const pl=L.polyline(pts,{color:color(g),weight:3,opacity:.8,dashArray:'6 4'}).addTo(layer).bindTooltip(esc(p.name)+' (gen '+g+')');
+      if(L.polylineDecorator&&L.Symbol)L.polylineDecorator(pl,{patterns:[{offset:12,repeat:40,symbol:L.Symbol.arrowHead({pixelSize:9,polygon:false,pathOptions:{stroke:true,weight:2,color:color(g),opacity:.95}})}]}).addTo(layer)
+    }
     locs.forEach(l=>{const k=l.latitude+','+l.longitude;let s=spots.get(k);
       if(!s)spots.set(k,s={lat:l.latitude,lon:l.longitude,items:[]});s.items.push({p,g,place:l.place})});
   }
