@@ -1895,6 +1895,41 @@
           "longitude": 12.74567076442228
         }
       ],
+      "motherId": "P3SP-QQ6",
+      "fatherId": "MG33-FR2"
+    },
+    {
+      "id": "MG33-FR2",
+      "name": "Nils Svensson",
+      "birthYear": 1767,
+      "deathYear": 1808,
+        "locations": [
+        {
+          "place": "Ramsjö 1, Västra Karup, Skåne, Sverige",
+          "latitude": 56.395833, 
+          "longitude": 12.668611
+        }
+      ],
+      "motherId": null,
+      "fatherId": null
+    },
+    {
+      "id": "P3SP-QQ6",
+      "name": "Anna Hansdotter",
+      "birthYear": 1774,
+      "deathYear": 1845,
+        "locations": [
+        {
+          "place": "Ängalag, Hov, Skåne, Sverige",
+          "latitude": 56.435764, 
+          "longitude": 12.697988
+        },
+        {
+          "place": "Ramsjö 1, Västra Karup, Skåne, Sverige",
+          "latitude": 56.395833, 
+          "longitude": 12.668611
+        }
+      ],
       "motherId": null,
       "fatherId": null
     },
@@ -1986,6 +2021,46 @@
         },
         {
           "place": "Hjärnarp, Skåne, Sverige",
+          "latitude": 56.32315898733875, 
+          "longitude": 12.908377595099328
+        }
+      ],
+      "motherId": "27F1-7ML",
+      "fatherId": "27TM-PW1"
+    },
+    {
+      "id": "27TM-PW1",
+      "name": "Christian Andersson",
+      "birthYear": 1762,
+      "deathYear": 1817,
+        "locations": [
+        {
+          "place": "Skånes-Fagerhult, Skåne, Sverige",
+          "latitude": 56.37157104774499, 
+          "longitude": 13.465430060367169
+        },
+        {
+          "place": "(Ljunghuset,) Margaretetorp, Skåne, Sverige",
+          "latitude": 56.3349529717594, 
+          "longitude": 12.89300972330022
+        }
+      ],
+      "motherId": null,
+      "fatherId": null
+    },
+    {
+      "id": "27F1-7ML",
+      "name": "Svenborg Gunnarsdotter",
+      "birthYear": 1764,
+      "deathYear": 1812,
+        "locations": [
+        {
+          "place": "Tåstarp, Skåne, Sverige",
+          "latitude": 56.28118306477425, 
+          "longitude": 12.946276086575079
+        },
+        {
+          "place": "(Linnehuset,) Hjärnarp, Skåne, Sverige",
           "latitude": 56.32315898733875, 
           "longitude": 12.908377595099328
         }
