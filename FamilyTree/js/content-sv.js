@@ -16,7 +16,7 @@ const contentSV = {
       
       Det mesta är för mig okänt, men jag har försökt att lägga in det jag vet och det jag kan hitta på nätet. En del spekulationer, som jag inte kan bevisa, men som jag tycker är intressanta och i mån av motbevis får de kvarstå då jag inte hävdar detta som fakta.
       
-      På mormors sida tar det stopp ~1640, på morfars ~1735 och tyvärr har jag inte något alls på farfars sida utöver hans fars förnamn. Så allt riktigt intressant sitter i trädet ovanför min farmors mor Gulli - som jag tror att jag faktiskt träffat vid ett eller ett fåtal tillfälle som liten - jag var 6 när hon gick bort.
+      På mormors sida tar det stopp ~1640, på morfars ~1735 och turligen nog hade någon hjälpt till med forskningen nära nog att komma vidare på farfars och morfars sidor också.
       `
     }/* ,
     {
