@@ -10318,9 +10318,24 @@ Ja.
     about: {
       menuTitle: "Om",
       title: "Carolines",
-      text: `Sångtexter av Caroline Nilsson som jag tonsatt och producerat.`,
-      showPlaceholder: false
+      blocks: [
+     {
+      type: "image",
+      src: "https://granslandet.github.io/staden.png",
+      size: "small",
+      caption: `Projektnamn 'Gränsland'`
     },
+    {
+      type: "text",
+      content: `Sångtexter av Caroline Nilsson som jag tonsatt och producerat.
+      
+      <a href="https://granslandet.github.io/" target="_blank" rel="noopener noreferrer">Hemsida - Gränsland</a>`
+    }
+     ],
+  showPlaceholder: false
+    },
+    
+
 
     saknadA: {
       menuTitle: "Saknad-1: Hon som var så levande nyss",
