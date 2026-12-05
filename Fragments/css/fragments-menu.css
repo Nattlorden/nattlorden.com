@@ -42,27 +42,24 @@ body[data-theme="fragments"] #content .card-image img {
 
 @media (max-width: 768px) {
   body[data-theme="fragments"] .fragments-layout {
-    display: flex;
-    flex-direction: column;
+    display: block;
   }
 
-  body[data-theme="fragments"] .fragments-layout > .fragments-content-column,
-  body[data-theme="fragments"] .fragments-layout > .fragments-side-column {
+  body[data-theme="fragments"].mobile-content-view .fragments-side-column,
+  body[data-theme="fragments"].mobile-menu-view .fragments-content-column {
+    display: none;
+  }
+
+  body[data-theme="fragments"].mobile-menu-view .fragments-side-column,
+  body[data-theme="fragments"].mobile-menu-view #sideMenu,
+  body[data-theme="fragments"].mobile-content-view .fragments-content-column,
+  body[data-theme="fragments"].mobile-content-view #content {
     display: block;
-    position: static;
     width: 100%;
     box-sizing: border-box;
   }
 
-  body[data-theme="fragments"] .fragments-content-column {
-    order: -1;
-  }
-
-  body[data-theme="fragments"] #sideMenu {
-    display: block;
-  }
-
   body[data-theme="fragments"] #content .card-grid.cols-4 {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }

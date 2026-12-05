@@ -163,9 +163,10 @@ function markSelectedCard() {
 function renderLocalTopMenu() {
   const menu = document.getElementById("topMenu");
   if (!menu) return;
-  menu.hidden = currentSection === "fragments";
+  menu.hidden = currentSection === "fragments" &&
+    (!mobileMedia.matches || currentPage === "overview");
   const group = groupForPage(currentSection, currentPage);
-  const target = group ? groupKey(group) : "overview";
+  const target = group && !mobileMedia.matches ? groupKey(group) : "overview";
   menu.innerHTML = menu.hidden ? "" :
     `<a class="top-menu-item" href="#fragments/${target}" data-section="fragments" data-page="${target}">&larr; Fragments</a>`;
 }
@@ -334,6 +335,13 @@ function renderAll() {
   renderTopMenu();
   renderSideMenu();
   renderContent();
+  syncFragmentsView();
+}
+
+function syncFragmentsView() {
+  if (currentSection === "fragments") {
+    mobileView = currentPage === "overview" ? "content" : "menu";
+  }
   updateMobileView();
 }
 
@@ -356,7 +364,7 @@ document.addEventListener("click", function (e) {
   e.preventDefault();
 
   const { section, page } = link.dataset;
-  if (section === "fragments" && currentSection === "fragments") {
+  if (!mobileMedia.matches && section === "fragments" && currentSection === "fragments") {
     currentPage = page;
     renderSideMenu();
     markSelectedCard();
@@ -391,5 +399,10 @@ if (side && mainContent) {
     contentColumn.classList.add("fragments-content-column");
   }
 }
+
+mobileMedia.addEventListener("change", () => {
+  renderLocalTopMenu();
+  syncFragmentsView();
+});
 
 initCommonNavigation();
