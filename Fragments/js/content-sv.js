@@ -10669,13 +10669,13 @@ I have ever known.
       type: "image",
       src: "assets/covers/Barn av vår tid 1200.jpg",
       size: "small",
-      caption: "Publicerad e ber 2026"
+      caption: "Publicerad 1e december 2026"
     },
     {
       type: "text",
       content: `<i>Text - Caroline Nilsson</i>
       
-      <a href="here" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="here" target="_blank" rel="noopener noreferrer">YouTube</a>
+      <a href="https://open.spotify.com/track/7wKXWKmissWSOlC6bzmWuE?si=daf5a4ab3cdb4905" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/_jb3tjglbXk" target="_blank" rel="noopener noreferrer">YouTube</a>
       `
     },
     {
@@ -10749,8 +10749,88 @@ Men hur ser du mig?`
     }
   ],
   showPlaceholder: false
-    }
+    },
     
+    vartTogJulkanslanVagen: {
+      menuTitle: "Vart tog julkänslan vägen?",
+      title: "Vart tog julkänslan vägen?",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/todo.jpg",
+      size: "small",
+      caption: "Publicerad e december 2026"
+    },
+    {
+      type: "text",
+      content: `<i>Text - Caroline Nilsson</i>
+      
+      <a href="here" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="here" target="_blank" rel="noopener noreferrer">YouTube</a>
+`
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `Jag sitter på sängkanten 
+och jag är skör.
+Jag känner hur tårarna är nära. 
+Och tröttheten smyger sig på.
+
+Det brukar vara den bästa tiden på året.
+När julmusiken spelas 
+och alla ljusen glittrar.
+Men jag orkar inte, 
+med pynt och ljusen. 
+Är det så här det ska vara?
+
+Jag som alltid älskat, 
+när ljuset det brinner. 
+Jag som pyntat, skrivit julkort.
+Så länge jag kan minnas. 
+
+Det brukar vara den bästa tiden på året.
+När julmusiken spelas 
+och alla ljusen glittrar.
+Men jag orkar inte, 
+med pynt och ljusen. 
+Är det så här det ska vara?
+
+Det sägs att när man är gammal, 
+ja då bryr man sig inte lika mycket längre.
+Men jag är inte så gammal 
+att jag skulle strunta i det än.
+Men jag känner för varje år 
+vart tog julkänslan vägen? 
+
+Det brukar vara den bästa tiden på året.
+När julmusiken spelas 
+och alla ljusen glittrar.
+Men jag orkar inte, 
+med pynt och ljusen. 
+Är det så här det ska vara?
+
+Jag har gjort plats för mitt tomteland.
+Men även om det är den första december så har inget kommit upp.
+
+Det brukar vara den bästa tiden på året.
+När julmusiken spelas 
+och alla ljusen glittrar.
+Men jag orkar inte, 
+med pynt och ljusen. 
+Är det så här det ska vara?
+
+Jag sitter på min sängkant.
+Med alla minnen. 
+Jag är skör och tårarna de brinner av trötthet.
+Jag som alltid brukade älska julen.
+Känner för varje år 
+att det är inte detsamma längre.`
+    }
+  ],
+  showPlaceholder: false
+    }
     /*
     nizze: {
       menuTitle: "title",

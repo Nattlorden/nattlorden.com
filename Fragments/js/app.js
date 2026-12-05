@@ -1,6 +1,6 @@
 let lang = "sv";
-let currentSection = "majlisa";
-let currentPage = "about";
+let currentSection = "fragments";
+let currentPage = "overview";
 
 
 function getContent() {
@@ -9,11 +9,12 @@ function getContent() {
 
 
 function getSections() {
-  return Object.keys(getContent());
+  return ["fragments", ...Object.keys(getContent())];
 }
 
 
 function getPages(sectionKey) {
+  if (sectionKey === "fragments") return ["overview", ...fragmentGroups.map(groupKey)];
   const content = getContent();
 
   if (!content[sectionKey]) {
@@ -80,7 +81,7 @@ function updateTagline() {
   }
 
   if (title) {
-    title.textContent = meta?.title || "Side Projects";
+    title.textContent = meta?.title || "Fragments";
   }
 
   document.documentElement.lang = lang;
@@ -122,6 +123,69 @@ function setBackArrow(section) {
 }
 
 
+function groupForPage(section, page) {
+  const groups = fragmentGroups.filter(group => group.section === section);
+  return groups.find(group => group.pages?.includes(page)) ||
+    groups.find(group => !group.pages);
+}
+
+function pagesForGroup(group) {
+  const visible = getVisiblePages(group.section);
+  return (group.pages || visible).filter(key =>
+    visible.includes(key) && groupForPage(group.section, key) === group
+  );
+}
+
+function groupKey(group) {
+  return group.id || (group.pages ? group.section + "-" + group.pages[0] : group.section);
+}
+
+function overviewGroup() {
+  const available = fragmentGroups.filter(group =>
+    isSectionVisible(group.section) && pagesForGroup(group).length
+  );
+  return available.find(group => groupKey(group) === currentPage) ||
+    available.find(group => group.section === "nattlorden" && !group.pages) ||
+    available[0];
+}
+
+function markSelectedCard() {
+  const group = overviewGroup();
+  for (const link of document.querySelectorAll("#content .card a[data-page]")) {
+    if (group && link.dataset.page === groupKey(group)) {
+      link.setAttribute("aria-current", "true");
+    } else {
+      link.removeAttribute("aria-current");
+    }
+  }
+}
+
+function renderLocalTopMenu() {
+  const menu = document.getElementById("topMenu");
+  if (!menu) return;
+  menu.hidden = currentSection === "fragments";
+  const group = groupForPage(currentSection, currentPage);
+  const target = group ? groupKey(group) : "overview";
+  menu.innerHTML = menu.hidden ? "" :
+    `<a class="top-menu-item" href="#fragments/${target}" data-section="fragments" data-page="${target}">&larr; Fragments</a>`;
+}
+
+function renderFragmentsOverview() {
+  const cards = [];
+  for (const group of fragmentGroups) {
+    if (!isSectionVisible(group.section)) continue;
+    const [page] = pagesForGroup(group);
+    if (!page) continue;
+    cards.push({
+      section: "fragments",
+      page: groupKey(group),
+      image: group.image,
+      title: group.title?.[lang] || sectionLabels[lang][group.section]
+    });
+  }
+  return renderCardGrid(cards, 4);
+}
+
 function renderSideMenu() {
   const sideMenu = document.getElementById("sideMenu");
 
@@ -131,10 +195,14 @@ function renderSideMenu() {
 
   sideMenu.innerHTML = "";
 
-  const pages = getVisiblePages(currentSection);
+  const overview = currentSection === "fragments";
+  const group = overview ? overviewGroup() : groupForPage(currentSection, currentPage);
+  if (overview && !group) return;
+  const section = group?.section || currentSection;
+  const pages = group ? pagesForGroup(group) : getVisiblePages(currentSection);
 
   pages.forEach(pageKey => {
-    const page = getPage(currentSection, pageKey);
+    const page = getPage(section, pageKey);
 
     if (!page) {
       return;
@@ -147,13 +215,13 @@ function renderSideMenu() {
       page.title ||
       pageKey;
 
-    if (pageKey === currentPage) {
+    if (!overview && pageKey === currentPage) {
       item.classList.add("active");
     }
 
     item.onclick = function () {
       navigateTo(
-        currentSection,
+        section,
         pageKey
       );
     };
@@ -167,6 +235,12 @@ function renderContent() {
   const main = document.getElementById("content");
 
   if (!main) {
+    return;
+  }
+
+  if (currentSection === "fragments") {
+    main.innerHTML = renderFragmentsOverview();
+    markSelectedCard();
     return;
   }
 
@@ -184,7 +258,7 @@ function renderContent() {
   }
 
   let html = `
-    ${getMobileMenuButtonHtml()}
+    ${document.getElementById("sideMenu")?.childElementCount > 1 ? getMobileMenuButtonHtml() : ""}
     <h2>${page.title || ""}</h2>
   `;
 
@@ -275,17 +349,47 @@ document.addEventListener("click", function (e) {
     "a[data-section][data-page]"
   );
 
-  if (!link) {
+  if (!link || e.defaultPrevented || e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) {
     return;
   }
 
   e.preventDefault();
 
-  navigateTo(
-    link.dataset.section,
-    link.dataset.page
-  );
+  const { section, page } = link.dataset;
+  if (section === "fragments" && currentSection === "fragments") {
+    currentPage = page;
+    renderSideMenu();
+    markSelectedCard();
+    updateRouteInUrl();
+    return;
+  }
+  navigateTo(section, page);
 });
 
+
+// Gör startsidan till den första historikposten även vid besök utan hash.
+if (!window.location.hash) {
+  history.replaceState(null, "", "#fragments/overview");
+}
+
+// Markera de faktiska layoutkolumnerna även om menyerna ligger i wrappers.
+const side = document.getElementById("sideMenu");
+const mainContent = document.getElementById("content");
+if (side && mainContent) {
+  let column = side;
+  while (column.parentElement && !column.parentElement.contains(mainContent)) {
+    column = column.parentElement;
+  }
+  if (!column.contains(mainContent) && !mainContent.contains(column)) {
+    column.classList.add("fragments-side-column");
+    const layout = column.parentElement;
+    layout.classList.add("fragments-layout");
+    let contentColumn = mainContent;
+    while (contentColumn.parentElement !== layout) {
+      contentColumn = contentColumn.parentElement;
+    }
+    contentColumn.classList.add("fragments-content-column");
+  }
+}
 
 initCommonNavigation();

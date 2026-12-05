@@ -1,0 +1,68 @@
+#topMenu:not([hidden]) {
+  justify-content: center;
+  text-align: center;
+}
+
+#topMenu .top-menu-item {
+  margin-inline: auto;
+  color: inherit;
+  text-decoration: none;
+}
+
+#topMenu[hidden] {
+  display: none;
+}
+
+body[data-theme="fragments"] .card:has(a[aria-current="true"]) {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+body[data-theme="fragments"] #content {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+body[data-theme="fragments"] #content .card-grid.cols-4 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+body[data-theme="fragments"] #content .card-grid > .card {
+  grid-column: auto;
+  min-width: 0;
+}
+
+body[data-theme="fragments"] #content .card-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 768px) {
+  body[data-theme="fragments"] .fragments-layout {
+    display: flex;
+    flex-direction: column;
+  }
+
+  body[data-theme="fragments"] .fragments-layout > .fragments-content-column,
+  body[data-theme="fragments"] .fragments-layout > .fragments-side-column {
+    display: block;
+    position: static;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  body[data-theme="fragments"] .fragments-content-column {
+    order: -1;
+  }
+
+  body[data-theme="fragments"] #sideMenu {
+    display: block;
+  }
+
+  body[data-theme="fragments"] #content .card-grid.cols-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

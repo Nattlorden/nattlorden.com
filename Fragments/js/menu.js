@@ -121,3 +121,16 @@ const siteMeta = {
     }
   }
 };
+
+// Ett kort per rad, i visningsordning. image är relativ till Fragments index.html.
+// En grupp kan få title: { sv: "...", en: "..." } och pages: ["sidnyckel", ...].
+// Gruppen utan pages samlar sektionens övriga sidor, även nytillkomna.
+const fragmentGroups = [
+  { section: "nattlorden", image: "assets/covers/Spiderfell Manor 3k.jpg" },
+  { section: "croonlius", image: "assets/covers/Inside the amber smoke.jpg" },
+  { section: "khellendros", image: "assets/covers/Khellendros.jpg" },
+  { section: "disir", image: "assets/covers/Marie Celeste 1200.jpg" },
+  { section: "rappa", image: "assets/covers/Rappa på Skånetrafiken 1200.jpg" },
+  { section: "carro", image: "assets/covers/Saknad 1200.jpg" },
+  { section: "other", image: "assets/ui/normalpil.png" }
+];
