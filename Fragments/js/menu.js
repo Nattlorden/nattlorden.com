@@ -1,27 +1,41 @@
 const sectionLabels = {
   sv: {
-   
+    carro: "Carolines/Gränsland",
     nattlorden: "Nattlorden",
+    nattis_elidor: "Elidor",
+    nattis_lisa: "En lisa för själen",
+    nattis_familj: "Familj",
+    nattis_halloween: "Halloween",
+    nattis_politik: "Politik",
     croonlius: "Croonlius",
     khellendros: "Khellendros",
     disir: "Dísir",
     rappa: "Rappa på,",
-    carro: "Carolines",
-    other: "Övrigt"
+        other: "Övrigt"
   },
   en: {
+    carro: "Caroline's/Gränsland",
     nattlorden: "Nattlorden",
+    nattis_elidor: "Elidor",
+    nattis_lisa: "A Lisa for the Soul", 
+    nattis_familj: "Family",
+    nattis_halloween: "Halloween",
+    nattis_politik: "Politics",
     croonlius: "Croonlius",
        khellendros: "Khellendros",
        disir: "Dísir",
-       rappa: "Rappa på,",
-    carro: "Caroline's",
+       rappa: "Rappa på,",    
     other: "Other"
   }
 };
 
 const backArrows = {
-  nattlorden: "assets/ui/back-arrow.png",
+    nattlorden: "assets/ui/back-arrow.png",
+    nattis_elidor: "assets/ui/back-arrow.png",  
+    nattis_lisa: "assets/ui/back-arrow.png",
+    nattis_familj: "assets/ui/back-arrow.png",
+    nattis_halloween: "assets/ui/back-arrow.png",
+    nattis_politik: "assets/ui/back-arrow.png",
   croonlius: "assets/ui/Not_pil.png",
   khellendros: "assets/ui/Khellendrospil.png",
   disir: "assets/ui/Neonpil.png",
@@ -41,6 +55,31 @@ const siteMeta = {
     title: "Nattlorden",
     tagline: "Fragment, skuggor och sådant som vägrade passa in",
     headerClass: "header-nattlorden"
+  },
+  nattis_elidor: {
+    title: "Elidor",
+    tagline: "En femspårs mini-LP baserad på en bok som betytt mycket för mig",
+    headerClass: "header-nattis_elidor"
+  },
+  nattis_lisa: {
+    title: "En lisa för själen",
+    tagline: "En samling av tankar och känslor",
+    headerClass: "header-nattis_lisa"
+  },
+  nattis_familj: {
+    title: "Familj",
+    tagline: "En samling om familjen - tankar och känslor",
+    headerClass: "header-nattis_familj"
+  },
+  nattis_halloween: {
+    title: "Halloween",
+    tagline: "En speciell högtid som kommit att betyda mycket för oss alla",
+    headerClass: "header-nattis_halloween"
+  },
+  nattis_politik: {
+    title: "Politik",
+    tagline: "Historia, samhälle och politik",
+    headerClass: "header-nattis_politik"
   },
   croonlius: {
     title: "Croonlius",
@@ -88,6 +127,31 @@ const siteMeta = {
         tagline: "Fragments, shadows, and what refused to fit elsewhere",
         headerClass: "header-nattlorden"
       },
+      nattis_elidor: {
+        title: "Elidor",
+        tagline: "A five-track mini-LP based on a book that has meant a lot to me",
+        headerClass: "header-nattis_elidor"
+      },
+      nattis_lisa: {
+        title: "A Lisa for the Soul",
+        tagline: "A collection of thoughts and feelings",
+        headerClass: "header-nattis_lisa"
+      },
+      nattis_familj: {
+        title: "Family",
+        tagline: "A collection about the family - thoughts and feelings",
+        headerClass: "header-nattis_familj"
+      },
+      nattis_halloween: {
+        title: "Halloween",
+        tagline: "A special holiday that has come to mean a lot to us all",
+        headerClass: "header-nattis_halloween"
+      },
+      nattis_politik: {
+        title: "Politik",
+        tagline: "History, society, and politics",
+        headerClass: "header-nattis_politik"
+      },
       croonlius: {
         title: "Croonlius",
         tagline: "Smoke, velvet, and late refrains in old rooms",
@@ -126,11 +190,16 @@ const siteMeta = {
 // En grupp kan få title: { sv: "...", en: "..." } och pages: ["sidnyckel", ...].
 // Gruppen utan pages samlar sektionens övriga sidor, även nytillkomna.
 const fragmentGroups = [
-  { section: "nattlorden", image: "assets/covers/Spiderfell Manor 3k.jpg" },
-  { section: "croonlius", image: "assets/covers/Inside the amber smoke.jpg" },
-  { section: "khellendros", image: "assets/covers/Khellendros.jpg" },
-  { section: "disir", image: "assets/covers/Marie Celeste 1200.jpg" },
-  { section: "rappa", image: "assets/covers/Rappa på Skånetrafiken 1200.jpg" },
   { section: "carro", image: "assets/covers/Saknad 1200.jpg" },
-  { section: "other", image: "assets/ui/normalpil.png" }
+  { section: "croonlius", image: "assets/covers/Inside the amber smoke.jpg" },
+  { section: "disir", image: "assets/covers/Marie Celeste 1200.jpg" },
+  { section: "nattis_elidor", image: "assets/covers/Elidor 3k 2.jpg" },
+  { section: "nattis_lisa", image: "assets/covers/Farväl 3k.jpg" },
+  { section: "nattis_familj", image: "assets/covers/Yule 3k.jpg" },
+  { section: "nattis_halloween", image: "assets/covers/Spiderfell Manor 3k.jpg" },
+  { section: "nattis_politik", image: "assets/covers/cry a river 1200.jpg" },
+  { section: "khellendros", image: "assets/covers/Khellendros.jpg" },
+  { section: "nattlorden", image: "assets/covers/Moonlight moves 1200.jpg" },
+    { section: "rappa", image: "assets/covers/Rappa på Skånetrafiken 1200.jpg" },
+  { section: "other", image: "assets/covers/malmo.jpg" }
 ];

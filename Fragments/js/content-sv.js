@@ -1,112 +1,1842 @@
 const contentSV = {
-
-
-  nattlorden: {
+  carro: {
     about: {
       menuTitle: "Om",
-      title: "Nattlorden",
-      text: `Nattlorden är ett utrymme för sådant som inte riktigt passar någon annanstans.
-
-Det är inte ett projekt byggt kring en enda stil eller ett enda löfte, utan snarare ett namn för musik som fått följa sitt eget spår. Ibland mörkt, ibland märkligt, ibland bara envist olämpligt för tydliga fack.
-
-Här får fragment, enstaka idéer och friare uttryck existera utan att först behöva förklara sig.`,
-      showPlaceholder: false
-    },
-
-    sevenSons: {
-      menuTitle: "Me and seven sons of a gun",
-      title: "Me and seven sons of a gun",
+      title: "Carolines/Gränsland",
       blocks: [
      {
       type: "image",
-      src: "assets/covers/Golf_songcover.jpg",
+      src: "https://granslandet.github.io/staden.png",
       size: "small",
-      caption: "Publicerad 1a juni 2007"
+      caption: `Projektnamn 'Gränsland'`
     },
     {
       type: "text",
-      content: `<i>Skriven den 1 juni 2007 för den sjunde säsongen av SummerTour, tillsammans med Jonas och Jimmy. Detta är en cover från 2025 — ungefär så som jag hade önskat att låten hade kunnat låta redan då. Texten är min, musiken är vår gemensamma.
-
-Omslaget visar, med glimten i ögat, Keri uppställd för golf — som om sporten hade funnits på Hârn.</i>
+      content: `Sångtexter av Caroline Nilsson som jag tonsatt och producerat.
       
-      <a href="https://open.spotify.com/album/0DQZn2PnLovGHxP99uooOU?si=i8kVUY70Tg2tGWXVf5HKbA" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/S4RUiyK3rZ0" target="_blank" rel="noopener noreferrer">YouTube</a>`
+      <a href="https://granslandet.github.io/" target="_blank" rel="noopener noreferrer">Hemsida - Gränsland</a>`
+    }
+     ],
+  showPlaceholder: false
+    },
+    
+
+
+    saknadA: {
+      menuTitle: "Saknad-1: Hon som var så levande nyss",
+      title: "Hon som var så levande nyss",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/Saknad 1200.jpg",
+      size: "small",
+      caption: "Publicerad 13e september 2026"
+    },
+    {
+      type: "text",
+      content: `<i>Text - Caroline Nilsson</i>
+      
+      <a href="https://open.spotify.com/track/25DkkPnVwJeJtCj0qsHsaB?si=b2d254d302194735" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/Tr5P-ctA6Jg" target="_blank" rel="noopener noreferrer">YouTube</a>`
     },
     {
       type: "divider"
     },
     {
       type: "text",
-      content: `The winter is now gone
-The feeling's coming
-I want to get out on the fields of green
-I want to hit the ball way out and longer
-Carry it far away and pick up the points
-Just you try to catch me
-Don't overdo it
-No one's gonna touch me
+      content: `Hur skulle du beskriva henne?
+Hon som var så levande nyss.
 
- This is my year, seven times
- This is true
- Seven times
- Bite like glue
- Seven times
- The sky is blue
- It's SummerTour and it all feels brand new
+Nattens irrande efter henne.
+Hennes doft, hennes skratt.
+Hennes lust till livet.
 
-Shoot out the flagsticks
-Across the sand traps
-Forget the water and split the greens
-Want to get the birdies
-Start to roll in
-Picking up the points at ten plus one
-Just you try to catch me
-Don't overdo it
-No one's gonna touch me
+Alltid så glad, där inget var omöjligt.
+För det var sån hon var.
 
- This is my year, seven times
- This is true
- Seven times
- Bite like glue
- Seven times
- The sky is blue
- It's SummerTour and it all feels brand new
+Hur skulle du beskriva henne?
+Hon som var så levande nyss.
 
-Another season
-Another round
-A lot is gonna happen
-More is to come
-The ball is in the air
-Let's grab the cup
-This seventh time around and we're never gonna stop
+En vän så god.
+En maka, ens tvillingsjäl.
+En mor så älskad.
 
- Seven times
- This is true
- Seven times
- Bite like glue
- Seven times
- The sky is blue
- It's SummerTour and it all feels brand new
+Hur skulle du beskriva henne?
+Hon som var så levande nyss.
 
-This is where I'm heading
-Try to follow
-Yet another record is due to fall
-Seven times on the run
-It's seven times the fun
-Seven times in the sun with the sons of a gun
+En sol på himlen som skiner så klart.
+En vindpust i luften som viskar våra namn.
+Tårar när regnet faller.
+Efter de hon lämnat kvar
+och älskar så högt.
 
- Seven times
- This is true
- Seven times
- Bite like glue
- Seven times
- The sky is blue
- It's SummerTour and it all feels brand new
-
-(This is true)
-(And blue)`
+Det är så jag skulle beskriva henne.
+Hon som var så levande nyss.`
     }
   ],
   showPlaceholder: false
+    },
+
+    saknadB: {
+      menuTitle: "Saknad-2: När livets låga släcks",
+      title: "När livets låga släcks",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/Saknad 1200.jpg",
+      size: "small",
+      caption: "Publicerad 13e september 2026"
+    },
+    {
+      type: "text",
+      content: `<i>Text - Caroline Nilsson</i>
+      
+      <a href="https://open.spotify.com/track/0mvvhyD8m8uTHkte6LdBli?si=8c9f48f86ab64317" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/bfTYxlJ5D_s" target="_blank" rel="noopener noreferrer">YouTube</a>`
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `Hur kan det vara så 
+att du inte finns - mer?
+Hur kan en människa så god
+bara försvinna så fort?
+
+För jag undrar.
+Vem bestämde 
+att ditt liv skulle släckas?
+
+ När livets låga släcks 
+ för en människa så god.
+ Som försvann från denna jord
+ med sitt vackra leende.
+
+ För när livets låga släcks
+ blir livet plötsligt tomt.
+ För du lämnade denna jord
+ ...med ditt leende....
+
+Vi lever med minnet av dig kvar.
+En människa så snäll.
+När vi går på denna jord.
+Ditt leende finns kvar.
+Bland oss 
+som ensamma kvar.
+
+ När livets låga släcks
+ för en människa så god.
+ Som försvann från denna jord
+ med sitt vackra leende.
+
+ För när livets låga släcks
+ blir livet plötsligt tomt.
+ För du lämnade denna jord
+ ...med ditt leende....
+
+Jag vet att du är med .
+Att du följer oss på vår stig.
+Att du inte lämnar oss
+i denna ofantliga sorg.
+När livets låga släcks
+för en människa så god.
+
+Som försvann från denna jord,
+med sitt vackra leende.
+För när livets låga släcks
+blir livet plötsligt tomt.
+För du lämnade denna jord
+..med ditt leende...
+Jag vet att du är där
+och leder Ante sakta framåt.
+
+Att du viskar i hans öra.
+Du vet att han klarar det.
+Du sitter där på barnens sängkant.
+Torkar deras tårar.
+
+ Stryker de ömt över håret.
+ När livets låga släcks 
+ för en människa så god.
+ Som försvann från denna jord
+ med sitt vackra leende.
+ För när livets låga släcks
+ blir livet plötsligt tomt.
+ För du lämnade denna jord
+ ...med ditt leende...`
+    }
+  ],
+  showPlaceholder: false
+    },
+
+    stopp: {
+      menuTitle: "Stopp",
+      title: "Stopp",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/Stopp 1200.jpg",
+      size: "small",
+      caption: "Publicerad 11e oktober 2026"
+    },
+    {
+      type: "text",
+      content: `<i>Text - Caroline Nilsson</i>
+      
+      Metal mix:
+      <a href="https://open.spotify.com/track/31c2cCcxJqFiEra118YI0x?si=7a4d78f29ff94ac8" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/Tw2gmhyla5o" target="_blank" rel="noopener noreferrer">YouTube</a>
+      
+      Softer mix:
+      <a href="https://open.spotify.com/track/2PF33ajrPSKFytmcEpurSG?si=c10c46300e7a473e" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/sAetq0e-GGY" target="_blank" rel="noopener noreferrer">YouTube</a>`
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `Stopp.
+Vrid tillbaka tiden.
+
+Alla måsten du är tvungen att ha,.
+Att livet skulle bli en massa krav.
+Inte som när du var barn.
+När livet var enkelt.
+
+ Stopp —
+ vrid tillbaka tiden.
+ Varför hade vi så bråttom
+ att bli stora?
+ För det var ingen som sa
+ hur det var.
+ Ingen som sa
+ hur det var.
+
+Att smärtan kunde vara så stark.
+Att sorgen kunde kännas
+som om den slets ur bröstet.
+
+Att tårarna aldrig ville ta slut.
+Att  inte våga säga
+hur det var.
+
+ Stopp —
+ vrid tillbaka tiden.
+ Varför hade vi så bråttom
+ att bli stora?
+ För det var ingen som sa
+ hur det var.
+ Ingen som sa
+ hur det var.
+
+För vad skulle hända
+om du bröt ihop?
+När  du tappar kontrollen
+totalt?
+
+Och gråter som ett barn …
+
+För att någon frågar
+hur du mår.
+
+ Stopp —
+ vrid tillbaka tiden.
+ Varför hade vi så bråttom
+ att bli stora?
+ För det var ingen som sa
+ hur det var.
+ Ingen som sa
+ hur det /verkligen/ var.
+
+Att sorgen skulle vara
+så brutal.`
+    }
+  ],
+  showPlaceholder: false
+    },
+
+    whenTomorrowComes: {
+      menuTitle: "When Tomorrow Comes",
+      title: "When Tomorrow Comes",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/When Tomorrow Comes 3-stil 1200.jpg",
+      size: "small",
+      caption: "Publicerad 15e oktober 2026"
+    },
+    {
+      type: "text",
+      content: `<i>Text - Caroline Nilsson</i>
+      
+      <a href="https://open.spotify.com/track/1RPhiFUbi2Mc0ywOB2QnVc?si=11a136f385f24ee7" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/TVK-EEy4s4s" target="_blank" rel="noopener noreferrer">YouTube</a>
+
+      80s pop mix:
+      <a href="https://open.spotify.com/track/5vyjXQWRdFcspUzAq2GEWc?si=9c604db3da54427f" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/f5SZQIYTIew" target="_blank" rel="noopener noreferrer">YouTube</a>
+      
+      80s hair metal mix:
+      <a href="https://open.spotify.com/track/5PrYt3yPxtOczsqflvzwk9?si=a44fdbf70d254651" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/KW6CzOAf4Zo" target="_blank" rel="noopener noreferrer">YouTube</a>
+      `
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `I can see your smile in the sun.
+I can hear you call my name in the wind.
+And when it rains, I wonder
+if it’s you who’s crying.
+
+ So when tomorrow comes
+ without you, my friend,
+ I hope you know I’ll make it through the day.
+ Even if you’re not here,
+ I won’t forget you,
+ for all our lovely memories 
+ will stay with me.
+
+And even though it hurts,
+I can still smile when a memory comes to mind,
+when I take a walk
+down memory lane.
+
+ So when tomorrow comes
+ without you, my friend,
+ I hope you know I’ll make it through the day.
+ Even if you’re not here,
+ I won’t forget you,
+ for all our lovely memories
+ will stay with me.
+
+I remember when Madonna was fat,
+when our children wrote B-F-F in the sand,
+when you got the nickname Jesus
+...
+because I’m walking
+down memory lane.
+
+ So when tomorrow comes
+ without you, my friend,
+ I hope you know I’ll make it through the day.
+ Even if you’re not here,
+ I won’t forget you,
+ for all our lovely memories 
+ will stay with me.
+
+When I think of you,
+I smile.
+I remember you so happy,
+always with the biggest smile.
+That was who you were:
+a beautiful woman
+with the biggest heart and smile
+of anyone 
+I have ever known.
+
+ So when tomorrow comes
+ without you, my friend,
+ I hope you know I’ll make it through the day.
+ Even if you’re not here,
+ I won’t forget you,
+ for all our lovely memories 
+ will stay with me.
+
+/will stay with me./`
+    }
+  ],
+  showPlaceholder: false
+    },
+
+    barnAvVarTid: {
+      menuTitle: "Barn av vår tid",
+      title: "Barn av vår tid",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/Barn av vår tid 1200.jpg",
+      size: "small",
+      caption: "Publicerad 1e december 2026"
+    },
+    {
+      type: "text",
+      content: `<i>Text - Caroline Nilsson</i>
+      
+      <a href="https://open.spotify.com/track/7wKXWKmissWSOlC6bzmWuE?si=daf5a4ab3cdb4905" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/_jb3tjglbXk" target="_blank" rel="noopener noreferrer">YouTube</a>
+      `
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `2026 och man skulle kunna tro
+att vi kommit längre.
+
+För hur ska vi lära våra barn?
+När vi som vuxna inte kan bete oss bättre?
+För hur ska barn av vår tid
+förstå värdet av…
+att vi alla är lika?
+När vuxna inte kan göra det?
+
+ För vi är barn av vår tid.
+ Men hur ser du mig?
+ Jag är ett barn av vår tid.
+
+Så stopp, stanna upp en stund.
+Hur vill du ha det?
+2026?
+Vill du ha en värld där vi vuxna
+inte kan acceptera varandras olikheter?
+
+ För vi är barn av vår tid.
+ Men hur ser du mig?
+ Jag är ett barn av vår tid.
+
+För jag undrar, hur ser du mig?
+Jag som aldrig känt mig annorlunda.
+Känner sen jag fick veta, ett obehag.
+Gillar ni inte varandra
+för olika religioner, läggning -
+ja då undrar jag: hur ser ni på mig då?
+
+ För vi är barn av vår tid.
+ Men hur ser du mig?
+ Jag är ett barn av vår tid.
+
+För jag är ett barn av vår tid.
+2026  där jag trodde vi kommit längre.
+För jag är som hon skulle sagt:
+"Hon är bara liten och svart, nu går vi."
+Eller som när hon letade efter mig:
+"Har du sett en liten brun sak?"
+
+Men det är okej.
+Det har jag aldrig tagit illa vid mig av.
+
+Nä, det säger jag med glimten i ögat.
+
+Stopp, jag vill stanna tiden.
+Där alla är lika mycket värda.
+Oavsett religion, läggning eller hudfärg.
+Där jag inte känner illamående eller obehag.
+För jag trodde verkligen
+att vi 2026 kommit längre.
+
+ För vi är barn av vår tid.
+ Men hur ser du mig?
+ Jag är ett barn av vår tid.
+
+ För vi är barn av vår tid.
+ Men hur ser du mig?
+ Jag är ett barn av vår tid.
+
+Men hur ser du mig?`
+    }
+  ],
+  showPlaceholder: false
+    },
+    
+    vartTogJulkanslanVagen: {
+      menuTitle: "Vart tog julkänslan vägen?",
+      title: "Vart tog julkänslan vägen?",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/todo.jpg",
+      size: "small",
+      caption: "Publicerad e december 2026"
+    },
+    {
+      type: "text",
+      content: `<i>Text - Caroline Nilsson</i>
+      
+      <a href="here" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="here" target="_blank" rel="noopener noreferrer">YouTube</a>
+`
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `Jag sitter på sängkanten 
+och jag är skör.
+Jag känner hur tårarna är nära. 
+Och tröttheten smyger sig på.
+
+Det brukar vara den bästa tiden på året.
+När julmusiken spelas 
+och alla ljusen glittrar.
+Men jag orkar inte, 
+med pynt och ljusen. 
+Är det så här det ska vara?
+
+Jag som alltid älskat, 
+när ljuset det brinner. 
+Jag som pyntat, skrivit julkort.
+Så länge jag kan minnas. 
+
+Det brukar vara den bästa tiden på året.
+När julmusiken spelas 
+och alla ljusen glittrar.
+Men jag orkar inte, 
+med pynt och ljusen. 
+Är det så här det ska vara?
+
+Det sägs att när man är gammal, 
+ja då bryr man sig inte lika mycket längre.
+Men jag är inte så gammal 
+att jag skulle strunta i det än.
+Men jag känner för varje år 
+vart tog julkänslan vägen? 
+
+Det brukar vara den bästa tiden på året.
+När julmusiken spelas 
+och alla ljusen glittrar.
+Men jag orkar inte, 
+med pynt och ljusen. 
+Är det så här det ska vara?
+
+Jag har gjort plats för mitt tomteland.
+Men även om det är den första december så har inget kommit upp.
+
+Det brukar vara den bästa tiden på året.
+När julmusiken spelas 
+och alla ljusen glittrar.
+Men jag orkar inte, 
+med pynt och ljusen. 
+Är det så här det ska vara?
+
+Jag sitter på min sängkant.
+Med alla minnen. 
+Jag är skör och tårarna de brinner av trötthet.
+Jag som alltid brukade älska julen.
+Känner för varje år 
+att det är inte detsamma längre.`
+    }
+  ],
+  showPlaceholder: false
+    }
+    /*
+    nizze: {
+      menuTitle: "title",
+      title: "title",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/todo.jpg",
+      size: "small",
+      caption: "Publicerad 15e oktober 202"
+    },
+    {
+      type: "text",
+      content: `<i>Text - Caroline Nilsson</i>
+      
+      <a href="here" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="here" target="_blank" rel="noopener noreferrer">YouTube</a>
+`
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: ``
+    }
+  ],
+  showPlaceholder: false
+    }
+  */
+    
+  },  
+
+  nattis_elidor: {
+    about: {
+      menuTitle: "Om",
+      title: "Elidor (Nattlorden) ",
+      text: `En femspårs mini-LP baserad på en bok som betytt mycket för mig: Alan Garners Elidor, det gyllene landet (eng. <b>Elidor</b>).
+Pretentiöst? Säkert. Bra? Förhoppningsvis.`,
+      showPlaceholder: false
+    },
+
+    el1: {
+      menuTitle: "Elidor: ENTRY",
+      title: "ENTRY",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/Elidor 3k 2.jpg",
+      size: "small",
+      caption: "Publicerad 26e december 2025"
+    },
+    {
+      type: "text",
+      content: `<i></i>
+      
+      <a href="https://open.spotify.com/track/4MlVj5dUu5DZPJ1VLqDRif?si=7ab57f3db32e4649" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/_t_3PM92UYA?list=OLAK5uy_knEXxbzcohCDq8ql06X3Lhc2gqfGggjvc" target="_blank" rel="noopener noreferrer">YouTube</a>`
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `We were already inside
+before anything changed
+
+The air didn’t move
+but it stopped answering
+
+Nothing closed behind us
+Nothing opened ahead
+
+The space kept its shape
+and lost its agreement
+
+I thought it was quiet
+until I noticed
+
+The absence wasn’t empty
+it was listening
+
+We didn’t arrive
+We remained
+
+And something else
+failed to follow`
+    }
+  ],
+  showPlaceholder: false
+    },
+    el2: {
+      menuTitle: "Elidor: OBJECTS",
+      title: "OBJECTS",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/Elidor 3k 2.jpg",
+      size: "small",
+      caption: "Publicerad 26e december 2025"
+    },
+    {
+      type: "text",
+      content: `<i></i>
+      
+      <a href="https://open.spotify.com/track/6yZQeAhdGsBRlPcAfZK0s3?si=f4ea9e435e134793" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/xHDU1TH8HoQ?list=OLAK5uy_knEXxbzcohCDq8ql06X3Lhc2gqfGggjvc" target="_blank" rel="noopener noreferrer">YouTube</a>`
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `It mattered
+Before it was seen
+
+I know what this is
+You don’t
+
+It had a place
+It had weight
+
+Now it’s just
+what it looks like
+
+I’m holding it
+That’s all
+
+It didn’t change
+Until we did
+
+I’m holding it
+That’s all
+
+It had a place
+It had weight
+
+It mattered
+Before it was seen
+
+Now it’s just
+what it looks like
+
+I know what this is
+You don’t
+
+It didn’t change
+Until we did
+
+I'm holding it
+That's all
+
+It had a place
+It had weight
+
+It mattered
+Before it was seen
+
+Now it’s just
+what it looks like
+
+I know what this is
+You don’t
+
+It didn’t change
+Until we did
+
+It mattered
+Before it was seen
+
+I know what this is
+You don’t
+
+Now it’s just
+what it looks like
+
+I’m holding it
+That’s all
+
+It didn’t change
+Until we did
+
+It mattered
+Before it was seen
+
+Now it’s just
+what it looks like
+
+I’m holding it
+That’s all
+`
+    }
+  ],
+  showPlaceholder: false
+    },
+    el3: {
+      menuTitle: "Elidor: UNWITNESSED",
+      title: "UNWITNESSED",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/Elidor 3k 2.jpg",
+      size: "small",
+      caption: "Publicerad 26e december 2025"
+    },
+    {
+      type: "text",
+      content: `<i></i>
+      
+      <a href="https://open.spotify.com/track/0AUpd2a8fCwhktdHeSo8tz?si=88d21ed2eed143eb" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/hi2F13URGUI?list=OLAK5uy_knEXxbzcohCDq8ql06X3Lhc2gqfGggjvc" target="_blank" rel="noopener noreferrer">YouTube</a>`
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `I told you
+what I saw
+
+I used the words
+we have
+
+You looked at me
+like I was finished
+
+and turned away
+to something real
+
+If no one believes me
+does it still count
+
+if it only happened
+to me
+
+I’m not asking you
+to follow
+
+I’m asking
+if you heard me
+
+I didn’t ask
+to be first
+
+I didn’t know
+it would last
+
+you said
+nothing changed
+
+but you weren’t
+there
+
+If no one believes me
+does it still count
+
+if it only happened
+to me
+
+I’m not asking you
+to follow
+
+I’m asking
+if you heard me
+
+I kept it
+the same
+
+so it wouldn’t
+frighten you
+
+I left out
+what broke
+
+and called it
+enough
+
+If no one believes me
+does it still count
+
+if it only happened
+to me
+
+I’m not asking you
+to follow
+
+I’m asking
+if you heard me
+
+I can carry it
+alone
+
+but that doesn’t
+make it lighter`
+    }
+  ],
+  showPlaceholder: false
+    },
+    el4: {
+      menuTitle: "Elidor: DEGRADATION",
+      title: "DEGRADATION",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/Elidor 3k 2.jpg",
+      size: "small",
+      caption: "Publicerad 26e december 2025"
+    },
+    {
+      type: "text",
+      content: `<i></i>
+      
+      <a href="https://open.spotify.com/track/30t0AJ8eOovFa1ltPvo9nA?si=8ca5637b5bcf49e5" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/4hYYQd6ttBU?list=OLAK5uy_knEXxbzcohCDq8ql06X3Lhc2gqfGggjvc" target="_blank" rel="noopener noreferrer">YouTube</a>`
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `I said it
+the same way
+
+so you could hear
+the shape of it
+
+I left out
+what hurt
+
+I kept the rest
+intact
+
+I said it
+the same way
+
+so you could hear
+the shape of it
+
+I kept the rest
+intact
+
+I said it
+the same
+
+so you could
+the shape
+
+I kept
+intact
+
+said
+same
+
+could
+shape
+
+kept`
+    }
+  ],
+  showPlaceholder: false
+    },
+    el5: {
+      menuTitle: "Elidor: RESIDUAL",
+      title: "RESIDUAL",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/Elidor 3k 2.jpg",
+      size: "small",
+      caption: "Publicerad 26e december 2025"
+    },
+    {
+      type: "text",
+      content: `<i></i>
+      
+      <a href="https://open.spotify.com/track/3aewMBXRp9cXrKplZuwbPf?si=f584f6969cc34480" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/hW6cu0SeLJY?list=OLAK5uy_knEXxbzcohCDq8ql06X3Lhc2gqfGggjvc" target="_blank" rel="noopener noreferrer">YouTube</a>`
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `there is still
+something here
+
+it doesn’t
+ask
+
+it remains
+without weight
+
+not enough
+to follow
+
+is still
+something here
+
+it doesn’t
+
+it remains
+without weight
+
+not enough
+
+not enough
+to follow`
+    }
+  ],
+  showPlaceholder: false
+    }
+  },
+
+  nattis_lisa: {
+    about: {
+      menuTitle: "Om",
+      title: "En lisa för själen (Nattlorden)",
+      text: `Ett helt album med tio spår: intim, visbaserad singer-songwriter-pop med den svenska vistraditionen i ryggen.`,
+      showPlaceholder: false
+    },
+
+farval1: {
+      menuTitle: "FtV: 1. Stanna lite längre",
+      title: "Stanna lite längre",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/Farväl 3k.jpg",
+      size: "small",
+      caption: "Publicerad 3e mars 2026"
+    },
+    {
+      type: "text",
+      content: `<a href="https://open.spotify.com/track/5LsjjXw6wFcmQRZA41uxON?si=1b2447190649494a" target="_blank" rel="noopener noreferrer">Spotify</a> `
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `Du sitter kvar vid samma bord
+Med kaffet som har kallnat nu
+Jag låtsas läsa tidningen
+Men någonting handlar om dig, eller hur
+
+Du säger att det är komplicerat
+Som om det vore ett främmande ord
+Jag nickar lite förstående
+Fast hjärtat slår ganska hårt
+Vi pratar om väder och resor
+Om vänner vi nästan minns
+Men under varje andetag
+Är det något mer som finns
+
+Och jag undrar om du märker
+Hur nära dina händer är
+Det är farligt att vara modig
+När man sitter sådär
+
+ För jag vill sitta kvar här
+ När staden långsamt somnar in
+ Höra dig säga mitt namn
+ Som om det faktiskt betyder någonting
+ Vi behöver inga löften
+ Inga stora ord att ta
+ Bara stanna lite längre
+ Än vad vi brukar göra
+
+Du ler åt något jag säger
+Som om jag var lite klok
+Och plötsligt känns hela rummet
+Som en alldeles egen bok
+Jag tänker att det är märkligt
+Hur svårt det ska vara ibland
+Att bara låta känslan
+Få vila i ens hand
+
+Om du flyttar stolen närmare
+Skulle världen ändra form
+Eller är vi bara rädda
+För det som känns för varmt och norm
+
+ För jag vill sitta kvar här
+ När staden långsamt somnar in
+ Höra dig säga mitt namn
+ Som om det faktiskt betyder någonting
+ Vi behöver inga löften
+ Inga stora ord att ta
+ Bara stanna lite längre
+ Än vad vi brukar göra
+
+Tänk om det enkla är det svåra
+Att våga stanna kvar
+Utan att veta hur det slutar
+Utan att fly sitt svar
+Jag är inte ute efter evigt
+Bara efter ärligt nu
+Så säg det lite tystare
+Om du känner som jag gör, du med
+
+Så låt oss sitta kvar här
+Tills morgonen försiktigt gryr
+Hålla fast i tystnaden
+Som om den var allt vi styr
+Vi behöver inga löften
+Låt det vara som det är
+Bara stanna lite längre
+Och möta mig här`
+    }
+  ],
+  showPlaceholder: false
+    },
+    farval2: {
+      menuTitle: "FtV: 2. Nästan som en saga",
+      title: "Nästan som en saga",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/Farväl 3k.jpg",
+      size: "small",
+      caption: "Publicerad 3e mars 2026"
+    },
+    {
+      type: "text",
+      content: `<a href="https://open.spotify.com/track/7v8T8zOx6xpB8XG15eawx7?si=005b4a5916a24e96" target="_blank" rel="noopener noreferrer">Spotify</a>`
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `Vi satt vid ett bord nära fönstret
+Regnet ritade spår på glaset
+Du log som om världen var enkel
+Som om allt redan var sagt
+
+Du sa att vägar bara böjer
+Inte bryts när tiden går
+Jag trodde nästan på berättelsen
+Du målade mellan dina ord
+
+Och varje steg vi tog den kvällen
+Kändes lätt och lite farligt
+Som om natten visste mer än vi
+
+ Det var nästan som en saga
+ Nästan som en dröm som höll
+ Dina händer runt mitt skratt
+ Och världen stod så still
+
+Men sagor glider långsamt bort
+När morgonen blir klar
+Och kvar finns bara hjärtats spår
+Av hur nära vi var
+
+Vi gick längs gator utan brådska
+Staden andades i blått
+Du talade om framtida somrar
+Som om löften redan nått
+
+Jag hörde varje liten tvekan
+Mellan orden som du sa
+Men jag följde ändå med
+
+ Det var nästan som en saga
+ Nästan som en dröm som höll
+ Dina händer runt mitt skratt
+ Och världen stod så still
+
+Men sagor glider långsamt bort
+När morgonen blir klar
+Och kvar finns bara hjärtats spår
+Av hur nära vi var
+
+Kanske var det bara stunden
+Som lånade våra namn
+Två förbipasserande hjärtan
+I samma lilla hamn
+
+ Det var nästan som en saga
+ Nästan som en dröm som höll
+ Dina händer runt mitt skratt
+ Och världen stod så still
+
+Och även när du vände om
+Och gatan låg så bar
+Så visste jag att något sant
+Hade varit där
+
+Regnet tystnar över staden
+Fönstret speglar bara mig
+Men någonstans i nattens minne
+Går du fortfarande bredvid`
+    }
+  ],
+  showPlaceholder: false
+    },
+    farval3: {
+      menuTitle: "FtV: 3. Berör",
+      title: "Berör",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/Farväl 3k.jpg",
+      size: "small",
+      caption: "Publicerad 3e mars 2026"
+    },
+    {
+      type: "text",
+      content: `<a href="https://open.spotify.com/track/2cXETRzuQUuDFKML6Bu81A?si=8e44de0b58dc4562" target="_blank" rel="noopener noreferrer">Spotify</a> `
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `När kvällen faller stilla över stan
+och lampor speglar sig i vattenytan
+
+Jag trodde länge att jag stod helt fri
+att inga ord kunde nå in till mig
+Men något händer när du ser på mig
+som om min värld blir mjukare igen
+
+Och varje steg jag tar mot dig
+känns som ett löfte utan krav
+
+ Varje gång du rör vid mig
+ stannar tiden där vi är
+ alla ljud blir långt ifrån
+ bara hjärtat stannar kvar
+ Och jag vet inte hur
+ du gör världen så varm
+ men varje gång du rör vid mig
+ vill jag stanna i din famn
+
+Du säger lite men jag hör ändå
+en stilla ton i allt du låter bli
+Det finns en plats mellan dina ord
+där jag kan vila utan att förstå
+
+Och när du lutar dig mot mig
+försvinner allt jag bar på nyss
+
+ Varje gång du rör vid mig
+ stannar tiden där vi är
+ alla ljud blir långt ifrån
+ bara hjärtat stannar kvar
+ Och jag vet inte hur
+ du gör världen så varm
+ men varje gång du rör vid mig
+ vill jag stanna i din famn
+
+Kanske är det bara vi
+och en natt som andas lugnt
+Men i det lilla ögonblicket
+känns allting plötsligt sant
+
+ Varje gång du rör vid mig
+ stannar tiden där vi är
+ alla ord jag inte sagt
+ svävar tyst i luften här
+ Och jag vet inte hur
+ allt blir stilla och klart
+ men varje gång du rör vid mig
+ slår mitt hjärta lite starkt
+
+Så om morgonen en dag
+för oss åt olika håll
+minns jag värmen i din hand
+när världen stod helt still`
+    }
+  ],
+  showPlaceholder: false
+    },
+    farval4: {
+      menuTitle: "FtV: 4. Förklädnad",
+      title: "Förklädnad",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/Farväl 3k.jpg",
+      size: "small",
+      caption: "Publicerad 3e mars 2026"
+    },
+    {
+      type: "text",
+      content: `<a href="https://open.spotify.com/track/4E1QsbgaZzuVq7WcuNfR1H?si=6c5ae0b56846430a" target="_blank" rel="noopener noreferrer">Spotify</a>`
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `Det är sent och köket andas tyst
+Skuggor lutar mot vår vägg
+Du ser på mig som om du undrar
+Vem jag är när ljuset släcks
+
+Vi delar samma kudde varje natt
+Samma gamla radio
+Men bakom dina ögon finns en fråga
+Som jag aldrig vågat nå
+
+Du säger att du hör mig skratta
+Men inte vad jag menar
+Att varje ord jag ger dig
+Kanske döljer något mera
+
+Om jag rör vid din hand
+Drar du den då bort?
+Är vi ärliga nu
+Eller spelar vi två kort?
+
+ Älskling, är jag bara en förklädnad?
+ En bild du håller kvar?
+ Ser du mig eller någon annan
+ När du säger att jag är din?
+ Säg mig, vem står framför dig
+ När natten faller in?
+
+Vi talar om framtiden ibland
+Som om den redan hänt
+Men mellan varje löfte finns en tvekan
+Som vi inte riktigt känt
+
+Jag letar efter sanningen
+I sättet du säger mitt namn
+Som om varje stavelse
+Bär spår av något annat land
+
+Om du kysser min kind
+Är det mig du nått?
+Eller bilden av den
+Du en gång förut förstått?
+
+ Älskling, är jag bara en förklädnad?
+ En dröm som bleknar bort?
+ Ser du mig när jag står nära
+ Eller någon av en annan sort?
+ Säg mig, vem är jag för dig
+ När mörkret blivit vårt?
+
+Vi kan stå här nakna i sanningen
+Utan masker, utan spel
+Om du vågar se mig falla
+Och älska mig ändå, trots fel
+
+Låt oss släppa alla roller
+Alla ord vi lärt oss le
+För jag vill inte vara någon
+Du bara låtsas se
+
+ Älskling, jag vill vara utan förklädnad
+ Inget mer att gömma kvar
+ Se mig som jag är i ljuset
+ Och i det som kräver svar
+ Håll mig utan tvekan nu
+ Och säg att det är jag du har
+
+Så säg att det är jag du har
+När natten faller kvar`
+    }
+  ],
+  showPlaceholder: false
+    },
+    farval5: {
+      menuTitle: "FtV: 5. Tyck synd",
+      title: "Tyck synd",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/Farväl 3k.jpg",
+      size: "small",
+      caption: "Publicerad 3e mars 2026"
+    },
+    {
+      type: "text",
+      content: `<a href="https://open.spotify.com/track/5Jj4IG8JDMFuZbCrkdO05q?si=f422a0eb3b594c2a" target="_blank" rel="noopener noreferrer">Spotify</a>`
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `Du sitter kvar när lampan slocknar ner
+Som om natten inte riktigt ser
+Hur dina tankar springer bort
+Från allt som gör för ont
+
+Du bär ett leende som skydd
+En tunn och nästan genomskinlig sköld
+Och alla tror du klarar allt
+För du ber ju aldrig om hjälp
+
+Du säger att det ordnar sig
+Att tiden löser upp var sten
+Men i ditt rum av tyst minut
+Växer en ensam scen
+
+Och jag ser hur du håller andan
+Som om världen vägde mer
+Än dina axlar borde bära
+Mer än någon ser
+
+ Tyck synd om barnet inom dig
+ Som aldrig riktigt fick va fri
+ Som lärde sig att stå så still
+ När stormen drog förbi
+
+ Tyck synd om hjärtat som var litet då
+ Som lovade att inte gråta mer
+ Du får vara svag här hos mig
+ Jag stannar, jag ser
+
+Du skrattar bort en sprucken dröm
+Säger "det där var inget alls"
+Men varje gång du vänder dig
+Blir rummet lite kallt
+
+Du gömmer alla gamla brev
+I lådor märkta "sen" och "snart"
+Som om det fanns en bättre dag
+Där allt blir uppenbart
+
+Och jag vet att du är stark nu
+Men styrka kan bli hård
+När man aldrig får vara liten
+Aldrig sårbar, aldrig svår
+
+ Tyck synd om barnet inom dig
+ Som stod för tyst i varje rum
+ Som svalde ord och gjorde sig
+ Så lagom, aldrig dum
+
+ Tyck synd om hjärtat som var litet då
+ Som trodde kärlek var ett krav
+ Du får luta dig mot mig i kväll
+ Du behöver inget svar
+
+Tänk om du släppte taget
+Om allt du måste va
+Tänk om du vågar falla
+Och lita på att nån är kvar
+
+Det finns en famn för tröttna själar
+En röst som säger: stanna här
+Du är inte skyldig världen
+Mer än det du är
+
+ Tyck synd om barnet inom dig
+ Och håll det varsamt i din hand
+ Låt ingen säga en gång till
+ Att känslor inte kan
+
+ Tyck synd om hjärtat som var litet då
+ Och ge det det som aldrig blev
+ Du får vara mjuk här hos mig
+ Det är så vi överlever
+
+Så stanna kvar när lampan slocknar ner
+Låt natten se det ingen ser
+Du är inte ensam nu
+Jag är här`
+    }
+  ],
+  showPlaceholder: false
+    },
+    farval6: {
+      menuTitle: "FtV: 6. Sjuk",
+      title: "Sjuk",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/Farväl 3k.jpg",
+      size: "small",
+      caption: "Publicerad 3e mars 2026"
+    },
+    {
+      type: "text",
+      content: `<a href="https://open.spotify.com/track/7vqBLKdrfuYtFWc18f5uIF?si=c2384f47fd3f4bd4" target="_blank" rel="noopener noreferrer">Spotify</a>`
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `Jag hör din röst i tomma rum
+Som ekon mellan natt och dag
+En viskning som inte vill försvinna
+Fast jag försöker vara stark
+
+Klockan går men tiden står
+Varje steg känns lika tungt
+Dina ord bränner under huden
+Som om hjärtat slog för hårt och för ungt
+
+Och jag ler som om allt är bra
+Spelar modig inför alla andra
+Men när mörkret faller ner
+Är det bara du som vandrar
+
+ Jag är sjuk av att sakna dig
+ Sjuk av varje andetag
+ Det är som om världen lutar
+ Och jag faller varje dag
+ Jag är sjuk av våra minnen
+ De lämnar mig aldrig i fred
+ Om kärlek är en eld som brinner
+ Är jag askan som blev kvar här bredvid
+
+Jag går förbi där vi en gång stod
+Ser skuggor i varje vrå
+Allt vi byggde upp tillsammans
+Är nu något jag inte kan nå
+Jag talar högt om nya drömmar
+Om framtid utan din hand
+Men sanningen spricker i sömmar
+När jag hör vårt namn ibland
+
+Och jag vet att jag borde gå
+Lämna allt vi någonsin lovat
+Men mitt hjärta slår ditt namn
+Som om inget någonsin var brutet
+
+ Jag är sjuk av att sakna dig
+ Sjuk av varje andetag
+ Det är som om världen lutar
+ Och jag faller varje dag
+ Jag är sjuk av våra minnen
+ De river upp mitt inre hav
+ Om kärlek är en öppen himmel
+ Är jag stormen du lämnade kvar
+
+Hur botar man en längtan
+Som växer när man ber den gå
+Hur tystar man ett hjärta
+Som bara vill förstå
+Jag ropar fast du inte hör
+Jag viskar fast du gått
+Och varje natt jag blundar
+Är det dig jag håller om
+
+ Jag är sjuk av att sakna dig
+ Sjuk men lever ändå
+ Med ditt namn som bränner
+ I varje slag som slår
+ Jag är sjuk av våra minnen
+ Men de är allt jag har
+ Om kärlek var mitt andetag
+ Så är jag utan luft kvar
+
+Och när morgonen kommer
+Står jag ensam där igen
+Sjuk av dig i varje tanke
+Tills natten faller än
+`
+    }
+  ],
+  showPlaceholder: false
+    },
+    farval7: {
+      menuTitle: "FtV: 7. Dyrbara ting",
+      title: "Dyrbara ting",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/Farväl 3k.jpg",
+      size: "small",
+      caption: "Publicerad 3e mars 2026"
+    },
+    {
+      type: "text",
+      content: `<a href="https://open.spotify.com/track/7BJEA7xmQ9i3mOIjeLJ6Ze?si=ebfe87d969c14824" target="_blank" rel="noopener noreferrer">Spotify</a>`
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `Det finns ett rum jag aldrig öppnar
+Där orden bränner som eld
+Där skratten ekar tomma
+Och ingen vill veta vem jag var
+
+De sa att jag var för mycket
+För högljudd, för svag, för fri
+Jag bar deras blickar som stenar
+I fickorna inuti
+
+Jag lärde mig stå helt stilla
+När marken skakade under mig
+Log som om inget kändes
+Fast hjärtat ropade nej
+
+Men varje gång jag böjde mig
+Växte en storm i mitt bröst
+En viskning genom mörkret:
+Du är mer än deras röst
+
+ Jag är inte deras dyrbara ting
+ Inte en skärva de kan slå itu
+ Jag är blodet som brusar i natten
+ En eld som vägrar ge upp nu
+
+ Och alla ord de kastade
+ Faller som damm omkring
+ Jag är inte deras dyrbara ting
+
+De ville forma min spegel
+Så den passade deras bild
+En lydig skugga i hörnet
+En längtan som hölls still
+
+Men under huden brann något
+En hunger efter luft
+Ett namn som ingen kunde
+Ta ifrån min egen röst
+
+Och varje sår de lämnade
+sprickor där ljus kom in
+En sanning jag bar i tystnad:
+Jag tillhör bara mig själv, min vän
+
+ Jag är inte deras dyrbara ting
+ Inte en dröm de kan kasta bort
+ Jag är stegen över isen
+ När vintern varit alltför hård
+
+ Och alla murar de byggde
+ Rämnar inför min sång
+ Jag är inte deras dyrbara ting
+
+Om jag darrar är det vinden
+Inte rädslan som styr
+Om jag gråter är det styrka
+Som bryter sig ur
+
+Jag bär mina ärr som fanor
+I ett land som glömt mitt namn
+Men jag står kvar i stormen
+Med hjärtat i min hand
+
+ Jag är inte deras dyrbara ting
+ Inte en skugga i någon annans ljus
+ Jag är rösten som vägrar tystna
+ När natten försöker göra mig tyst
+
+ Och alla kedjor de smidde
+ Rostar sönder runt min sång
+ Jag är inte deras dyrbara ting
+
+Det finns ett rum som nu är öppet
+Där jag andas utan tvång
+Där mitt namn får klinga fritt
+I min egen sång
+`
+    }
+  ],
+  showPlaceholder: false
+    },
+    farval8: {
+      menuTitle: "FtV: 8. Aldrig förgöra mig",
+      title: "Aldrig förgöra mig",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/Farväl 3k.jpg",
+      size: "small",
+      caption: "Publicerad 3e mars 2026"
+    },
+    {
+      type: "text",
+      content: `<i>Tillägnad Björn Afzelius. Jag är övertygad om att han hade haft en hel del att säga om världen så som den ser ut i dag.</i>
+      
+      <a href="https://open.spotify.com/track/6fPP7juYRzUw0bJaZs2aH3?si=8dfbd4e64ef14408" target="_blank" rel="noopener noreferrer">Spotify</a>`
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `Jag hör dina steg i korridoren
+Som ekar genom varje rum
+En skugga över våra drömmar
+En röst som säger: böj dig, var stum
+
+Du talar om trygghet och ordning
+Om murar som skyddar vårt land
+Men bakom de välvalda fraserna
+Finns järn i din öppna hand
+Vi ser hur du formar berättelsen
+Till något vi knappt känner igen
+Du kallar det folkets vilja
+Men folket är mer än din penna
+
+Och varje gång vi tvekar
+Blir natten lite mer kompakt
+Men under ytan växer
+En kraft du aldrig har haft
+
+ Du kan försöka förgöra mig
+ Krossa min tro och mitt namn
+ Men jag står kvar när stormen drar
+ Med hjärtat i öppen famn
+ Du kan försöka tysta mig
+ Släcka varenda låga i mig
+ Men så länge sanningen andas
+ Kan du aldrig förgöra mig
+
+Du pekar ut en fiende
+Ger rädslan ett ansikte
+Så vi ska glömma frågorna
+Om makt och ansvar och svek
+Du bygger dina höga torn
+Av löften utan grund
+Men marken under fötterna
+Tillhör varenda en av oss
+
+Och varje gång du hotar
+Blir vi lite mer beredda
+För frihet föds i skuggor
+När ljuset blir förvridet
+
+ Du kan försöka förgöra mig
+ Krossa min tro och mitt namn
+ Men jag står kvar när stormen drar
+ Med hjärtat i öppen famn
+ Du kan försöka tysta mig
+ Släcka varenda låga i mig
+ Men så länge sanningen andas
+ Kan du aldrig förgöra mig
+
+Om jag faller finns det andra
+Som bär min sång vidare
+För varje gång du slår oss ner
+Reser vi oss starkare
+Vi är mer än dina rubriker
+Mer än din strategi
+Vi är röster i mörkret
+Som kräver vår demokrati
+
+ Du kan försöka förgöra mig
+ Krossa min tro och mitt namn
+ Men vi står kvar när stormen drar
+ Med hjärtan i öppen famn
+ Du kan försöka tysta oss
+ Men ekot lever kvar i dig
+ Så länge friheten andas
+ Kan du aldrig förgöra mig
+
+Och när din makt har bleknat bort
+Står sången ändå fri
+En enkel röst i vinden
+Som vägrar låta bli`
+    }
+  ],
+  showPlaceholder: false
+    },
+    farval9: {
+      menuTitle: "FtV: 9. Farväl till vapnen",
+      title: "Farväl till vapnen",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/Farväl 3k.jpg",
+      size: "small",
+      caption: "Publicerad 3e mars 2026"
+    },
+    {
+      type: "text",
+      content: `<a href="https://open.spotify.com/track/0PHsVkHSmFWBJStvR579fx?si=765c7d8073d74999" target="_blank" rel="noopener noreferrer">Spotify</a>`
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `Vi stod så länge på varsin kant
+ord som föll som regn
+ingen vann, ingen gick
+bara tystnaden igen
+
+Alla våra små försvar
+alla våra hårda svar
+blev till murar mellan oss
+fast vi stod så nära kvar
+Jag såg tröttheten i din blick
+du såg den i min
+som om båda visste
+att striden inte leder hem
+
+Och någonstans i allt vi sa
+fanns något som blev kvar
+något stilla, något sant
+som aldrig riktigt försvann
+
+ Så lägger vi ner våra vapen nu
+ låter stoltheten få gå
+ för allt jag vill när dagen dör
+ är att du ändå står här då
+ Om världen skaver hårt ibland
+ och vägen känns för lång
+ räcker det att vi två minns
+ att en vän är starkare än ett bråk
+
+Vi bar orden som stenar
+genom varje gammalt sår
+men i mellanrummen fanns
+allt det vi aldrig förstår
+Hur man hittar hem igen
+utan att vinna först
+hur ett enkelt "stanna kvar"
+kan betyda allra mest
+
+Och kanske var det allt vi behövde
+att tystna en stund
+för att höra hjärtat slå
+bakom allt vårt försvar
+
+ Så lägger vi ner våra vapen nu
+ låter stoltheten få gå
+ för allt jag vill när dagen dör
+ är att du ändå står här då
+ När framtiden öppnar sig
+ som en morgon efter regn
+ vet jag att vi hittar fram
+ så länge du är min vän
+
+Alla år vi nästan tappat bort
+allt som ändå höll oss kvar
+kanske var det bara vägen
+till att förstå vad vi har
+
+ Så låt oss lägga ner våra vapen nu
+ ingen strid är värd vår tid
+ för i allt som väntar längre fram
+ vill jag gå där bredvid
+ Om mörkret skulle komma igen
+ och orden känns för små
+ vet jag att vi hittar hem
+ så länge vi två består
+
+Och när allt till slut blir stilla
+efter varje storm vi sett
+är det enkelt när jag tänker
+du är den bäste jag har mött`
+    }
+  ],
+  showPlaceholder: false
+    },
+    farval10: {
+      menuTitle: "FtV: 10. Tänk om...",
+      title: "Tänk om...",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/Farväl 3k.jpg",
+      size: "small",
+      caption: "Publicerad 3e mars 2026"
+    },
+    {
+      type: "text",
+      content: `<a href="https://open.spotify.com/track/4zYes4wkFqVvc92Xry1Ial?si=93b4a94b07aa4df5" target="_blank" rel="noopener noreferrer">Spotify</a>`
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `Mm, en stilla morgon andas långsamt nu
+
+Tänk om gatorna var öppna
+Inte låsta av vårt tvivel
+Om vi delade på orden
+Som om tiden var snäll
+
+Kanske är det inte svårare
+Än att våga se varann
+Mellan rädslan och försvaret
+Finns en plats där hjärtat kan
+
+Föreställ dig, bara känn
+Att vi faller mjukt tillsammans
+Ingen kamp att vinna än
+Bara liv i samma andning
+
+Jag har sett hur drömmar tystnar
+När vi tror att hopp är slut
+Men i små, försiktiga steg
+Hittar modet alltid ut
+
+Vi är mer än våra murar
+Mer än namn och gamla sår
+När vi lyssnar utan svar
+Är vi redan där vi står
+
+Föreställ dig, bara känn
+Hur vi delar samma himmel
+Ingen roll vem som är vem
+När vi möts i samma enkelhet
+
+Om jag sjunger lågt i natten
+Är du kvar och hör min ton
+Kanske räcker det för världen
+Med en ärlig, enkel sång
+
+Föreställ dig, stanna kvar
+I ett ögonblick av nåd
+Vi behöver inte mer
+Än att tro på det vi har
+
+Så jag viskar, inte ber
+Vi kan börja här, med fred`
+    }
+  ],
+  showPlaceholder: false
+    }
+
+},  
+
+nattis_halloween: {
+    about: {
+      menuTitle: "Om",
+      title: "Halloween (Nattlorden)",
+      text: `En speciell högtid som kommit att betyda mycket för oss alla.`,
+      showPlaceholder: false
     },
 
     welcome: {
@@ -181,6 +1911,129 @@ it’s safer on the marble floor.`
     }
   ],
   showPlaceholder: false
+    },
+
+    someAssemblyRequired: {
+      menuTitle: "Some assembly required...",
+      title: "Some assembly required...",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/Some assembly required 1200.jpg",
+      size: "small",
+      caption: "Publicerad 17e oktober 2026"
+    },
+    {
+      type: "text",
+      content: `<i></i>
+      
+      <a href="https://open.spotify.com/track/5J5FzurPjOxMj7dcS4kBXd?si=a6532c5ec5ce403f" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/HAyctnOjOTA?list=OLAK5uy_nPnNoEMcIAIcN2TSau9CjylD-KLDTHAys" target="_blank" rel="noopener noreferrer">YouTube</a>`
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `Before we start -
+if anybody recognises a relative,
+please wait until the end.
+
+They raised me up on Halloween
+From several shallow graves.
+The doctor said, “Why buy things new?
+Just think of what this saves!”
+My jaw belonged to someone who
+Had never learnt to stop.
+They buried him on Saturday -
+By Sunday, rents were up.
+
+My left hand was a pickpocket’s;
+They took it for his crimes.
+It seems to feel entitled to
+Your watch at certain times.
+
+ Some assembly required,
+ Some discretion advised.
+ The picture on the packaging
+ Was rather idealised.
+ I’m not the man I used to be,
+ Nor were the other nine.
+ If something here belongs to you,
+ Please form an orderly line.
+
+My pelvis was a lady’s,
+A celebrated belle.
+It still remembers how to dance;
+My feet remember hell.
+The left one was a sailor’s,
+The right, a parish priest’s.
+One takes me to the waterfront;
+The other flees the feasts.
+
+My knees belonged to someone who
+Would kneel for any fee.
+They’ve offered me a cabinet post -
+Without consulting me.
+
+ Some assembly required,
+ Some discretion advised.
+ The picture on the packaging
+ Was rather idealised.
+ I’m not the man I used to be,
+ Nor were the other nine.
+ If something here belongs to you,
+ Please form an orderly line.
+
+I asked him for a backbone
+From a statesman of renown.
+He searched the whole of Westminster;
+There wasn’t one around.
+He gave me an accountant’s:
+It keeps me stiff and straight.
+And though I’m dead, apparently
+My tax return is late.
+
+My skull was once a critic’s;
+It disapproves of this.
+My neck belonged to someone hanged -
+A strange thing to reminisce.
+My ribs came from a miser,
+And every time I cough,
+They clutch a little tighter,
+Lest something should fall off.
+
+I asked about a refund.
+He said, “I fear you’ll find
+We can’t accept returns from those
+Who’ve had a change of mind.”
+
+ Some assembly required,
+ Some discretion advised.
+ The picture on the packaging
+ Was rather idealised.
+ I’m not the man I used to be,
+ Nor were the other nine.
+ If something here belongs to you,
+ Please form an orderly line.
+
+Happy Halloween.
+Do leave something in the collection plate.
+
+My left hand will collect it anyway.`
+    }
+  ],
+  showPlaceholder: false
+    }
+
+
+  },
+
+  nattis_familj: {
+    about: {
+      menuTitle: "Om",
+      title: "Familj",
+      text: `Personligt och familjärt, så väl glädjeämnen som sorg och saknad.`,
+      showPlaceholder: false
     },
 
     dlr1: {
@@ -325,86 +2178,6 @@ I svart och läder står vi två i brand,
 ett tyst förbund i hjärta och hand.
 Och när gryningen söker oss förgäves där,
 håller vi kvar det mörker som är bara vårat — här.`
-    }
-  ],
-  showPlaceholder: false
-    },
-
-    orion: {
-      menuTitle: "Starship Orion - Olof Möller tribute",
-      title: "Starship Orion - Olof Möller tribute",
-      blocks: [
-     {
-      type: "image",
-      src: "assets/covers/Starship Orion 3k.jpg",
-      size: "small",
-      caption: "Publicerad 10e december 2025"
-    },
-    {
-      type: "text",
-      content: `<i>Det här <b>ÄR</b> löjligt - och det skall vara löjligt! 
-      
-      This is ridiculous — and it is meant to be ridiculous.
-
-I was demonstrating to a colleague how music can be made with AI assistance, but instead of just spitting out something from a few random words, I asked ChatGPT to help write lyrics based on Olof Möller’s Starship Orion books: Swedish pulp sci-fi of the cheapest and most wonderful kind. If anyone claims AI cannot handle humor, think again.
-
-It was only supposed to be a demo, but the result was too good to throw away. Or rather: the Swedish version turned out so entertaining that it demanded to be translated and released.
-
-The cover naturally had to follow the same deliberately “ridiculous” spirit as the original artwork on Olof’s books.
-
-How do you prompt this kind of delightful nonsense?
-"Retro space-opera anthem, upbeat, playful, slightly dramatic, 1950s sci-fi film score meets light orchestral adventure, bright brass, theremin glides, quirky percussion, steady mid-tempo beat, fun and energetic rather than epic, lean into pulp-sci-fi charm..."</i>
-      
-      <a href="https://open.spotify.com/album/2Zh5Q4RQxdtNzsqLSm03Ae?si=9HAxmSAQRk-7zFbU8eUylQ" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/U01UI63dIc0?list=OLAK5uy_nQAUMlUD3rBnm1o3qYLpTr1SnTRYm-kSs" target="_blank" rel="noopener noreferrer">YouTube</a>`
-    },
-    {
-      type: "divider"
-    },
-    {
-      type: "text",
-      content: `Silver’s burning round Orion,
-gravity bends because it can.
-The captain shouts, “Hold steady now!”
-—but space just tilts and mutters, “Nah…”
-The radar pings something hideous,
-a hostile fleet, completely ridiculous.
-“Leak the beam, Steve! Count to three!”
-While coffee floats rebelliously.
-
-And where’d the manual go this time?
-Someone filed it under “cosmic crime.”
-The Federation still believes
-that somehow, someday, we’ll achieve
-the art of making Engine Three… breathe.
-
- Ooooh… Orion!
- Fire the converters, keep the timeline straight!
- Ooooh… Orion!
- Punch the stars until they co-operate!
- We’re sailing through the cosmos in a ship of mild despair,
- yet looking rather stylish in interstellar air!
-
-The janitor yells, “Who stole my wrench?!”
-The coolant pipes start singing in French.
-A meteor swarm decides to play
-a percussion piece by B-movie cliché.
-But Wilson grins, serene and sure:
-“This is Tuesday — nothing more.
-Relax, we’ve solved far worse before.
-Just throw it in the hypers-core.”
-
-And through the tech-chaos and din
-Steve feels a warmth begin within:
-“If spacetime cracks and falls apart,
-we’ll simply tape it, part by part,
-and hope no one reviews that chart…”
-
- Ooooh… Orion!
- Fire the converters, keep the timeline straight!
- Ooooh… Orion!
- Punch the stars until they co-operate!
- ’Cause future life is easy with a trusty proton spike,
- and optimism glowing brighter than a startled quark on strike!`
     }
   ],
   showPlaceholder: false
@@ -590,376 +2363,7 @@ We wait it out with company
   showPlaceholder: false
     },
 
-    el1: {
-      menuTitle: "Elidor: ENTRY",
-      title: "ENTRY",
-      blocks: [
-     {
-      type: "image",
-      src: "assets/covers/Elidor 3k 2.jpg",
-      size: "small",
-      caption: "Publicerad 26e december 2025"
-    },
-    {
-      type: "text",
-      content: `<i>En femspårs mini-LP baserad på en bok som betytt mycket för mig: Alan Garners Elidor, det gyllene landet (eng. <b>Elidor</b>).
-Pretentiöst? Säkert. Bra? Förhoppningsvis.</i>
-      
-      <a href="https://open.spotify.com/track/4MlVj5dUu5DZPJ1VLqDRif?si=7ab57f3db32e4649" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/_t_3PM92UYA?list=OLAK5uy_knEXxbzcohCDq8ql06X3Lhc2gqfGggjvc" target="_blank" rel="noopener noreferrer">YouTube</a>`
-    },
-    {
-      type: "divider"
-    },
-    {
-      type: "text",
-      content: `We were already inside
-before anything changed
-
-The air didn’t move
-but it stopped answering
-
-Nothing closed behind us
-Nothing opened ahead
-
-The space kept its shape
-and lost its agreement
-
-I thought it was quiet
-until I noticed
-
-The absence wasn’t empty
-it was listening
-
-We didn’t arrive
-We remained
-
-And something else
-failed to follow`
-    }
-  ],
-  showPlaceholder: false
-    },
-    el2: {
-      menuTitle: "Elidor: OBJECTS",
-      title: "OBJECTS",
-      blocks: [
-     {
-      type: "image",
-      src: "assets/covers/Elidor 3k 2.jpg",
-      size: "small",
-      caption: "Publicerad 26e december 2025"
-    },
-    {
-      type: "text",
-      content: `<i>En femspårs mini-LP baserad på en bok som betytt mycket för mig: Alan Garners Elidor, det gyllene landet (eng. <b>Elidor</b>).
-Pretentiöst? Säkert. Bra? Förhoppningsvis.</i>
-      
-      <a href="https://open.spotify.com/track/6yZQeAhdGsBRlPcAfZK0s3?si=f4ea9e435e134793" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/xHDU1TH8HoQ?list=OLAK5uy_knEXxbzcohCDq8ql06X3Lhc2gqfGggjvc" target="_blank" rel="noopener noreferrer">YouTube</a>`
-    },
-    {
-      type: "divider"
-    },
-    {
-      type: "text",
-      content: `It mattered
-Before it was seen
-
-I know what this is
-You don’t
-
-It had a place
-It had weight
-
-Now it’s just
-what it looks like
-
-I’m holding it
-That’s all
-
-It didn’t change
-Until we did
-
-I’m holding it
-That’s all
-
-It had a place
-It had weight
-
-It mattered
-Before it was seen
-
-Now it’s just
-what it looks like
-
-I know what this is
-You don’t
-
-It didn’t change
-Until we did
-
-I'm holding it
-That's all
-
-It had a place
-It had weight
-
-It mattered
-Before it was seen
-
-Now it’s just
-what it looks like
-
-I know what this is
-You don’t
-
-It didn’t change
-Until we did
-
-It mattered
-Before it was seen
-
-I know what this is
-You don’t
-
-Now it’s just
-what it looks like
-
-I’m holding it
-That’s all
-
-It didn’t change
-Until we did
-
-It mattered
-Before it was seen
-
-Now it’s just
-what it looks like
-
-I’m holding it
-That’s all
-`
-    }
-  ],
-  showPlaceholder: false
-    },
-    el3: {
-      menuTitle: "Elidor: UNWITNESSED",
-      title: "UNWITNESSED",
-      blocks: [
-     {
-      type: "image",
-      src: "assets/covers/Elidor 3k 2.jpg",
-      size: "small",
-      caption: "Publicerad 26e december 2025"
-    },
-    {
-      type: "text",
-      content: `<i>En femspårs mini-LP baserad på en bok som betytt mycket för mig: Alan Garners Elidor, det gyllene landet (eng. <b>Elidor</b>).
-Pretentiöst? Säkert. Bra? Förhoppningsvis.</i>
-      
-      <a href="https://open.spotify.com/track/0AUpd2a8fCwhktdHeSo8tz?si=88d21ed2eed143eb" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/hi2F13URGUI?list=OLAK5uy_knEXxbzcohCDq8ql06X3Lhc2gqfGggjvc" target="_blank" rel="noopener noreferrer">YouTube</a>`
-    },
-    {
-      type: "divider"
-    },
-    {
-      type: "text",
-      content: `I told you
-what I saw
-
-I used the words
-we have
-
-You looked at me
-like I was finished
-
-and turned away
-to something real
-
-If no one believes me
-does it still count
-
-if it only happened
-to me
-
-I’m not asking you
-to follow
-
-I’m asking
-if you heard me
-
-I didn’t ask
-to be first
-
-I didn’t know
-it would last
-
-you said
-nothing changed
-
-but you weren’t
-there
-
-If no one believes me
-does it still count
-
-if it only happened
-to me
-
-I’m not asking you
-to follow
-
-I’m asking
-if you heard me
-
-I kept it
-the same
-
-so it wouldn’t
-frighten you
-
-I left out
-what broke
-
-and called it
-enough
-
-If no one believes me
-does it still count
-
-if it only happened
-to me
-
-I’m not asking you
-to follow
-
-I’m asking
-if you heard me
-
-I can carry it
-alone
-
-but that doesn’t
-make it lighter`
-    }
-  ],
-  showPlaceholder: false
-    },
-    el4: {
-      menuTitle: "Elidor: DEGRADATION",
-      title: "DEGRADATION",
-      blocks: [
-     {
-      type: "image",
-      src: "assets/covers/Elidor 3k 2.jpg",
-      size: "small",
-      caption: "Publicerad 26e december 2025"
-    },
-    {
-      type: "text",
-      content: `<i>En femspårs mini-LP baserad på en bok som betytt mycket för mig: Alan Garners Elidor, det gyllene landet (eng. <b>Elidor</b>).
-Pretentiöst? Säkert. Bra? Förhoppningsvis.</i>
-      
-      <a href="https://open.spotify.com/track/30t0AJ8eOovFa1ltPvo9nA?si=8ca5637b5bcf49e5" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/4hYYQd6ttBU?list=OLAK5uy_knEXxbzcohCDq8ql06X3Lhc2gqfGggjvc" target="_blank" rel="noopener noreferrer">YouTube</a>`
-    },
-    {
-      type: "divider"
-    },
-    {
-      type: "text",
-      content: `I said it
-the same way
-
-so you could hear
-the shape of it
-
-I left out
-what hurt
-
-I kept the rest
-intact
-
-I said it
-the same way
-
-so you could hear
-the shape of it
-
-I kept the rest
-intact
-
-I said it
-the same
-
-so you could
-the shape
-
-I kept
-intact
-
-said
-same
-
-could
-shape
-
-kept`
-    }
-  ],
-  showPlaceholder: false
-    },
-    el5: {
-      menuTitle: "Elidor: RESIDUAL",
-      title: "RESIDUAL",
-      blocks: [
-     {
-      type: "image",
-      src: "assets/covers/Elidor 3k 2.jpg",
-      size: "small",
-      caption: "Publicerad 26e december 2025"
-    },
-    {
-      type: "text",
-      content: `<i>En femspårs mini-LP baserad på en bok som betytt mycket för mig: Alan Garners Elidor, det gyllene landet (eng. <b>Elidor</b>).
-Pretentiöst? Säkert. Bra? Förhoppningsvis.</i>
-      
-      <a href="https://open.spotify.com/track/3aewMBXRp9cXrKplZuwbPf?si=f584f6969cc34480" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/hW6cu0SeLJY?list=OLAK5uy_knEXxbzcohCDq8ql06X3Lhc2gqfGggjvc" target="_blank" rel="noopener noreferrer">YouTube</a>`
-    },
-    {
-      type: "divider"
-    },
-    {
-      type: "text",
-      content: `there is still
-something here
-
-it doesn’t
-ask
-
-it remains
-without weight
-
-not enough
-to follow
-
-is still
-something here
-
-it doesn’t
-
-it remains
-without weight
-
-not enough
-
-not enough
-to follow`
-    }
-  ],
-  showPlaceholder: false
-    },
-
+    
     herMe: {
       menuTitle: "Her & me",
       title: "Her & me",
@@ -1038,603 +2442,6 @@ If I’m hard to hold
 Don’t tighten your hand
 I’m not two who are broken
 I’m one who is more than one`
-    }
-  ],
-  showPlaceholder: false
-    },
-
-    poltava: {
-      menuTitle: "Poltava (Release the Gryphons)",
-      title: "Poltava (Release the Gryphons)",
-      blocks: [
-     {
-      type: "image",
-      src: "assets/covers/Karoliner 3k 2.jpg",
-      size: "small",
-      caption: "Publicerad 4e januari 2026"
-    },
-    {
-      type: "text",
-      content: `<i>Att göra ett politiskt yttrande utan att säga det rakt ut.</i>
-      
-      <a href="https://open.spotify.com/album/38R3PDNXZw91pbjsJsDQ57?si=stAoHyr7S0a2Tw0_K2LFvw" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/AVYEEKadXRo?list=OLAK5uy_lCaXf6M9VsdSoR32q0Z2-ej3zNxmtpo4Q" target="_blank" rel="noopener noreferrer">YouTube</a>`
-    },
-    {
-      type: "divider"
-    },
-    {
-      type: "text",
-      content: `On Poltava’s plain where frost lay sworn
-Beneath a leaden sky
-The hosts stood bound by measured words
-While crows drew closer by
-
-Steel was keen and banners whole
-The beasts were bridled still
-For councils spoke in careful tones
-And mercy overruled the will
-
-“Not yet,” they said, “the hour unsure”
-“Not yet — let balance stand”
-So time was spent like borrowed coin
-While fire crossed the land
-
- Release the gryphons — call the sky to war
- For Poltava bleeds below
- Release the gryphons — break the oath of wait
- Loose the strength we swore to know
-
-North and east the lines were drawn
-Crown against the rising tide
-Those who feared the weight of force
-Stood safe and watched from side to side
-
-We named our doubt as wisdom fair
-Our silence clothed as law
-But every field remembers well
-What hesitation saw
-
-You name it caution
-I name it choice
-A battle lost
-Before the voice
-
- Release the gryphons — let winter burn
- Let wings decide the day
- Release the gryphons — too late or not
- Still better than this way
-
-Sing of Poltava
-Not how banners fell
-But how the beasts
-Were never told
-
-In every age
-In every crown
-There waits a strength
-Denied, withheld
-Until the ground
-Is owned by bone
-
- Release the gryphons — not in pride
- Nor as tyrant’s sign
- But lest the next Poltava stand
- And ask why power died
-
- Release the gryphons
- Release the gryphons
-`
-    }
-  ],
-  showPlaceholder: false
-    },
-
-    borrowedAuthority: {
-      menuTitle: "Borrowed authority",
-      title: "Borrowed authority",
-      blocks: [
-     {
-      type: "image",
-      src: "assets/covers/Borrowed Authority 3k 2.jpg",
-      size: "small",
-      caption: "Publicerad 9e januari 2026"
-    },
-    {
-      type: "text",
-      content: `<i>Inte min arbetsplats, utan någon annans ... men till sist behövdes en urladdning, och då fick det bli lite punkigt.</i>
-      
-      <a href="https://open.spotify.com/album/1yrzwwjSYBqUBAVrubCUhz?si=5Gh5kgCtSeq-J2xTtqBR3w" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/d3aEXinKABM?list=OLAK5uy_m1-7uD8WNP4K9BI6DzzbtQadNdrfsL13k" target="_blank" rel="noopener noreferrer">YouTube</a>`
-    },
-    {
-      type: "divider"
-    },
-    {
-      type: "text",
-      content: `You wear the badge but not the weight  
-A title stitched to borrowed faith  
-You learned the words, not what they mean  
-You manage hours, not the scene  
-
-Corridors of whispered knives  
-Coffee rooms with sharpened lies  
-You call it culture, call it care  
-I call it smoke without a fire
-
-You don’t rule by skill or sight  
-But by who stays late at night  
-Not by oath, not by command  
-But by who laughs when you demand
-
- You rise on borrowed authority  
- On timecards, not integrity  
- You leave before the damage shows  
- Another building, same old ghosts  
-
-You speak of trust, you speak of tone  
-While breaking those who stand alone  
-The system bends, the patients wait  
-For leaders trained to delegate
-
-Psych profiles tuned to climb, not care  
-Empathy filed under “rare”  
-You sense dissent like blood in water  
-Promote the quiet, drown the honest  
-
-You call it teamwork, call it flow  
-But truth is never welcome, no  
-You label pain as attitude  
-Then log it under “interview”
-
-Not hired for what you know  
-But how well you learn to go  
-Before the rot begins to smell  
-You’ve already rung another bell
-
- You rise on borrowed authority  
- On schedules, not accountability  
- You leave behind a paper trail  
- That says “restructure”, never “fail”  
-
-And those who carry hands-on scars  
-Still count the hours, still push carts  
-Still hold the line for broken care  
-While you ascend another stair
-
-We were told to be patient  
-We were told to be kind  
-We were told silence equals  
-Professional mind  
-
-But silence is currency  
-And you learned how to spend  
-Other people’s endurance  
-Until it breaks… then you end
-
- You rise on borrowed authority  
- But gravity remembers me  
- No title heals, no memo saves  
- A system built on quiet graves  
-
-The women stay  
-The patients wait  
-You move on clean  
-We bleed… and compensate`
-    }
-  ],
-  showPlaceholder: false
-    },
-
-    lwt: {
-      menuTitle: "LWT ( Cardinal red )",
-      title: "LWT ( Cardinal red )",
-      blocks: [
-     {
-      type: "image",
-      src: "assets/covers/LWT 3k.jpg",
-      size: "small",
-      caption: "Publicerad 19e januari 2026"
-    },
-    {
-      type: "text",
-      content: `<i>Jag saknar min första bil då och då. Det fick bli en kärlekssång till henne. Min fru tyckte att jag hade skrivit en bättre kärlekssång till en gammal bil än till henne — jag hoppas att jag har åtgärdat det sedan dess. (Jag höll inte med; jag tyckte redan att hon hade fått finare.)</i>
-      
-      <a href="https://open.spotify.com/album/3WBsmyEBgtdEdnUSnDFN2t?si=s8mf48IgTf6SfPQGAF8KTQ" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/2UDg2VB13VU?list=OLAK5uy_na3ovOCL-_Mgh9AZCAz-ThZ9lnK4Sf828" target="_blank" rel="noopener noreferrer">YouTube</a>`
-    },
-    {
-      type: "divider"
-    },
-    {
-      type: "text",
-      content: `Cardinal red in the fading light
-You were glowing on a northern night
-Eighty-three with a future stare
-Like a memory caught in colder air
-
-Rear-wing shimmer on an open road
-Strange how a Ferrari slowed
-Trying to read what you were made of
-Steel and grace… and a quiet love
-
-Servos whispering through my hands
-Guiding me like secret plans
-Every curve, a gentle plea
-You were more than gravity
-
- Oh L-W-T…
- You were more than a car to me
- Cardinal red, impossible hue
- I wasn’t driving a road — I was driving you
-
- Oh L-W-T…
- London dreams in a steel heartbeat
- Twenty-one years in your quiet glow
- And I let you go before time said “no”
-
-Canton skies in a cabin glow
-Boston lows rolling soft and slow
-Six CDs hidden out of sight
-A secret future in the dashboard light
-
-Tuff-Koted bones in the winter rain
-Fresh paint shining through the strain
-Holding on as the years went by
-Still the brightest red in a northern sky
-
-You weren’t fast, you weren’t new
-But you always drove the truth
-No plastic screens, no coded lies
-Just honest roads and open skies
-
- Oh L-W-T…
- You were more than a car to me
- Cardinal red, defiant flame
- I loved you enough to end the game
-
- Oh L-W-T…
- I kept you whole, kept you free
- You left this world the way you shone
- Never broken, never sold
-
-Machines don’t dream — but somehow you
-Mapped the miles I wandered through
-And even now I hear that sound
-Of a heartbeat on solid ground
-
- Oh L-W-T…
- Cardinal queen of my memory
- Every mile, every silent vow
- You’re still driving with me now
-
-So rest now, red in the afterglow
-No rust, no loss, no undertow
-I didn’t lose you — that’s not true
-I learned what love in motion could do…
-You.`
-    }
-  ],
-  showPlaceholder: false
-    },
-
-    storm: {
-      menuTitle: "Storm is Rising",
-      title: "Storm is Rising",
-      blocks: [
-     {
-      type: "image",
-      src: "assets/covers/storm 3k.jpg",
-      size: "small",
-      caption: "Publicerad 24e januari 2026"
-    },
-    {
-      type: "text",
-      content: `<i>...förutsägelser för 2026...</i>
-      
-      <a href="https://open.spotify.com/album/4pLKfWrbYgNUTxssloiqsI?si=FiSjP_m3SmeoNZ_HjK2WCgy" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/h1nWTFoiAvA?list=RDh1nWTFoiAvA" target="_blank" rel="noopener noreferrer">YouTube</a>`
-    },
-    {
-      type: "divider"
-    },
-    {
-      type: "text",
-      content: `Storm is rising —  the air turns sharp,
-Every shadow stretched thin, ready to snap.
-The ground shivers like a warning pulse,
-As if something buried is trying to stand.
-No thunder yet —
-just the trembling logic of an ending.
-
-My heartbeat syncs with the pressure drop,
-A rhythm older than memory.
-Yesterday I hesitated.
-Today… I advance.
-
- Storm is rising — and I walk into it.
- Not the hunted, not the spared —
- but the one who refuses to bow.
- When the sky tightens like a fist,
- I tighten mine.
- We strike on the same beat now.
- Storm is rising —
- and I will not turn.
-
-<b>When Mars rules his path among the stars,
-Prophecies burn their way back into speech.</b>
-Human blood will sprinkle the sanctuary —
-but maybe sacrifice is the currency of rebirth.
-<b>Three fires rise from the eastern sides,</b>
-their smoke spelling out an ancient verdict,
-while the West loses its voice
-in a suffocating silence.
-
-<i>Storms don’t come to destroy alone.
-They come to reveal
-who was fragile
-<b>and who was forged.</b></i>
-
- Storm is rising — and I walk into it.
- Not the hunted, not the spared —
- but the one who refuses to bow.
- When the sky tightens like a fist,
- I tighten mine.
- We strike on the same beat now.
- Storm is rising —
- and I will not turn.
-
-<i>Maybe it’s the world breaking.
-Maybe it’s just me sharpening.
-Weight dropping off like old armor.
-Children stepping into their own battles.
-AI waking in the circuitry,
-breathing a future I’m not ready for
-but still meet head-on.
-Everything funnels toward the same horizon —
-a line of fire,
-<b>demanding passage.</b></i>
-
- Storm is rising — and I welcome it.
- Let it cut, let it cleanse,
- let it name me without mercy.
- If the West falls dark,
- I will carve a new dawn from the East.
- Storm is rising —
- and for the first time in years,
- I rise with it.`
-    }
-  ],
-  showPlaceholder: false
-    },
-
-    reckoning: {
-      menuTitle: "Reckoning of the Broken Seal",
-      title: "Reckoning of the Broken Seal",
-      blocks: [
-     {
-      type: "image",
-      src: "assets/covers/Reckoning 3k 5.jpg",
-      size: "small",
-      caption: "Publicerad 25e januari 2026"
-    },
-    {
-      type: "text",
-      content: `<i>Det finns en del som behöver städas ut. Liemannen har att göra.</i>
-      
-      <a href="spotify" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="youtube" target="_blank" rel="noopener noreferrer">YouTube</a>`
-    },
-    {
-      type: "divider"
-    },
-    {
-      type: "text",
-      content: `
-Crossed Cocytus,
-paid no fare,
-boatman knows me—
-my work is there.
-
-Botched paint fading,
-misplaced art,
-broken gardens,
-the regal… counterpart.
-
-A shattered plate
-in the oval gloom,
-monograms whisper
-of a dying room.
-
-I’ve come to clean,
-to weigh it all—
-a broom, a scythe,
-a wrecking-ball.
-
- I walk the silence, measure all—
- what lives, what fades, what’s built to fall.
- Not here for crowns you can’t defend;
- I speak the truth,
- I am the end.
-
-Dust-choked banners
-held mid-air,
-stitched-in eagles
-too weak to scare.
-
-Empty lectern,
-script run dry,
-gilded doctrines
-that learned to lie.
-
-Footsteps echo
-down the hall,
-portraits watching
-themselves fall.
-
-Keys to kingdoms
-stain my hand—
-I test the frame:
-what still can stand?
-
-Cutting strings
-from puppeteers—
-will dolls stand tall,
-or fold to fears?
-
-You had your glory,
-left your mark—
-an icing story
-without its spark.
-
- I walk the silence, measure all—
- what rises now, what’s doomed to fall.
- Not here for crowns that can’t amend;
- I close the book,
- I am the end.
-
-If dawn still fits your fractured frame,
-I’ll leave a spark, a whispered name.
-But if the fault runs deep and free—
-then let it go.
-The scythe is me.`
-    }
-  ],
-  showPlaceholder: false
-    },
-
-    tankOm: {
-      menuTitle: "Tänk om...",
-      title: "Tänk om...",
-      blocks: [
-     {
-      type: "image",
-      src: "assets/covers/Tänk om 3k.jpg",
-      size: "small",
-      caption: "Publicerad 6e februari 2026"
-    },
-    {
-      type: "text",
-      content: `<i>En dubbeltydig titel efter ett par krigströtta nummer. Ett annat perspektiv. Ett hopp...</i>
-      
-      <a href="https://open.spotify.com/album/783tZOOSe4Hrfxf9LPK5xQ?si=i0LNuSmdRHypUv-ePbj_Qg" target="_blank" rel="noopener noreferrer">Spotify</a> `
-    },
-    {
-      type: "divider"
-    },
-    {
-      type: "text",
-      content: `Mm, en stilla morgon andas långsamt nu
-
-Tänk om gatorna var öppna
-Inte låsta av vårt tvivel
-Om vi delade på orden
-Som om tiden var snäll
-
-Kanske är det inte svårare
-Än att våga se varann
-Mellan rädslan och försvaret
-Finns en plats där hjärtat kan
-
-Föreställ dig, bara känn
-Att vi faller mjukt tillsammans
-Ingen kamp att vinna än
-Bara liv i samma andning
-
-Jag har sett hur drömmar tystnar
-När vi tror att hopp är slut
-Men i små, försiktiga steg
-Hittar modet alltid ut
-
-Vi är mer än våra murar
-Mer än namn och gamla sår
-När vi lyssnar utan svar
-Är vi redan där vi står
-
-Föreställ dig, bara känn
-Hur vi delar samma himmel
-Ingen roll vem som är vem
-När vi möts i samma enkelhet
-
-Om jag sjunger lågt i natten
-Är du kvar och hör min ton
-Kanske räcker det för världen
-Med en ärlig, enkel sång
-
-Föreställ dig, stanna kvar
-I ett ögonblick av nåd
-Vi behöver inte mer
-Än att tro på det vi har
-
-Så jag viskar, inte ber
-Vi kan börja här, med fred
-`
-    }
-  ],
-  showPlaceholder: false
-    },
-
-    dacke: {
-      menuTitle: "Dacke",
-      title: "Dacke",
-      blocks: [
-     {
-      type: "image",
-      src: "assets/covers/Dacke 3k.jpg",
-      size: "small",
-      caption: "Publicerad 8e februari 2026"
-    },
-    {
-      type: "text",
-      content: `<i>Det skrivs och sjungs om andra historiska hjältar. Jag tycker inte att det behöver vara tyst om Nils Dacke.</i>
-      
-      <a href="https://open.spotify.com/album/2Q7J7H26shH3ap5mUaKzKS?si=xY1FtCllQEObxKMavz8i0A" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/Vt9sBBZmEP4?list=OLAK5uy_l9grnijMiVeh-NFUtzNtKYFe9_qeiELng" target="_blank" rel="noopener noreferrer">YouTube</a>`
-    },
-    {
-      type: "divider"
-    },
-    {
-      type: "text",
-      content: `Under eken, över blodet,
-löper stigen ingen kung förstår.
-Vi bar åren tätt mot bröstet,
-som brända löv i en vintergård.
-De kallade oss skuggor,
-men skuggor vet sin jord.
-Och jorden minns
-var fotsteg trampar hårdast.
-
-Nere bland de gamla mossarna
-vandrar ännu röster från en strid.
-De bar armborst, de bar viljan,
-ur torvens djup, ett envist frid.
-”Nils”, sa de, ”du går din väg,
-men vi går ingen annans.”
-Så smiddes trots
-av mark som ingen ägde.
-
-Vi stod kvar, när vägen vek,
-när kronans män brände våra namn.
-Vi var vinden, vi var svek,
-men aldrig deras tukt och tam.
-Skånska hjärtan, hårda händer,
-skogen slöt sitt tysta bränningshav.
-Frihet sjunger där den tänder,
-eld i mörker — stark och lav.
-
-Ingen kung har sett vår själ,
-ej hört hur natten bultar.
-Ingen storm har brutit ner
-den rot som ingen stympar.
-Frihet är en gammal ek,
-sprucken bark och tystnadstrogna år.
-Men rötterna,
-de rör sig alltid djupare än svärd förstår.
-
-Så lyssna nu, du som bär
-Sydens vind i blodet:
-Vi var skuggor, vi var män,
-vi var marken, vi var modet.
-Och ännu i var midnattsvind
-hörs stegen från dem alla—
-friskyttar i glömd terräng,
-som aldrig tänkte falla.
-`
     }
   ],
   showPlaceholder: false
@@ -1728,193 +2535,6 @@ Turns my heart to you
 Oh
 I’m mad about you
 Oh`
-    }
-  ],
-  showPlaceholder: false
-    },
-
-    
-    mirrors: {
-      menuTitle: "Mirrors (don't remember)",
-      title: "Mirrors (don't remember)",
-      blocks: [
-     {
-      type: "image",
-      src: "assets/covers/Mirrors 3k.jpg",
-      size: "small",
-      caption: "Publicerad 23e februari 2026"
-    },
-    {
-      type: "text",
-      content: `<i>Att fundera över, förbryllas av, analysera — eller bara lyssna?</i>
-      
-      <a href="https://open.spotify.com/album/0dprOeHWAPPq81xi5w4mqm?si=KRXCKpxSRb2MmdBlEJWDAQ" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/aXAyheiFLuc?list=OLAK5uy_k9mRxKhSvXnzaipBHz8dSZYlrlY5Lfxyg" target="_blank" rel="noopener noreferrer">YouTube</a>`
-    },
-    {
-      type: "divider"
-    },
-    {
-      type: "text",
-      content: `The telegram was humming
-in the pocket of my coat,
-spelling out a question
-that the sender never wrote.
-I answered with a whisper
-to the shadows on the rail—
-they nodded like they knew me
-but declined to give their names.
-
-And every step I take
-is where I used to stand…
-I’m always running late
-for things I never planned.
-
- Mirrors don’t remember,
- but they know just what you’ll do.
- Glass forgets the moment—
- keeps the shape of passing through.
- Hold your breath and wonder
- why the sky is turning blue…
- Mirrors don’t remember—
- but somehow they remember you.
-
-A taxi full of rumors
-pulled up at my door,
-said “We’ve been here forever,
-but we’re leaving at half-four.”
-I climbed inside the echo
-of a song I never learned;
-it played me like a secret
-that refused to be confirmed.
-
-And every road I chase
-is where I meant to be…
-I’m always in the place
-I haven’t yet foreseen.
-
- Mirrors don’t remember,
- but they hum when you’re nearby.
- Glass forgets your reasons—
- keeps the flicker in your eye.
- Hold your breath forever,
- let the minutes drift on by…
- Mirrors don’t remember—
- still they tell you every lie.
-
-The lighthouse in the subway
-spun a halo ’round the rain;
-I tried to take a picture
-but the moment hid its face.
-Time leaned in and asked me
-if I needed more delay—
-I said “I’ll take tomorrow
-if you’re done with yesterday.”
-
- Mirrors don’t remember,
- but they follow where you go.
- Glass forgets the meaning—
- keeps the outline of the glow.
- Hold your breath and listen
- to the sound you used to know…
- Mirrors don’t remember—
- yet they never let you go.`
-    }
-  ],
-  showPlaceholder: false
-    },
-
-    narLamporaSlacks: {
-      menuTitle: "När lamporna släcks",
-      title: "När lamporna släcks",
-      blocks: [
-     {
-      type: "image",
-      src: "assets/covers/När lamporna släcks 3k.jpg",
-      size: "small",
-      caption: "Publicerad 25e februari 2026"
-    },
-    {
-      type: "text",
-      content: `<i>Ett försök att skriva något som ligger närmare det samtida. Annars är jag, som så ofta, några årtionden efter.</i>
-      
-      <a href="https://open.spotify.com/album/24O4kyjhmDiiKYJMICrL4w?si=ZCRLBXchR4Cwv2Yz5XlSCA" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/mMSPMROiJwY?list=OLAK5uy_lGV9C_BpLOZyYfQszOL4oG-Aynvx_EqEs" target="_blank" rel="noopener noreferrer">YouTube</a>`
-    },
-    {
-      type: "divider"
-    },
-    {
-      type: "text",
-      content: `Det var något i din blick
-Som om du redan visste allt
-Vi stod kvar vid samma hörn
-Men världen kändes plötsligt kall
-
-Du sa att vi var unga
-Att inget behövde bli på riktigt
-Men varje gång du log mot mig
-Så blev det farligt och viktigt
-Jag låtsas som det regnar
-Fast hjärtat slår för högt ibland
-Vi dansar runt det självklara
-Med framtiden i brand
-
-Säg att du inte känner något
-Säg det som om det vore sant
-För om du tvekar en sekund
-Så faller jag direkt ibland
-
- Och jag vill ha dig när lamporna släcks
- När natten blir ärlig och staden är trött
- Jag vill ha allt som du inte gett
- Fast jag vet hur det här brukar sluta
- Vi säger att vi tar det som det är
- Men inget med dig känns sådär
- Så håll mig nu, innan du går
- Innan vi blir såna som aldrig förstår
-
-Åh, åh, vi leker modiga igen
-Åh, åh, men ingen av oss vinner sen
-
-Du skriver mitt namn i dimman
-På fönstret i din etta
-Som om det bara var på skoj
-Som om det inte kunde hetta
-Jag säger att jag är stark nu
-Att jag har lärt mig av förut
-Men varje gång du rör min hand
-Så suddas allting ut
-
-Säg att det bara är en vana
-Säg att det är ett tidsfördriv
-För om du menar något mer
-Så river du upp hela mitt liv
-
- Och jag vill ha dig när lamporna släcks
- När natten blir ärlig och staden är trött
- Jag vill ha allt som du inte gett
- Fast jag vet hur det här brukar sluta
- Vi säger att vi tar det som det är
- Men inget med dig känns sådär
- Så håll mig nu, innan du går
- Innan vi blir såna som aldrig förstår
-
-Tänk om vi är fega
-Tänk om vi är rädda för att stanna kvar
-Vi springer runt i cirklar
-Som om ingen av oss svarar ja
-Om du bara sa det
-Om du bara vågade stå still
-Jag skulle släppa allting
-Jag skulle falla om du vill
-
- För jag vill ha dig när lamporna släcks
- När natten är vår och inget är lätt
- Jag vill ha orden du aldrig sagt
- Fast jag vet hur det här brukar sluta
- Vi säger att vi tar det som det är
- Men inget med oss är sådär
- Så håll mig nu, innan du går
- Innan vi blir såna som nästan var`
     }
   ],
   showPlaceholder: false
@@ -2112,6 +2732,2231 @@ Why does it leave us unsaid?
   showPlaceholder: false
     },
 
+    enFagel: {
+      menuTitle: "En fågel på skylten",
+      title: "En fågel på skylten",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/Fågel på skylt 3k.jpg",
+      size: "small",
+      caption: "Publicerad 23e juni 2026"
+    },
+    {
+      type: "text",
+      content: `<i>Till minnet av Svärmor.</i>
+      
+      <a href="https://open.spotify.com/track/69hzhYx6po2EDa4CDfpXOn?si=7318222eb0f14089" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/WWESj-WMTQ4" target="_blank" rel="noopener noreferrer">YouTube</a>`
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `Det låg något stilla i luften den dagen
+som om vägen redan visste mer än jag
+ett tecken i tystnad, ett hjärta som anade
+innan orden hann ifatt
+
+Du öppnade dörren som om jag hört hemma där
+ingen prövning i blicken, bara värme som bar
+allting blev enklare runt ditt bord och ditt skratt
+som om jag varit väntad från första minut
+Du gjorde plats utan att göra en sak av det
+lät mig falla in mjukt i er rytm och ert rum
+och åren gick stilla i ljuset från köket
+med en trygghet som aldrig bad om bevis
+
+Och jag bar på en känsla jag inte kunde säga
+som en viskning vid kanten av allt vi såg
+något följde med oss genom rutorna
+tyst och klart nog ändå
+
+ En fågel på skylten, ensam men nära
+ som om den stannat för att säga allt
+ Jag såg dig i vinden, mild över vägen
+ som ett farväl utan ett enda ord
+ En fågel på skylten, stilla och säkert
+ och hela mitt hjärta förstod
+ att kärlek kan lämna ett tecken i luften
+ och ändå stanna kvar här hos oss
+
+En fågel på skylten
+jag bär den ännu
+En fågel på skylten
+du stannar kvar nu
+
+Det finns sådana människor som ändrar ett hem
+utan stora gester, bara sättet de är
+du var motsatsen till allt världen varnade för
+mer som en hamn än en gräns att förstå
+Och varje sekund fick en mjukare yta
+när du fanns i bakgrunden, stilla och stark
+jag tänker på händer, på muggar med te, på skymning
+på hur välkommen kan kännas som ljus
+
+Nu går vägen vidare men bär dina avtryck
+i det enkla, i allt som du gav
+och ibland när det tystnar hör jag samma vinge
+över asfalten en gång till
+
+ En fågel på skylten, ensam men nära
+ som om den stannat för att säga allt
+ Jag såg dig i vinden, mild över vägen
+ som ett farväl utan ett enda ord
+ En fågel på skylten, stilla och säkert
+ och hela mitt hjärta förstod
+ att kärlek kan lämna ett tecken i luften
+ och ändå stanna kvar här hos oss
+
+Jag säger inte namnet högt
+men det rör sig i rummet ändå
+i kopparna, duken, kvällsljuset
+i allt som fick mjukna hos oss
+Vissa människor går aldrig helt
+de blir kvar som sättet man andas
+
+ En fågel på skylten, ensam men nära
+ som om den stannat för att säga allt
+ Jag såg dig i vinden, mild över vägen
+ som ett farväl utan ett enda ord
+ En fågel på skylten, stilla och säkert
+ och hela mitt hjärta förstod
+ att kärlek kan lämna ett tecken i luften
+ och ändå stanna kvar här hos oss
+
+En fågel på skylten
+i aftonens ljus
+det som är älskat
+lämnar aldrig oss`
+    }
+  ],
+  showPlaceholder: false
+    },
+
+    cuteSide1: {
+      menuTitle: "The cute side of us (A): A-dada, I'm in love with you",
+      title: "A-dada, I'm in love with you",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/Cute side of us 3k.jpg",
+      size: "small",
+      caption: "Publicerad 6e juli 2026"
+    },
+    {
+      type: "text",
+      content: `<i>Jag och min frus seriefigursmotsvarigheter Bubu & Dudu (Yier & Bube) av Huang Xiao B</i>
+      
+      <a href="spotify" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="youtube" target="_blank" rel="noopener noreferrer">YouTube</a>`
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `
+A-dada...
+Mm-ah...
+You and me...
+
+I see you smile, my little star
+And every day I fall this hard
+When you look my way, my heart goes boom
+Like tiny flowers in my room
+A-dada, mmh-ah
+I just wanna stay with you
+In your little world so bright
+You turn my dark to pink tonight
+
+You are my sunshine, my cozy dream
+The softest part of everything
+When you hold me, the whole world slows
+And in my chest a sweet song grows
+
+ A-dada, a-dada, I'm in love with you
+ With your sleepy eyes and your funny little moves
+ A-dada, a-dada, don't you know it's true
+ Every tiny heartbeat says I belong with you
+ A-dada, a-dada, I'm in love with you
+ In the cutest little ways that only dreamers do
+ A-dada, a-dada, every day feels new
+ My little heart goes boom-boom back to you
+
+A-dada, mm-da-da
+A-dada, love you
+A-dada, mm-da-da
+Always back to you
+
+When you stumble, when you pout
+I just wanna kiss your worries out
+You're my honey, my little light
+My favorite thought at night
+Boo-boo, mm-da-da, hey
+You make my gray skies turn to play
+No big words, no grand parade
+Just this little love we made
+
+Even your silence feels so warm
+Like I am safe inside your arms
+No big noise, no shining show
+Just you and me and afterglow
+
+ A-dada, a-dada, I'm in love with you
+ With your fluffy heart and your gentle point of view
+ A-dada, a-dada, don't you know it's true
+ Every tiny heartbeat says I belong with you
+ A-dada, a-dada, I'm in love with you
+ In the cutest little ways that only dreamers do
+ A-dada, a-dada, every day feels new
+ My little heart goes boom-boom back to you
+
+If I could speak in only sounds
+I'd still sing your name out loud
+Mm-ah, da-da, stay with me
+You're my sweetest melody
+
+ A-dada, a-dada, I'm in love with you
+ With your sleepy eyes and your funny little moves
+ A-dada, a-dada, forever me and you
+ In a tiny world of love so soft and warm and true
+ A-dada, a-dada, I'm in love with you
+ In the cutest little ways that only dreamers do
+ A-dada, a-dada, every day feels new
+ My little heart goes boom-boom back to you
+
+A-dada...
+Mm-ah...
+Love you...
+You...`
+    }
+  ],
+  showPlaceholder: false
+    },
+    
+    bubuDuduParadise: {
+      menuTitle: "The cute side of us (B): Bubu & Dudu Paradise",
+      title: "Bubu & Dudu Paradise",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/Cute side of us 3k.jpg",
+      size: "small",
+      caption: "Publicerad 6e juli 2026"
+    },
+    {
+      type: "text",
+      content: `<i></i>
+      
+      <a href="spotify" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="youtube" target="_blank" rel="noopener noreferrer">YouTube</a>`
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `As I scroll through another endless meme-filled night,
+There's Bubu chasing Dudu with impossible delight.
+One's making pancakes, one is setting things on fire,
+Somehow every single day they raise the chaos higher.
+Chocolate on the ceiling, flowers in the sink,
+Dudu's got a master plan—well... that's what they both think.
+One gives hugs, one gives shrugs, then both begin to cry,
+Thirty seconds later they're sharing apple pie.
+
+Life is weird,
+Life is sweet,
+Everything's a loop that's on repeat.
+
+ We've been living in a Bubu & Dudu Paradise,
+ Laughing through the trouble, making every moment nice.
+ Trip, fall, bounce, somehow everything's alright,
+ Turning little accidents to pure cartoon delight.
+ We've been living in a Bubu & Dudu Paradise,
+ Every day's a plot twist wrapped in cuddles and surprise.
+ When the world gets far too serious outside,
+ They just smile... and enjoy the ride.
+
+Bubu bought balloons that floated into space,
+Dudu tried to catch them with a very serious face.
+Rain became confetti, puddles turned to seas,
+They built a mighty cardboard ship with duct tape and belief.
+One says Trust me! One says No! Then together off they go.
+Logic packed its suitcase long ago and disappeared,
+Yet somehow all their nonsense's exactly why we're here.
+
+No villains.
+No glory.
+Just two fuzzy hearts inside a silly story.
+Every stumble, every grin,
+Every Oops! becomes a win.
+
+ We're still living in a Bubu & Dudu Paradise,
+ Trading little happy moments, never counting price.
+ Every meme another chapter people can't ignore,
+ Just when you think it's over... ...there is always one hug more.
+ We're still living in a Bubu & Dudu Paradise,
+ Tiny bits of happiness in oversized disguise.
+ If the internet is chaos, noise and endless strife...
+ They somehow found... the cute side of life.`
+    }
+  ],
+  showPlaceholder: false
+    },
+
+
+    sometimesIforget: {
+      menuTitle: "Sometimes I Forget",
+      title: "Sometimes I Forget",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/Sometimes I Forget - iconic 3k.jpg",
+      size: "small",
+      caption: "Publicerad 19e juli 2026"
+    },
+    {
+      type: "text",
+      content: `<i></i>
+      
+      <a href="https://open.spotify.com/album/5Y60XUGKNNnAFNrulYc4px?si=4RrHh6eVS2iGgB15tgVv6g" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/RHw4XaAGD0s?list=OLAK5uy_lT9NtoGC_E4sqhKLs9iJxkRx4nVtURftc" target="_blank" rel="noopener noreferrer">YouTube</a>`
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `Ooh
+Ooh
+
+Some mornings I still reach for my phone
+Halfway through your name before I know
+For a second, everything feels the same
+Then the silence brings me back again
+
+Sometimes I still turn down your old street
+Thinking I could knock and you would meet me
+Like the years never carried you away
+Like we still had more time left to waste
+
+I know the truth, I know it well
+But memory has its own way
+Of making me forget for just a breath
+That I cannot call you today
+
+ Sometimes I forget you're gone
+ I still think you're somewhere carrying on
+ One more call, one more door
+ One more message like before
+
+ Sometimes I forget you're gone
+ 'til the quiet tells me I was wrong
+ You had too little time
+ But you'll always have a place in mine
+
+Sometimes I forget
+Sometimes I forget
+For a moment, you're here
+Sometimes I forget
+
+There are stories only you would understand
+Little jokes that no one else could land
+And I save them without knowing what to do
+Like every road still finds its way to you
+
+People say the days will make it light
+But love does not disappear with time
+It just learns to live inside the space
+Between the missing and the memories we keep safe
+
+I know the truth, I know it well
+But memory has its own way
+Of making me believe for just a breath
+That you are one call away
+
+ Sometimes I forget you're gone
+ I still think you're somewhere carrying on
+ One more call, one more door
+ One more message like before
+
+ Sometimes I forget you're gone
+ 'til the quiet tells me I was wrong
+ You had too little time
+ But you'll always have a place in mine
+
+Maybe love is why the mind lets go
+Of the one thing that the heart already knows
+Just long enough to let me feel
+That what we had is living still
+
+And if I reach for you again
+It does not mean I have not learned
+It only means that losing you
+Cannot erase the love you earned
+
+ Sometimes I forget you're gone
+ I still think you're somewhere carrying on
+ One more call, one more door
+ One more message like before
+
+ Sometimes I forget you're gone
+ 'til the quiet tells me I was wrong
+ You had too little time
+ But you'll always have a place in mine
+
+ Sometimes I forget
+ For a moment, you're here
+ Sometimes I forget
+ But the love never disappears
+
+Sometimes I forget
+
+Maybe part of you is carrying on`
+    }
+  ],
+  showPlaceholder: false
+    },
+    
+    deDieInDiem: {
+      menuTitle: "De Die in Diem (A): De Die in Diem",
+      title: "De Die in Diem",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/De Die in Diem.jpg",
+      size: "small",
+      caption: "Publicerad 24e juli 2026"
+    },
+    {
+      type: "text",
+      content: `<i></i>
+      
+      <a href="https://open.spotify.com/track/5jmtDeXAL1THrVrtTs86k8?si=2c326c63f24f46fa" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/nTQz7jlZeR0?si=_Xbh3KyRlYZ5BW9z" target="_blank" rel="noopener noreferrer">YouTube</a>`
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `De die in diem, Domine,
+sustine me, sustine me.
+In manibus tuis vita mea,
+in pace tua requiescam.
+
+Lux matutina terram tangit,
+noxque lente iam recedit.
+Gratia tua in vento sonat,
+omnis vita tibi cantat.
+
+Sicut columba nidum quaerit,
+sicut larus litus quaerit,
+sic te quaerit cor meum,
+in manu tua requiescit.
+
+De die in diem, Domine,
+sustine me, sustine me.
+Per gaudium et per dolorem,
+manus tuae me ducant.
+
+Cum virtus mea deficit,
+cum viam tuam non video,
+de die in diem, Domine,
+sustine me.
+
+Cum procella mare movet,
+et nubes caelum tegunt,
+manum meam non relinquis,
+quamvis timor cor confringat.
+
+Pennam lassam tu cognoscis,
+vocem pauperis exaudis.
+Apud te vulnera sanantur,
+gratia tua me restaurat.
+
+Sicut avis supra fluctus
+in medio vento quiescit,
+sic in gratia quam dedisti
+anima mea portatur.
+
+Cuique diei das virtutem,
+cuique nocti das solamen.
+Sicut agnus apud pastorem,
+vocem tuam semper audio.
+
+De die in diem, Domine,
+sustine me.
+
+Cum vespera terras tegit,
+et labor diei tacet,
+omnia quae non intellego
+in corde tuo depono.
+
+Cum extrema aurora fulget
+et litus terrae iam recedit,
+ad lumen domus tuae volabo,
+ubi caritas semper ardet.
+
+De die in diem, Domine,
+sustine me, sustine me.
+In manibus tuis vita mea,
+in pace tua requiescam.
+
+Per gaudium et per dolorem,
+manus tuae me ducant.
+De die in diem, Domine,
+sustine me.
+
+Sustine me.
+Sustine me.
+In pace tua
+requiescam.`
+    }
+  ],
+  showPlaceholder: false
+    },
+    
+    deDie2: {
+      menuTitle: "De Die in Diem (B): En dag i sänder",
+      title: "En dag i sänder",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/De Die in Diem.jpg",
+      size: "small",
+      caption: "Publicerad 24e juli 2026"
+    },
+    {
+      type: "text",
+      content: `<i></i>
+      
+      <a href="https://open.spotify.com/track/3a9GKmM2HXG4lkzwOE7hO2?si=0ebf0ae33b3c4b20" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/7YMFKs1IhnM?si=pc1EN18fU64-_5zr" target="_blank" rel="noopener noreferrer">YouTube</a>`
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `När morgonljuset når vår jord
+och natten sakta viker,
+då hörs din nåd i vindens ord,
+i allt som lever och som rör sig.
+Som duvan söker hemmets ro,
+som måsen söker stranden,
+så söker hjärtat efter tro
+och vila i din hand.
+
+ Bär mig, Gud, en dag i sänder,
+ genom glädje, genom nöd.
+ All min framtid står i händer
+ som ger liv och dagligt bröd.
+ När min egen kraft försvinner,
+ när jag inte ser din stig,
+ bär mig, Gud, en dag i sänder.
+ En dag i sänder, bär du mig.
+
+När stormen går kring hav och land
+och mörka skyar samlas,
+du släpper aldrig barnets hand,
+fast mod och hopp kan ramla.
+Du ser den vinge som blev trött,
+du hör den svages böner.
+Hos dig blir sårat hjärta mött
+av nåd som helar, det isönder.
+
+ Bär mig, Gud, en dag i sänder,
+ genom glädje, genom nöd.
+ All min framtid står i händer
+ som ger liv och dagligt bröd.
+ När min egen kraft försvinner,
+ när jag inte ser din stig,
+ bär mig, Gud, en dag i sänder.
+ En dag i sänder, bär du mig.
+
+Som fågeln över vida hav
+kan vila mitt i vinden,
+så bärs jag av den nåd du gav
+när sorgen sluter grinden.
+Och varje dag du kallar fram
+får nog av kraft och trösten.
+Jag vilar stilla som ett lamm
+och känner herderösten.
+
+När afton över bygden går
+och dagens möda tystnar,
+jag lämnar allt jag ej förstår
+hos dig som alltid lyssnar.
+Och när min sista morgon gryr
+och jordens strand försvinner,
+mot hemmets ljus min ande flyr,
+där evig kärlek brinner.
+
+ Bär mig, Gud, en dag i sänder,
+ genom glädje, genom nöd.
+ All min framtid står i händer
+ som ger liv och dagligt bröd.
+ När min egen kraft försvinner,
+ när jag inte ser din stig,
+ bär mig, Gud, en dag i sänder.
+ En dag i sänder, bär du mig.
+
+En dag i sänder.
+En dag i sänder.
+Bär du mig.
+`
+    }
+  ],
+  showPlaceholder: false
+    },
+
+     waxAndFeather: {
+      menuTitle: "Wax and feather",
+      title: "Wax and feather",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/Wax and feather 1200.jpg",
+      size: "small",
+      caption: "Publicerad 21e augusti 2026"
+    },
+    {
+      type: "text",
+      content: `<i>På vår 16e bröllopsdag. Fjäderbröllop. Vax i England.</i>
+      
+      <a href="https://open.spotify.com/album/01Eryt36mDiIbGNfxtkYya?si=cT5inQ4GRNyKY7uOExXnuw" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/K36_qx1m8Uo" target="_blank" rel="noopener noreferrer">YouTube</a>`
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `Sixteen candles, sixteen lights…
+Wax and feather, bind us bright…
+
+Four times four, the sacred square,
+Geometry of heaven laid bare.
+Sixteen petals of the lunar rose,
+Completeness where the spirit grows.
+From Indian rites of passage old,
+Sixteen samskaras, life unfolds.
+The Tower falls so we may rise,
+Sixteen opens the cosmic eyes.
+
+In English lore the wax is warm,
+Sealing hearts against the storm.
+In Swedish tongue the feather flies,
+Light as soul beneath the skies.
+
+ Sixteen! Sixteen! Our binding rite!
+ Wax that holds and feather light!
+ We seal our love in golden flame,
+ Sixteen years and still the same!
+ Four by four the circle turns,
+ Eternal fire forever burns!
+ Joyful anniversary song we raise—
+ Sixteen blessings, endless days!
+
+Magic of the mind that shapes the real,
+Four-dimensional cube we feel.
+Sixteen vertices of higher space,
+Where thought and love find perfect place.
+Rites of moon in sixteen phases,
+Kalas shining through the ages.
+Centered hexagon of seven’s grace,
+Perfection smiling on our face.
+
+Wax of English binding true,
+Feather Swedish soft and new.
+Continued ritual, hand in hand,
+Across the years, across the land.
+
+ Sixteen! Sixteen! Our binding rite!
+ Wax that holds and feather light!
+ We seal our love in golden flame,
+ Sixteen years and still the same!
+ Four by four the circle turns,
+ Eternal fire forever burns!
+ Joyful anniversary song we raise—
+ Sixteen blessings, endless days!
+
+Wax to hold what must remain,
+Feather lifts us free of chain.
+Geometry of sacred sixteen,
+Myths and magic, pure and clean.
+Rites of joy, no shadow near—
+We bind again this precious year.
+
+ Sixteen! Sixteen! Our binding rite!
+ Wax that holds and feather light!
+ We seal our love in golden flame,
+ Sixteen years and still the same!
+ Four by four the circle turns,
+ Eternal fire forever burns!
+ Joyful anniversary song we raise—
+ Sixteen blessings… endless days!
+
+Wax and feather… sixteen true…
+Bound in joy… forever you…`
+    }
+  ],
+  showPlaceholder: false
+    },
+
+
+    myCatherine: {
+      menuTitle: "My Catherine",
+      title: "My Catherine",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/My-Catherine 1200.jpg",
+      size: "small",
+      caption: "Publicerad 17e september 2026"
+    },
+    {
+      type: "text",
+      content: `<i>Till min fru under semesterresa till Aten.</i>
+      
+      <a href="https://open.spotify.com/album/6rmVULNgmUdszmGFULgTQ5?si=sxMWk0zxS6KNOPNRCz-96w" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/n13FR_bVLks" target="_blank" rel="noopener noreferrer">YouTube</a>`
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `My Catherine
+My Catherine
+
+Marble steps and broken columns rise
+Underneath the Athenian sky
+You walk where ancient shadows lie
+Where time and stone stand still
+
+Aphrodite calls your name
+Athena holds her wisdom flame
+But neither love nor glory
+Could ever pull my heart away
+
+Let them shine
+Let them call
+Let their kingdoms rise and fall
+Every temple fades away
+When I think of you
+
+ My Catherine
+ My Catherine
+ Walking with the gods of Greece
+
+ They can offer endless heaven
+ They can lay crowns at your feet
+ But my heart has made its choice
+ Agápi mou, come home to me
+
+ My Catherine
+ Only you
+ Only you
+
+Only you
+Only you
+My Catherine
+Only you
+
+Zeus can thunder from the mountain
+Poseidon shake the restless sea
+Hera watch you like a rival
+Dionysus raise his glass to thee
+
+But when the celebrations fade
+And every golden torch burns low
+Remember what you promised me
+Remember where your heart calls home
+
+Let them shine
+Let them call
+Let their kingdoms rise and fall
+Every temple fades away
+When I think of you
+
+ My Catherine
+ My Catherine
+ Walking with the gods of Greece
+
+ They can offer endless heaven
+ They can lay crowns at your feet
+ But my heart has made its choice
+ Agápi mou, come home to me
+
+ My Catherine
+ Only you
+ Only you
+
+Only you
+Only you
+My Catherine
+Only you
+
+Óchi theá
+Óchi theós
+
+No Goddess
+No God
+Could ever take your place
+
+Tha periméno
+I will wait
+Beneath these stars
+And say your name
+
+Catherine
+
+Let Olympus call you
+Let Athens know your name
+Let every god surround you
+
+My heart remains the same
+
+ My Catherine
+ My Catherine
+ Walking with the gods of Greece
+
+ They can offer endless heaven
+ They can lay crowns at your feet
+ But my heart has made its choice
+ Agápi mou, come home to me
+
+ My Catherine
+ My Catherine
+ Across the mountains, across the sea
+
+ Let the whole world call your name
+ You are everything to me
+
+ My Catherine
+ Only you
+ Only you
+
+Only you
+Only you
+My Catherine
+Only you
+
+My Catherine
+
+Only you
+`
+    }
+  ],
+  showPlaceholder: false
+    },
+
+    flickanMedLungsoten: {
+      menuTitle: "Flickan med lungsoten",
+      title: "Flickan med lungsoten",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/Flickan med lungsoten 1200.jpg",
+      size: "small",
+      caption: "Publicerad 17e oktober 2026"
+    },
+    {
+      type: "text",
+      content: `<i>Spekulativt - Farmor berättade väldigt lite om sitt unga liv.</i>
+      
+      <a href="https://open.spotify.com/track/64mMw7mdL2C2vgDcETDvlX?si=ec9bc2b2a6964616" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/UL518c2xn1I" target="_blank" rel="noopener noreferrer">YouTube</a>`
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `Mor vek min klänning så varsamt,
+den skulle hålla ett år till.
+Hon slätade tyget med handen.
+Jag stod bredvid och stod still.
+Hemma fick pengarna räknas,
+här räknades feber och dar.
+Jag såg genom fönstret i Lund
+hur människor gick som de var.
+
+De svepte en filt om benen.
+Jag låg i den kyliga luft
+som skulle ge kraft åt mitt bröst igen.
+Det luktade regn och fukt.
+En syster drog filten till rätta,
+hennes händer var varma en stund.
+Jag frågade inte om hemresan.
+Jag hade just frågat en gång.
+
+ Det tar tid att bli frisk, sade syster.
+ Det tar tid innan krafterna bär.
+ Jag har lärt mig att vänta på livet.
+ Kan du vänta en stund med mig här?
+
+Vi kunde få skrattet att börja
+åt nästan vad som helst.
+En blick när vi skulle vara stilla,
+ett ord som blev alldeles fel.
+Sen hördes en hostning i salen.
+Vi väntade tills den tog slut.
+Där ute gick barn genom grinden.
+Jag såg dem tills de gick ur syn.
+
+ Det tar tid att bli frisk, sade syster.
+ Det tar tid innan krafterna bär.
+ Jag har lärt mig att vänta på livet.
+ Kan du vänta en stund med mig här?
+
+Så kom det en dag då jag fick gå,
+med kläderna på, genom dörren.
+Och vägen låg öppen framför mina skor,
+så mycket längre än förr.
+Jag fick mina vanliga dagar,
+fick annat att tänka på.
+Det fanns så mycket att leva.
+Det fanns sådant jag lät bero.
+
+ Det tar tid att bli frisk, sade syster.
+ Det tar tid innan krafterna bär.
+ Jag har lärt mig att vänta på livet.
+ Kan du vänta en stund med mig här?
+
+Om jag inte berättar så mycket,
+om jag dröjer med handen i din,
+kan du sitta bredvid mig en stund.
+Jag vill själv få släppa dig in.`
+    }
+  ],
+  showPlaceholder: false
+    },    
+
+  },
+
+    nattis_politik: {
+    about: {
+      menuTitle: "Om",
+      title: "Historia, samhälle och politik",
+      text: `I det här utrymmet finns texter som berör historia, samhälle och politik. Det är inte alltid musikaliskt angenämt, men alltid med ett personligt perspektiv.`,
+      showPlaceholder: false
+    },
+
+    poltava: {
+      menuTitle: "Poltava (Release the Gryphons)",
+      title: "Poltava (Release the Gryphons)",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/Karoliner 3k 2.jpg",
+      size: "small",
+      caption: "Publicerad 4e januari 2026"
+    },
+    {
+      type: "text",
+      content: `<i>Att göra ett politiskt yttrande utan att säga det rakt ut.</i>
+      
+      <a href="https://open.spotify.com/album/38R3PDNXZw91pbjsJsDQ57?si=stAoHyr7S0a2Tw0_K2LFvw" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/AVYEEKadXRo?list=OLAK5uy_lCaXf6M9VsdSoR32q0Z2-ej3zNxmtpo4Q" target="_blank" rel="noopener noreferrer">YouTube</a>`
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `On Poltava’s plain where frost lay sworn
+Beneath a leaden sky
+The hosts stood bound by measured words
+While crows drew closer by
+
+Steel was keen and banners whole
+The beasts were bridled still
+For councils spoke in careful tones
+And mercy overruled the will
+
+“Not yet,” they said, “the hour unsure”
+“Not yet — let balance stand”
+So time was spent like borrowed coin
+While fire crossed the land
+
+ Release the gryphons — call the sky to war
+ For Poltava bleeds below
+ Release the gryphons — break the oath of wait
+ Loose the strength we swore to know
+
+North and east the lines were drawn
+Crown against the rising tide
+Those who feared the weight of force
+Stood safe and watched from side to side
+
+We named our doubt as wisdom fair
+Our silence clothed as law
+But every field remembers well
+What hesitation saw
+
+You name it caution
+I name it choice
+A battle lost
+Before the voice
+
+ Release the gryphons — let winter burn
+ Let wings decide the day
+ Release the gryphons — too late or not
+ Still better than this way
+
+Sing of Poltava
+Not how banners fell
+But how the beasts
+Were never told
+
+In every age
+In every crown
+There waits a strength
+Denied, withheld
+Until the ground
+Is owned by bone
+
+ Release the gryphons — not in pride
+ Nor as tyrant’s sign
+ But lest the next Poltava stand
+ And ask why power died
+
+ Release the gryphons
+ Release the gryphons
+`
+    }
+  ],
+  showPlaceholder: false
+    },
+
+    borrowedAuthority: {
+      menuTitle: "Borrowed authority",
+      title: "Borrowed authority",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/Borrowed Authority 3k 2.jpg",
+      size: "small",
+      caption: "Publicerad 9e januari 2026"
+    },
+    {
+      type: "text",
+      content: `<i>Inte min arbetsplats, utan någon annans ... men till sist behövdes en urladdning, och då fick det bli lite punkigt.</i>
+      
+      <a href="https://open.spotify.com/album/1yrzwwjSYBqUBAVrubCUhz?si=5Gh5kgCtSeq-J2xTtqBR3w" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/d3aEXinKABM?list=OLAK5uy_m1-7uD8WNP4K9BI6DzzbtQadNdrfsL13k" target="_blank" rel="noopener noreferrer">YouTube</a>`
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `You wear the badge but not the weight  
+A title stitched to borrowed faith  
+You learned the words, not what they mean  
+You manage hours, not the scene  
+
+Corridors of whispered knives  
+Coffee rooms with sharpened lies  
+You call it culture, call it care  
+I call it smoke without a fire
+
+You don’t rule by skill or sight  
+But by who stays late at night  
+Not by oath, not by command  
+But by who laughs when you demand
+
+ You rise on borrowed authority  
+ On timecards, not integrity  
+ You leave before the damage shows  
+ Another building, same old ghosts  
+
+You speak of trust, you speak of tone  
+While breaking those who stand alone  
+The system bends, the patients wait  
+For leaders trained to delegate
+
+Psych profiles tuned to climb, not care  
+Empathy filed under “rare”  
+You sense dissent like blood in water  
+Promote the quiet, drown the honest  
+
+You call it teamwork, call it flow  
+But truth is never welcome, no  
+You label pain as attitude  
+Then log it under “interview”
+
+Not hired for what you know  
+But how well you learn to go  
+Before the rot begins to smell  
+You’ve already rung another bell
+
+ You rise on borrowed authority  
+ On schedules, not accountability  
+ You leave behind a paper trail  
+ That says “restructure”, never “fail”  
+
+And those who carry hands-on scars  
+Still count the hours, still push carts  
+Still hold the line for broken care  
+While you ascend another stair
+
+We were told to be patient  
+We were told to be kind  
+We were told silence equals  
+Professional mind  
+
+But silence is currency  
+And you learned how to spend  
+Other people’s endurance  
+Until it breaks… then you end
+
+ You rise on borrowed authority  
+ But gravity remembers me  
+ No title heals, no memo saves  
+ A system built on quiet graves  
+
+The women stay  
+The patients wait  
+You move on clean  
+We bleed… and compensate`
+    }
+  ],
+  showPlaceholder: false
+    },
+
+    storm: {
+      menuTitle: "Storm is Rising",
+      title: "Storm is Rising",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/storm 3k.jpg",
+      size: "small",
+      caption: "Publicerad 24e januari 2026"
+    },
+    {
+      type: "text",
+      content: `<i>...förutsägelser för 2026...</i>
+      
+      <a href="https://open.spotify.com/album/4pLKfWrbYgNUTxssloiqsI?si=FiSjP_m3SmeoNZ_HjK2WCgy" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/h1nWTFoiAvA?list=RDh1nWTFoiAvA" target="_blank" rel="noopener noreferrer">YouTube</a>`
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `Storm is rising —  the air turns sharp,
+Every shadow stretched thin, ready to snap.
+The ground shivers like a warning pulse,
+As if something buried is trying to stand.
+No thunder yet —
+just the trembling logic of an ending.
+
+My heartbeat syncs with the pressure drop,
+A rhythm older than memory.
+Yesterday I hesitated.
+Today… I advance.
+
+ Storm is rising — and I walk into it.
+ Not the hunted, not the spared —
+ but the one who refuses to bow.
+ When the sky tightens like a fist,
+ I tighten mine.
+ We strike on the same beat now.
+ Storm is rising —
+ and I will not turn.
+
+<b>When Mars rules his path among the stars,
+Prophecies burn their way back into speech.</b>
+Human blood will sprinkle the sanctuary —
+but maybe sacrifice is the currency of rebirth.
+<b>Three fires rise from the eastern sides,</b>
+their smoke spelling out an ancient verdict,
+while the West loses its voice
+in a suffocating silence.
+
+<i>Storms don’t come to destroy alone.
+They come to reveal
+who was fragile
+<b>and who was forged.</b></i>
+
+ Storm is rising — and I walk into it.
+ Not the hunted, not the spared —
+ but the one who refuses to bow.
+ When the sky tightens like a fist,
+ I tighten mine.
+ We strike on the same beat now.
+ Storm is rising —
+ and I will not turn.
+
+<i>Maybe it’s the world breaking.
+Maybe it’s just me sharpening.
+Weight dropping off like old armor.
+Children stepping into their own battles.
+AI waking in the circuitry,
+breathing a future I’m not ready for
+but still meet head-on.
+Everything funnels toward the same horizon —
+a line of fire,
+<b>demanding passage.</b></i>
+
+ Storm is rising — and I welcome it.
+ Let it cut, let it cleanse,
+ let it name me without mercy.
+ If the West falls dark,
+ I will carve a new dawn from the East.
+ Storm is rising —
+ and for the first time in years,
+ I rise with it.`
+    }
+  ],
+  showPlaceholder: false
+    },
+
+    reckoning: {
+      menuTitle: "Reckoning of the Broken Seal",
+      title: "Reckoning of the Broken Seal",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/Reckoning 3k 5.jpg",
+      size: "small",
+      caption: "Publicerad 25e januari 2026"
+    },
+    {
+      type: "text",
+      content: `<i>Det finns en del som behöver städas ut. Liemannen har att göra.</i>
+      
+      <a href="spotify" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="youtube" target="_blank" rel="noopener noreferrer">YouTube</a>`
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `
+Crossed Cocytus,
+paid no fare,
+boatman knows me—
+my work is there.
+
+Botched paint fading,
+misplaced art,
+broken gardens,
+the regal… counterpart.
+
+A shattered plate
+in the oval gloom,
+monograms whisper
+of a dying room.
+
+I’ve come to clean,
+to weigh it all—
+a broom, a scythe,
+a wrecking-ball.
+
+ I walk the silence, measure all—
+ what lives, what fades, what’s built to fall.
+ Not here for crowns you can’t defend;
+ I speak the truth,
+ I am the end.
+
+Dust-choked banners
+held mid-air,
+stitched-in eagles
+too weak to scare.
+
+Empty lectern,
+script run dry,
+gilded doctrines
+that learned to lie.
+
+Footsteps echo
+down the hall,
+portraits watching
+themselves fall.
+
+Keys to kingdoms
+stain my hand—
+I test the frame:
+what still can stand?
+
+Cutting strings
+from puppeteers—
+will dolls stand tall,
+or fold to fears?
+
+You had your glory,
+left your mark—
+an icing story
+without its spark.
+
+ I walk the silence, measure all—
+ what rises now, what’s doomed to fall.
+ Not here for crowns that can’t amend;
+ I close the book,
+ I am the end.
+
+If dawn still fits your fractured frame,
+I’ll leave a spark, a whispered name.
+But if the fault runs deep and free—
+then let it go.
+The scythe is me.`
+    }
+  ],
+  showPlaceholder: false
+    },
+
+    dacke: {
+      menuTitle: "Dacke",
+      title: "Dacke",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/Dacke 3k.jpg",
+      size: "small",
+      caption: "Publicerad 8e februari 2026"
+    },
+    {
+      type: "text",
+      content: `<i>Det skrivs och sjungs om andra historiska hjältar. Jag tycker inte att det behöver vara tyst om Nils Dacke.</i>
+      
+      <a href="https://open.spotify.com/album/2Q7J7H26shH3ap5mUaKzKS?si=xY1FtCllQEObxKMavz8i0A" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/Vt9sBBZmEP4?list=OLAK5uy_l9grnijMiVeh-NFUtzNtKYFe9_qeiELng" target="_blank" rel="noopener noreferrer">YouTube</a>`
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `Under eken, över blodet,
+löper stigen ingen kung förstår.
+Vi bar åren tätt mot bröstet,
+som brända löv i en vintergård.
+De kallade oss skuggor,
+men skuggor vet sin jord.
+Och jorden minns
+var fotsteg trampar hårdast.
+
+Nere bland de gamla mossarna
+vandrar ännu röster från en strid.
+De bar armborst, de bar viljan,
+ur torvens djup, ett envist frid.
+”Nils”, sa de, ”du går din väg,
+men vi går ingen annans.”
+Så smiddes trots
+av mark som ingen ägde.
+
+Vi stod kvar, när vägen vek,
+när kronans män brände våra namn.
+Vi var vinden, vi var svek,
+men aldrig deras tukt och tam.
+Skånska hjärtan, hårda händer,
+skogen slöt sitt tysta bränningshav.
+Frihet sjunger där den tänder,
+eld i mörker — stark och lav.
+
+Ingen kung har sett vår själ,
+ej hört hur natten bultar.
+Ingen storm har brutit ner
+den rot som ingen stympar.
+Frihet är en gammal ek,
+sprucken bark och tystnadstrogna år.
+Men rötterna,
+de rör sig alltid djupare än svärd förstår.
+
+Så lyssna nu, du som bär
+Sydens vind i blodet:
+Vi var skuggor, vi var män,
+vi var marken, vi var modet.
+Och ännu i var midnattsvind
+hörs stegen från dem alla—
+friskyttar i glömd terräng,
+som aldrig tänkte falla.
+`
+    }
+  ],
+  showPlaceholder: false
+    },
+
+    cryARiver: {
+      menuTitle: "Cry a river",
+      title: "Cry a river",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/cry a river 1200.jpg",
+      size: "small",
+      caption: "Publicerad 10e maj 2026"
+    },
+    {
+      type: "text",
+      content: `<i></i>
+      
+      <a href="https://open.spotify.com/album/5vBYMUPzTCMbs41NP49mcy?si=5fy4HYwzQWKshL8Yt1tCiAy" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/UhuZLDtoeRY?si=hfdYrHFg9RFCfL40" target="_blank" rel="noopener noreferrer">YouTube</a>
+      
+I watch the headlines burn into the walls
+Another siren cutting through it all
+Hands built to hold now only push away
+A world of noise with nothing left to say
+The saints are tired, the guilty never sleep
+The promises are cheap, the damage runs so deep
+We made a home and filled it up with fear
+Now every broken echo lands right here
+
+If I could pull the dark out of the sky
+I’d drag it down and ask it why
+
+ I would cry a river for the innocent
+ For every little heart that never got a chance
+ I would flood the streets with mercy and regret
+ Till we learn to love what we keep trying to forget
+ No more standing still while the cruel pretend
+ No more letting tenderness come to an end
+ If this world won’t change, then scream again
+ For the kids, for the lost, let the healing begin
+
+They trade in pain and call it common sense
+Hide behind flags and fences and defense
+But every child that shivers in the rain
+Carries a weight they never should explain
+I see the hunger in the public light
+The quiet bruises dressed up for the night
+And all the grown-up wars we glorify
+Still leave the smallest ones to wonder why
+
+If I could tear the masks from every face
+I’d leave the truth there in their place
+
+ I would cry a river for the innocent
+ For every little heart that never got a chance
+ I would flood the streets with mercy and regret
+ Till we learn to love what we keep trying to forget
+ No more standing still while the cruel pretend
+ No more letting tenderness come to an end
+ If this world won’t change, then scream again
+ For the kids, for the lost, let the healing begin
+
+What did we build with our fists and our pride
+A louder machine with nowhere to hide
+So let the tears fall hard enough to show
+There’s still a pulse beneath the undertow
+Not one more child left out in the cold
+Not one more future bought and sold
+
+ I would cry a river for the innocent
+ For every little heart that never got a chance
+ I would flood the streets with mercy and regret
+ Till we learn to love what we keep trying to forget
+ No more standing still while the cruel pretend
+ No more letting tenderness come to an end
+ If this world won’t change, then scream again
+ For the kids, for the lost, let the healing begin
+
+
+ For the kids, for the lost
+ Let the healing begin
+      `
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `lyrics`
+    }
+  ],
+  showPlaceholder: false
+    },
+
+    zarathustra: {
+      menuTitle: "Also sprach Zarathustra",
+      title: "Also sprach Zarathustra",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/Also sprah Zarathustra 3k.jpg",
+      size: "small",
+      caption: "Publicerad 2e juli 2026"
+    },
+    {
+      type: "text",
+      content: `<i></i>
+      
+      <a href="https://open.spotify.com/album/5HJXslAY0YoHmjo88LjEGG?si=IBImLom_T-2rY1QyG0HYrQ" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/w-sS_3wq1lM?list=OLAK5uy_nVeV6hRz2JEPQHecvYC4cs5YKsMOEAm8g" target="_blank" rel="noopener noreferrer">YouTube</a>`
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `Jag steg ur nattens kalla sten
+med aska i min hand
+Jag bar min tystnad som en krona
+över sönderbränd mark
+Ingen himmel gav mig svar
+ingen lag bar mig hem
+så jag tände morgon i mitt bröst
+och lät mitt namn bli eld
+
+När mörkret säger böj ditt knä
+så svarar blodet: nej
+När avgrunden vill kalla mig
+går jag ett steg till
+
+ Also Sprach Zarathustra
+ så talade gryningen
+ Bli den du är, bli den du är
+ ur natt till övervind
+ Also Sprach Zarathustra
+ jag föds i ljuset nu
+ Bli den du är, bli den du är
+ jag blir, jag blir, jag blir
+
+Bli den du är
+Bli den du är
+Ingen krona ovanför
+elden växer här
+
+Jag kysste tvivlets bleka mun
+och drack dess bittra vin
+men varje sår blev ännu en dörr
+som öppnade mitt skinn
+Jag vill inte fly från jord
+jag vill bära hennes tyngd
+Om allt ska komma åter hit
+ska jag säga ja igen
+
+När rädslan bygger tempelvägg
+går jag rakt igenom sten
+När gamla namn vill äga mig
+bränner jag dem rent
+
+ Also Sprach Zarathustra
+ så talade gryningen
+ Bli den du är, bli den du är
+ ur natt till övervind
+ Also Sprach Zarathustra
+ jag föds i ljuset nu
+ Bli den du är, bli den du är
+ jag blir, jag blir, jag blir
+
+Ingen herre över mig
+ej att dömas förbi mitt blod
+Bara steget, bara sången
+bara solen genom jord
+Om världen återvänder
+ska jag åter säga ja
+
+Högre än min rädsla nu
+renare än gamla bud
+Bli den du är
+Bli den du är
+
+ Also Sprach Zarathustra
+ så talade gryningen
+ Bli den du är, bli den du är
+ ur natt till övervind
+ Also Sprach Zarathustra
+ jag föds i ljuset nu
+ Bli den du är, bli den du är
+ jag blir, jag blir, jag blir
+ Also Sprach Zarathustra
+ jag säger ja till liv
+
+Bli den du är
+Bli den du är
+När solen öppnar mörkret
+står jag kvar`
+    }
+  ],
+  showPlaceholder: false
+    },
+
+    playbook: {
+      menuTitle: "The Playbook",
+      title: "The Playbook",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/Playbook 1200.jpg",
+      size: "small",
+      caption: "Publicerad 8e september 2026"
+    },
+    {
+      type: "text",
+      content: `<i>Världspolitisk kommentar.</i>
+      
+      <a href="https://open.spotify.com/album/7nLFd0EMrEHht84LQy8RCy?si=jvOu4-cgSbCL7vaTgmUjDQ" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/EL4xJC_BBI0?list=OLAK5uy_mrLb6aExVUbzlaLmAzmBsivBYQ0ppEqJk" target="_blank" rel="noopener noreferrer">YouTube</a>`
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `We do not raise the flag, we do not fire the gun
+We find the ones who already burn
+Give them money, give them maps, give them righteous fire
+Let them tear the grid while calling it desire
+They think they save the earth, they think they free the poor
+We only open doors and watch the flood pour
+Smugglers paid in silence, advocates paid in gold
+Every pure intention is a weapon we can hold
+
+ Distract, annoy, hurt — never show the hand
+ Let them fight each other on the ground we planned
+ Point the finger nowhere, let the chaos grow
+ The enemy remains the one they never know
+
+Fake the loudest voices, poison every cause
+Turn the crowd against the ones who still have claws
+Minor damage daily, never open war
+Just enough to break the will and open every door
+They will never see us in the smoke or in the cry
+We are only funding what they already believe
+While the lights go out and borders start to bleed
+We sit quiet counting every useful deed
+
+ Distract, annoy, hurt — never show the hand
+ Let them fight each other on the ground we planned
+ Point the finger nowhere, let the chaos grow
+ The enemy remains the one they never know
+
+No need for armies when the willing do the work
+No need for banners when the righteous do the dirt
+We write the script, they speak the lines with pride
+And never once ask who is standing off to the side
+
+ Distract, annoy, hurt — the hand stays out of sight
+ Let them burn their own house thinking they bring light
+ When the dust has settled and the trust is gone
+ We were never there… we only helped…`
+    }
+  ],
+  showPlaceholder: false
+    },
+
+    steelBeneathTheNorthernSky: {
+      menuTitle: "Steel beneath the Northern sky",
+      title: "Steel beneath the Northern sky",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/Steel beneath the northern sky 1200.jpg",
+      size: "small",
+      caption: "Publicerad 12e september 2026"
+    },
+    {
+      type: "text",
+      content: `<i></i>
+      
+      <a href="https://open.spotify.com/track/16naogOJMyzGqBOb1Ym1Fk?si=4cffdc070f2d40e4" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/D0ayO41UPAc" target="_blank" rel="noopener noreferrer">YouTube</a>`
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `From stone and flame,
+From winter iron,
+A shape has waited
+Above the tide.
+Cold morning gathers
+Along the water.
+The ropes lie ready.
+The sea stands wide.
+
+Hands drew the measure,
+Hands formed the ribs,
+Hammer and furnace,
+Bolt into skin.
+Under the banners
+No voice is careless.
+Every name spoken
+Carries within.
+Beyond the harbour,
+Beyond the beacon,
+Weather is turning
+Out on the grey.
+Still on the cradle,
+Still held by timber,
+She faces seaward,
+Waiting her day.
+
+Let every chain be counted.
+Let every line be clear.
+Let those who built her witness
+The water drawing near.
+
+ Go now into the water,
+ Steel beneath the northern sky.
+ Take the weight the land has carried,
+ Let the rising sea reply.
+ Not for glory, not for thunder,
+ But the watch that must be kept.
+ From the yard into the current,
+ From the cradle to the depth.
+
+Flags move above us.
+Breath turns to vapour.
+Faces are silent
+Along the quay.
+Welders and sailors,
+Mothers and fathers,
+Watch as the vessel
+Turns toward the sea.
+Names of the coastline,
+Islands and channels,
+Live in the charts
+And live in the bone.
+Soundings and headlands,
+Storm marks and lighthouses,
+All of the waters
+She soon will know.
+
+The blocks are standing ready.
+The final signal falls.
+The harbour holds one heartbeat.
+Then iron answers all.
+
+ Go now into the water,
+ Steel beneath the northern sky.
+ Take the weight the land has carried,
+ Let the rising sea reply.
+ Not for glory, not for thunder,
+ But the watch that must be kept.
+ From the yard into the current,
+ From the cradle to the depth.
+
+There is no promise in the ocean.
+There is no mercy in the gale.
+Only knowledge, nerve and patience,
+Only hands that must not fail.
+May the hull endure the pressure.
+May the engines answer true.
+May the ones who cross the darkness
+See the morning breaking through.
+
+Release the timber.
+Release the line.
+Open the water.
+Mark the time.
+Bow to the channel.
+Stern to the shore.
+One measured movement—
+Held no more.
+
+Now!
+Into the sea,
+Into the cold,
+Carry the living,
+Carry the bold.
+Under the flag,
+Under the rain,
+Leave what was stillness,
+Enter your name.
+
+ Go now into the water,
+ Steel beneath the northern sky.
+ Take the weight the land has carried,
+ Let the rising sea reply.
+ Guard the passage, hold the distance,
+ Through the darkness, through the foam.
+ From the hands that shaped your body
+ To the waters you will roam.
+
+The ropes fall quiet.
+The cradle stands bare.
+A wake moves outward
+Through the northern air.
+And where the steel
+First touched the sea,
+The widening water
+Keeps the memory.
+`
+    }
+  ],
+  showPlaceholder: false
+    },
+
+
+
+
+
+
+  },
+
+
+  nattlorden: {
+    about: {
+      menuTitle: "Om",
+      title: "Nattlorden",
+      text: `Nattlorden är ett utrymme för sådant som inte riktigt passar någon annanstans.
+
+Det är inte ett projekt byggt kring en enda stil eller ett enda löfte, utan snarare ett namn för musik som fått följa sitt eget spår. Ibland mörkt, ibland märkligt, ibland bara envist olämpligt för tydliga fack.
+
+Här får fragment, enstaka idéer och friare uttryck existera utan att först behöva förklara sig.`,
+      showPlaceholder: false
+    },
+
+    sevenSons: {
+      menuTitle: "Me and seven sons of a gun",
+      title: "Me and seven sons of a gun",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/Golf_songcover.jpg",
+      size: "small",
+      caption: "Publicerad 1a juni 2007"
+    },
+    {
+      type: "text",
+      content: `<i>Skriven den 1 juni 2007 för den sjunde säsongen av SummerTour, tillsammans med Jonas och Jimmy. Detta är en cover från 2025 — ungefär så som jag hade önskat att låten hade kunnat låta redan då. Texten är min, musiken är vår gemensamma.
+
+Omslaget visar, med glimten i ögat, Keri uppställd för golf — som om sporten hade funnits på Hârn.</i>
+      
+      <a href="" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="" target="_blank" rel="noopener noreferrer">YouTube</a>`
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `The winter is now gone
+The feeling's coming
+I want to get out on the fields of green
+I want to hit the ball way out and longer
+Carry it far away and pick up the points
+Just you try to catch me
+Don't overdo it
+No one's gonna touch me
+
+ This is my year, seven times
+ This is true
+ Seven times
+ Bite like glue
+ Seven times
+ The sky is blue
+ It's SummerTour and it all feels brand new
+
+Shoot out the flagsticks
+Across the sand traps
+Forget the water and split the greens
+Want to get the birdies
+Start to roll in
+Picking up the points at ten plus one
+Just you try to catch me
+Don't overdo it
+No one's gonna touch me
+
+ This is my year, seven times
+ This is true
+ Seven times
+ Bite like glue
+ Seven times
+ The sky is blue
+ It's SummerTour and it all feels brand new
+
+Another season
+Another round
+A lot is gonna happen
+More is to come
+The ball is in the air
+Let's grab the cup
+This seventh time around and we're never gonna stop
+
+ Seven times
+ This is true
+ Seven times
+ Bite like glue
+ Seven times
+ The sky is blue
+ It's SummerTour and it all feels brand new
+
+This is where I'm heading
+Try to follow
+Yet another record is due to fall
+Seven times on the run
+It's seven times the fun
+Seven times in the sun with the sons of a gun
+
+ Seven times
+ This is true
+ Seven times
+ Bite like glue
+ Seven times
+ The sky is blue
+ It's SummerTour and it all feels brand new
+
+(This is true)
+(And blue)`
+    }
+  ],
+  showPlaceholder: false
+    },
+
+    
+
+    
+
+    orion: {
+      menuTitle: "Starship Orion - Olof Möller tribute",
+      title: "Starship Orion - Olof Möller tribute",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/Starship Orion 3k.jpg",
+      size: "small",
+      caption: "Publicerad 10e december 2025"
+    },
+    {
+      type: "text",
+      content: `<i>Det här <b>ÄR</b> löjligt - och det skall vara löjligt! 
+      
+      This is ridiculous — and it is meant to be ridiculous.
+
+I was demonstrating to a colleague how music can be made with AI assistance, but instead of just spitting out something from a few random words, I asked ChatGPT to help write lyrics based on Olof Möller’s Starship Orion books: Swedish pulp sci-fi of the cheapest and most wonderful kind. If anyone claims AI cannot handle humor, think again.
+
+It was only supposed to be a demo, but the result was too good to throw away. Or rather: the Swedish version turned out so entertaining that it demanded to be translated and released.
+
+The cover naturally had to follow the same deliberately “ridiculous” spirit as the original artwork on Olof’s books.
+
+How do you prompt this kind of delightful nonsense?
+"Retro space-opera anthem, upbeat, playful, slightly dramatic, 1950s sci-fi film score meets light orchestral adventure, bright brass, theremin glides, quirky percussion, steady mid-tempo beat, fun and energetic rather than epic, lean into pulp-sci-fi charm..."</i>
+      
+      <a href="https://open.spotify.com/album/2Zh5Q4RQxdtNzsqLSm03Ae?si=9HAxmSAQRk-7zFbU8eUylQ" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/U01UI63dIc0?list=OLAK5uy_nQAUMlUD3rBnm1o3qYLpTr1SnTRYm-kSs" target="_blank" rel="noopener noreferrer">YouTube</a>`
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `Silver’s burning round Orion,
+gravity bends because it can.
+The captain shouts, “Hold steady now!”
+—but space just tilts and mutters, “Nah…”
+The radar pings something hideous,
+a hostile fleet, completely ridiculous.
+“Leak the beam, Steve! Count to three!”
+While coffee floats rebelliously.
+
+And where’d the manual go this time?
+Someone filed it under “cosmic crime.”
+The Federation still believes
+that somehow, someday, we’ll achieve
+the art of making Engine Three… breathe.
+
+ Ooooh… Orion!
+ Fire the converters, keep the timeline straight!
+ Ooooh… Orion!
+ Punch the stars until they co-operate!
+ We’re sailing through the cosmos in a ship of mild despair,
+ yet looking rather stylish in interstellar air!
+
+The janitor yells, “Who stole my wrench?!”
+The coolant pipes start singing in French.
+A meteor swarm decides to play
+a percussion piece by B-movie cliché.
+But Wilson grins, serene and sure:
+“This is Tuesday — nothing more.
+Relax, we’ve solved far worse before.
+Just throw it in the hypers-core.”
+
+And through the tech-chaos and din
+Steve feels a warmth begin within:
+“If spacetime cracks and falls apart,
+we’ll simply tape it, part by part,
+and hope no one reviews that chart…”
+
+ Ooooh… Orion!
+ Fire the converters, keep the timeline straight!
+ Ooooh… Orion!
+ Punch the stars until they co-operate!
+ ’Cause future life is easy with a trusty proton spike,
+ and optimism glowing brighter than a startled quark on strike!`
+    }
+  ],
+  showPlaceholder: false
+    },
+
+    
+
+    
+    lwt: {
+      menuTitle: "LWT ( Cardinal red )",
+      title: "LWT ( Cardinal red )",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/LWT 3k.jpg",
+      size: "small",
+      caption: "Publicerad 19e januari 2026"
+    },
+    {
+      type: "text",
+      content: `<i>Jag saknar min första bil då och då. Det fick bli en kärlekssång till henne. Min fru tyckte att jag hade skrivit en bättre kärlekssång till en gammal bil än till henne — jag hoppas att jag har åtgärdat det sedan dess. (Jag höll inte med; jag tyckte redan att hon hade fått finare.)</i>
+      
+      <a href="https://open.spotify.com/album/3WBsmyEBgtdEdnUSnDFN2t?si=s8mf48IgTf6SfPQGAF8KTQ" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/2UDg2VB13VU?list=OLAK5uy_na3ovOCL-_Mgh9AZCAz-ThZ9lnK4Sf828" target="_blank" rel="noopener noreferrer">YouTube</a>`
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `Cardinal red in the fading light
+You were glowing on a northern night
+Eighty-three with a future stare
+Like a memory caught in colder air
+
+Rear-wing shimmer on an open road
+Strange how a Ferrari slowed
+Trying to read what you were made of
+Steel and grace… and a quiet love
+
+Servos whispering through my hands
+Guiding me like secret plans
+Every curve, a gentle plea
+You were more than gravity
+
+ Oh L-W-T…
+ You were more than a car to me
+ Cardinal red, impossible hue
+ I wasn’t driving a road — I was driving you
+
+ Oh L-W-T…
+ London dreams in a steel heartbeat
+ Twenty-one years in your quiet glow
+ And I let you go before time said “no”
+
+Canton skies in a cabin glow
+Boston lows rolling soft and slow
+Six CDs hidden out of sight
+A secret future in the dashboard light
+
+Tuff-Koted bones in the winter rain
+Fresh paint shining through the strain
+Holding on as the years went by
+Still the brightest red in a northern sky
+
+You weren’t fast, you weren’t new
+But you always drove the truth
+No plastic screens, no coded lies
+Just honest roads and open skies
+
+ Oh L-W-T…
+ You were more than a car to me
+ Cardinal red, defiant flame
+ I loved you enough to end the game
+
+ Oh L-W-T…
+ I kept you whole, kept you free
+ You left this world the way you shone
+ Never broken, never sold
+
+Machines don’t dream — but somehow you
+Mapped the miles I wandered through
+And even now I hear that sound
+Of a heartbeat on solid ground
+
+ Oh L-W-T…
+ Cardinal queen of my memory
+ Every mile, every silent vow
+ You’re still driving with me now
+
+So rest now, red in the afterglow
+No rust, no loss, no undertow
+I didn’t lose you — that’s not true
+I learned what love in motion could do…
+You.`
+    }
+  ],
+  showPlaceholder: false
+    },
+
+       
+    mirrors: {
+      menuTitle: "Mirrors (don't remember)",
+      title: "Mirrors (don't remember)",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/Mirrors 3k.jpg",
+      size: "small",
+      caption: "Publicerad 23e februari 2026"
+    },
+    {
+      type: "text",
+      content: `<i>Att fundera över, förbryllas av, analysera — eller bara lyssna?</i>
+      
+      <a href="https://open.spotify.com/album/0dprOeHWAPPq81xi5w4mqm?si=KRXCKpxSRb2MmdBlEJWDAQ" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/aXAyheiFLuc?list=OLAK5uy_k9mRxKhSvXnzaipBHz8dSZYlrlY5Lfxyg" target="_blank" rel="noopener noreferrer">YouTube</a>`
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `The telegram was humming
+in the pocket of my coat,
+spelling out a question
+that the sender never wrote.
+I answered with a whisper
+to the shadows on the rail—
+they nodded like they knew me
+but declined to give their names.
+
+And every step I take
+is where I used to stand…
+I’m always running late
+for things I never planned.
+
+ Mirrors don’t remember,
+ but they know just what you’ll do.
+ Glass forgets the moment—
+ keeps the shape of passing through.
+ Hold your breath and wonder
+ why the sky is turning blue…
+ Mirrors don’t remember—
+ but somehow they remember you.
+
+A taxi full of rumors
+pulled up at my door,
+said “We’ve been here forever,
+but we’re leaving at half-four.”
+I climbed inside the echo
+of a song I never learned;
+it played me like a secret
+that refused to be confirmed.
+
+And every road I chase
+is where I meant to be…
+I’m always in the place
+I haven’t yet foreseen.
+
+ Mirrors don’t remember,
+ but they hum when you’re nearby.
+ Glass forgets your reasons—
+ keeps the flicker in your eye.
+ Hold your breath forever,
+ let the minutes drift on by…
+ Mirrors don’t remember—
+ still they tell you every lie.
+
+The lighthouse in the subway
+spun a halo ’round the rain;
+I tried to take a picture
+but the moment hid its face.
+Time leaned in and asked me
+if I needed more delay—
+I said “I’ll take tomorrow
+if you’re done with yesterday.”
+
+ Mirrors don’t remember,
+ but they follow where you go.
+ Glass forgets the meaning—
+ keeps the outline of the glow.
+ Hold your breath and listen
+ to the sound you used to know…
+ Mirrors don’t remember—
+ yet they never let you go.`
+    }
+  ],
+  showPlaceholder: false
+    },
+
+    narLamporaSlacks: {
+      menuTitle: "När lamporna släcks",
+      title: "När lamporna släcks",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/När lamporna släcks 3k.jpg",
+      size: "small",
+      caption: "Publicerad 25e februari 2026"
+    },
+    {
+      type: "text",
+      content: `<i>Ett försök att skriva något som ligger närmare det samtida. Annars är jag, som så ofta, några årtionden efter.</i>
+      
+      <a href="https://open.spotify.com/album/24O4kyjhmDiiKYJMICrL4w?si=ZCRLBXchR4Cwv2Yz5XlSCA" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/mMSPMROiJwY?list=OLAK5uy_lGV9C_BpLOZyYfQszOL4oG-Aynvx_EqEs" target="_blank" rel="noopener noreferrer">YouTube</a>`
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `Det var något i din blick
+Som om du redan visste allt
+Vi stod kvar vid samma hörn
+Men världen kändes plötsligt kall
+
+Du sa att vi var unga
+Att inget behövde bli på riktigt
+Men varje gång du log mot mig
+Så blev det farligt och viktigt
+Jag låtsas som det regnar
+Fast hjärtat slår för högt ibland
+Vi dansar runt det självklara
+Med framtiden i brand
+
+Säg att du inte känner något
+Säg det som om det vore sant
+För om du tvekar en sekund
+Så faller jag direkt ibland
+
+ Och jag vill ha dig när lamporna släcks
+ När natten blir ärlig och staden är trött
+ Jag vill ha allt som du inte gett
+ Fast jag vet hur det här brukar sluta
+ Vi säger att vi tar det som det är
+ Men inget med dig känns sådär
+ Så håll mig nu, innan du går
+ Innan vi blir såna som aldrig förstår
+
+Åh, åh, vi leker modiga igen
+Åh, åh, men ingen av oss vinner sen
+
+Du skriver mitt namn i dimman
+På fönstret i din etta
+Som om det bara var på skoj
+Som om det inte kunde hetta
+Jag säger att jag är stark nu
+Att jag har lärt mig av förut
+Men varje gång du rör min hand
+Så suddas allting ut
+
+Säg att det bara är en vana
+Säg att det är ett tidsfördriv
+För om du menar något mer
+Så river du upp hela mitt liv
+
+ Och jag vill ha dig när lamporna släcks
+ När natten blir ärlig och staden är trött
+ Jag vill ha allt som du inte gett
+ Fast jag vet hur det här brukar sluta
+ Vi säger att vi tar det som det är
+ Men inget med dig känns sådär
+ Så håll mig nu, innan du går
+ Innan vi blir såna som aldrig förstår
+
+Tänk om vi är fega
+Tänk om vi är rädda för att stanna kvar
+Vi springer runt i cirklar
+Som om ingen av oss svarar ja
+Om du bara sa det
+Om du bara vågade stå still
+Jag skulle släppa allting
+Jag skulle falla om du vill
+
+ För jag vill ha dig när lamporna släcks
+ När natten är vår och inget är lätt
+ Jag vill ha orden du aldrig sagt
+ Fast jag vet hur det här brukar sluta
+ Vi säger att vi tar det som det är
+ Men inget med oss är sådär
+ Så håll mig nu, innan du går
+ Innan vi blir såna som nästan var`
+    }
+  ],
+  showPlaceholder: false
+    },
+
+    
+
     apparition: {
       menuTitle: "Sweet apparition",
       title: "Sweet apparition",
@@ -2227,923 +5072,7 @@ Now I rise for you
   showPlaceholder: false
     },
 
-    farval1: {
-      menuTitle: "FtV: 1. Stanna lite längre",
-      title: "Stanna lite längre",
-      blocks: [
-     {
-      type: "image",
-      src: "assets/covers/Farväl 3k.jpg",
-      size: "small",
-      caption: "Publicerad 3e mars 2026"
-    },
-    {
-      type: "text",
-      content: `<i>Ett helt album med tio spår: intim, visbaserad singer-songwriter-pop med den svenska vistraditionen i ryggen.</i>
-      
-      <a href="https://open.spotify.com/track/5LsjjXw6wFcmQRZA41uxON?si=1b2447190649494a" target="_blank" rel="noopener noreferrer">Spotify</a> `
-    },
-    {
-      type: "divider"
-    },
-    {
-      type: "text",
-      content: `Du sitter kvar vid samma bord
-Med kaffet som har kallnat nu
-Jag låtsas läsa tidningen
-Men någonting handlar om dig, eller hur
-
-Du säger att det är komplicerat
-Som om det vore ett främmande ord
-Jag nickar lite förstående
-Fast hjärtat slår ganska hårt
-Vi pratar om väder och resor
-Om vänner vi nästan minns
-Men under varje andetag
-Är det något mer som finns
-
-Och jag undrar om du märker
-Hur nära dina händer är
-Det är farligt att vara modig
-När man sitter sådär
-
- För jag vill sitta kvar här
- När staden långsamt somnar in
- Höra dig säga mitt namn
- Som om det faktiskt betyder någonting
- Vi behöver inga löften
- Inga stora ord att ta
- Bara stanna lite längre
- Än vad vi brukar göra
-
-Du ler åt något jag säger
-Som om jag var lite klok
-Och plötsligt känns hela rummet
-Som en alldeles egen bok
-Jag tänker att det är märkligt
-Hur svårt det ska vara ibland
-Att bara låta känslan
-Få vila i ens hand
-
-Om du flyttar stolen närmare
-Skulle världen ändra form
-Eller är vi bara rädda
-För det som känns för varmt och norm
-
- För jag vill sitta kvar här
- När staden långsamt somnar in
- Höra dig säga mitt namn
- Som om det faktiskt betyder någonting
- Vi behöver inga löften
- Inga stora ord att ta
- Bara stanna lite längre
- Än vad vi brukar göra
-
-Tänk om det enkla är det svåra
-Att våga stanna kvar
-Utan att veta hur det slutar
-Utan att fly sitt svar
-Jag är inte ute efter evigt
-Bara efter ärligt nu
-Så säg det lite tystare
-Om du känner som jag gör, du med
-
-Så låt oss sitta kvar här
-Tills morgonen försiktigt gryr
-Hålla fast i tystnaden
-Som om den var allt vi styr
-Vi behöver inga löften
-Låt det vara som det är
-Bara stanna lite längre
-Och möta mig här`
-    }
-  ],
-  showPlaceholder: false
-    },
-    farval2: {
-      menuTitle: "FtV: 2. Nästan som en saga",
-      title: "Nästan som en saga",
-      blocks: [
-     {
-      type: "image",
-      src: "assets/covers/Farväl 3k.jpg",
-      size: "small",
-      caption: "Publicerad 3e mars 2026"
-    },
-    {
-      type: "text",
-      content: `<i>Ett helt album med tio spår: intim, visbaserad singer-songwriter-pop med den svenska vistraditionen i ryggen.</i>
-      
-      <a href="https://open.spotify.com/track/7v8T8zOx6xpB8XG15eawx7?si=005b4a5916a24e96" target="_blank" rel="noopener noreferrer">Spotify</a>`
-    },
-    {
-      type: "divider"
-    },
-    {
-      type: "text",
-      content: `Vi satt vid ett bord nära fönstret
-Regnet ritade spår på glaset
-Du log som om världen var enkel
-Som om allt redan var sagt
-
-Du sa att vägar bara böjer
-Inte bryts när tiden går
-Jag trodde nästan på berättelsen
-Du målade mellan dina ord
-
-Och varje steg vi tog den kvällen
-Kändes lätt och lite farligt
-Som om natten visste mer än vi
-
- Det var nästan som en saga
- Nästan som en dröm som höll
- Dina händer runt mitt skratt
- Och världen stod så still
-
-Men sagor glider långsamt bort
-När morgonen blir klar
-Och kvar finns bara hjärtats spår
-Av hur nära vi var
-
-Vi gick längs gator utan brådska
-Staden andades i blått
-Du talade om framtida somrar
-Som om löften redan nått
-
-Jag hörde varje liten tvekan
-Mellan orden som du sa
-Men jag följde ändå med
-
- Det var nästan som en saga
- Nästan som en dröm som höll
- Dina händer runt mitt skratt
- Och världen stod så still
-
-Men sagor glider långsamt bort
-När morgonen blir klar
-Och kvar finns bara hjärtats spår
-Av hur nära vi var
-
-Kanske var det bara stunden
-Som lånade våra namn
-Två förbipasserande hjärtan
-I samma lilla hamn
-
- Det var nästan som en saga
- Nästan som en dröm som höll
- Dina händer runt mitt skratt
- Och världen stod så still
-
-Och även när du vände om
-Och gatan låg så bar
-Så visste jag att något sant
-Hade varit där
-
-Regnet tystnar över staden
-Fönstret speglar bara mig
-Men någonstans i nattens minne
-Går du fortfarande bredvid`
-    }
-  ],
-  showPlaceholder: false
-    },
-    farval3: {
-      menuTitle: "FtV: 3. Berör",
-      title: "Berör",
-      blocks: [
-     {
-      type: "image",
-      src: "assets/covers/Farväl 3k.jpg",
-      size: "small",
-      caption: "Publicerad 3e mars 2026"
-    },
-    {
-      type: "text",
-      content: `<i>Ett helt album med tio spår: intim, visbaserad singer-songwriter-pop med den svenska vistraditionen i ryggen.</i>
-      
-      <a href="https://open.spotify.com/track/2cXETRzuQUuDFKML6Bu81A?si=8e44de0b58dc4562" target="_blank" rel="noopener noreferrer">Spotify</a> `
-    },
-    {
-      type: "divider"
-    },
-    {
-      type: "text",
-      content: `När kvällen faller stilla över stan
-och lampor speglar sig i vattenytan
-
-Jag trodde länge att jag stod helt fri
-att inga ord kunde nå in till mig
-Men något händer när du ser på mig
-som om min värld blir mjukare igen
-
-Och varje steg jag tar mot dig
-känns som ett löfte utan krav
-
- Varje gång du rör vid mig
- stannar tiden där vi är
- alla ljud blir långt ifrån
- bara hjärtat stannar kvar
- Och jag vet inte hur
- du gör världen så varm
- men varje gång du rör vid mig
- vill jag stanna i din famn
-
-Du säger lite men jag hör ändå
-en stilla ton i allt du låter bli
-Det finns en plats mellan dina ord
-där jag kan vila utan att förstå
-
-Och när du lutar dig mot mig
-försvinner allt jag bar på nyss
-
- Varje gång du rör vid mig
- stannar tiden där vi är
- alla ljud blir långt ifrån
- bara hjärtat stannar kvar
- Och jag vet inte hur
- du gör världen så varm
- men varje gång du rör vid mig
- vill jag stanna i din famn
-
-Kanske är det bara vi
-och en natt som andas lugnt
-Men i det lilla ögonblicket
-känns allting plötsligt sant
-
- Varje gång du rör vid mig
- stannar tiden där vi är
- alla ord jag inte sagt
- svävar tyst i luften här
- Och jag vet inte hur
- allt blir stilla och klart
- men varje gång du rör vid mig
- slår mitt hjärta lite starkt
-
-Så om morgonen en dag
-för oss åt olika håll
-minns jag värmen i din hand
-när världen stod helt still`
-    }
-  ],
-  showPlaceholder: false
-    },
-    farval4: {
-      menuTitle: "FtV: 4. Förklädnad",
-      title: "Förklädnad",
-      blocks: [
-     {
-      type: "image",
-      src: "assets/covers/Farväl 3k.jpg",
-      size: "small",
-      caption: "Publicerad 3e mars 2026"
-    },
-    {
-      type: "text",
-      content: `<i>Ett helt album med tio spår: intim, visbaserad singer-songwriter-pop med den svenska vistraditionen i ryggen.</i>
-      
-      <a href="https://open.spotify.com/track/4E1QsbgaZzuVq7WcuNfR1H?si=6c5ae0b56846430a" target="_blank" rel="noopener noreferrer">Spotify</a>`
-    },
-    {
-      type: "divider"
-    },
-    {
-      type: "text",
-      content: `Det är sent och köket andas tyst
-Skuggor lutar mot vår vägg
-Du ser på mig som om du undrar
-Vem jag är när ljuset släcks
-
-Vi delar samma kudde varje natt
-Samma gamla radio
-Men bakom dina ögon finns en fråga
-Som jag aldrig vågat nå
-
-Du säger att du hör mig skratta
-Men inte vad jag menar
-Att varje ord jag ger dig
-Kanske döljer något mera
-
-Om jag rör vid din hand
-Drar du den då bort?
-Är vi ärliga nu
-Eller spelar vi två kort?
-
- Älskling, är jag bara en förklädnad?
- En bild du håller kvar?
- Ser du mig eller någon annan
- När du säger att jag är din?
- Säg mig, vem står framför dig
- När natten faller in?
-
-Vi talar om framtiden ibland
-Som om den redan hänt
-Men mellan varje löfte finns en tvekan
-Som vi inte riktigt känt
-
-Jag letar efter sanningen
-I sättet du säger mitt namn
-Som om varje stavelse
-Bär spår av något annat land
-
-Om du kysser min kind
-Är det mig du nått?
-Eller bilden av den
-Du en gång förut förstått?
-
- Älskling, är jag bara en förklädnad?
- En dröm som bleknar bort?
- Ser du mig när jag står nära
- Eller någon av en annan sort?
- Säg mig, vem är jag för dig
- När mörkret blivit vårt?
-
-Vi kan stå här nakna i sanningen
-Utan masker, utan spel
-Om du vågar se mig falla
-Och älska mig ändå, trots fel
-
-Låt oss släppa alla roller
-Alla ord vi lärt oss le
-För jag vill inte vara någon
-Du bara låtsas se
-
- Älskling, jag vill vara utan förklädnad
- Inget mer att gömma kvar
- Se mig som jag är i ljuset
- Och i det som kräver svar
- Håll mig utan tvekan nu
- Och säg att det är jag du har
-
-Så säg att det är jag du har
-När natten faller kvar`
-    }
-  ],
-  showPlaceholder: false
-    },
-    farval5: {
-      menuTitle: "FtV: 5. Tyck synd",
-      title: "Tyck synd",
-      blocks: [
-     {
-      type: "image",
-      src: "assets/covers/Farväl 3k.jpg",
-      size: "small",
-      caption: "Publicerad 3e mars 2026"
-    },
-    {
-      type: "text",
-      content: `<i>Ett helt album med tio spår: intim, visbaserad singer-songwriter-pop med den svenska vistraditionen i ryggen.</i>
-      
-      <a href="https://open.spotify.com/track/5Jj4IG8JDMFuZbCrkdO05q?si=f422a0eb3b594c2a" target="_blank" rel="noopener noreferrer">Spotify</a>`
-    },
-    {
-      type: "divider"
-    },
-    {
-      type: "text",
-      content: `Du sitter kvar när lampan slocknar ner
-Som om natten inte riktigt ser
-Hur dina tankar springer bort
-Från allt som gör för ont
-
-Du bär ett leende som skydd
-En tunn och nästan genomskinlig sköld
-Och alla tror du klarar allt
-För du ber ju aldrig om hjälp
-
-Du säger att det ordnar sig
-Att tiden löser upp var sten
-Men i ditt rum av tyst minut
-Växer en ensam scen
-
-Och jag ser hur du håller andan
-Som om världen vägde mer
-Än dina axlar borde bära
-Mer än någon ser
-
- Tyck synd om barnet inom dig
- Som aldrig riktigt fick va fri
- Som lärde sig att stå så still
- När stormen drog förbi
-
- Tyck synd om hjärtat som var litet då
- Som lovade att inte gråta mer
- Du får vara svag här hos mig
- Jag stannar, jag ser
-
-Du skrattar bort en sprucken dröm
-Säger "det där var inget alls"
-Men varje gång du vänder dig
-Blir rummet lite kallt
-
-Du gömmer alla gamla brev
-I lådor märkta "sen" och "snart"
-Som om det fanns en bättre dag
-Där allt blir uppenbart
-
-Och jag vet att du är stark nu
-Men styrka kan bli hård
-När man aldrig får vara liten
-Aldrig sårbar, aldrig svår
-
- Tyck synd om barnet inom dig
- Som stod för tyst i varje rum
- Som svalde ord och gjorde sig
- Så lagom, aldrig dum
-
- Tyck synd om hjärtat som var litet då
- Som trodde kärlek var ett krav
- Du får luta dig mot mig i kväll
- Du behöver inget svar
-
-Tänk om du släppte taget
-Om allt du måste va
-Tänk om du vågar falla
-Och lita på att nån är kvar
-
-Det finns en famn för tröttna själar
-En röst som säger: stanna här
-Du är inte skyldig världen
-Mer än det du är
-
- Tyck synd om barnet inom dig
- Och håll det varsamt i din hand
- Låt ingen säga en gång till
- Att känslor inte kan
-
- Tyck synd om hjärtat som var litet då
- Och ge det det som aldrig blev
- Du får vara mjuk här hos mig
- Det är så vi överlever
-
-Så stanna kvar när lampan slocknar ner
-Låt natten se det ingen ser
-Du är inte ensam nu
-Jag är här`
-    }
-  ],
-  showPlaceholder: false
-    },
-    farval6: {
-      menuTitle: "FtV: 6. Sjuk",
-      title: "Sjuk",
-      blocks: [
-     {
-      type: "image",
-      src: "assets/covers/Farväl 3k.jpg",
-      size: "small",
-      caption: "Publicerad 3e mars 2026"
-    },
-    {
-      type: "text",
-      content: `<i>Ett helt album med tio spår: intim, visbaserad singer-songwriter-pop med den svenska vistraditionen i ryggen.</i>
-      
-      <a href="https://open.spotify.com/track/7vqBLKdrfuYtFWc18f5uIF?si=c2384f47fd3f4bd4" target="_blank" rel="noopener noreferrer">Spotify</a>`
-    },
-    {
-      type: "divider"
-    },
-    {
-      type: "text",
-      content: `Jag hör din röst i tomma rum
-Som ekon mellan natt och dag
-En viskning som inte vill försvinna
-Fast jag försöker vara stark
-
-Klockan går men tiden står
-Varje steg känns lika tungt
-Dina ord bränner under huden
-Som om hjärtat slog för hårt och för ungt
-
-Och jag ler som om allt är bra
-Spelar modig inför alla andra
-Men när mörkret faller ner
-Är det bara du som vandrar
-
- Jag är sjuk av att sakna dig
- Sjuk av varje andetag
- Det är som om världen lutar
- Och jag faller varje dag
- Jag är sjuk av våra minnen
- De lämnar mig aldrig i fred
- Om kärlek är en eld som brinner
- Är jag askan som blev kvar här bredvid
-
-Jag går förbi där vi en gång stod
-Ser skuggor i varje vrå
-Allt vi byggde upp tillsammans
-Är nu något jag inte kan nå
-Jag talar högt om nya drömmar
-Om framtid utan din hand
-Men sanningen spricker i sömmar
-När jag hör vårt namn ibland
-
-Och jag vet att jag borde gå
-Lämna allt vi någonsin lovat
-Men mitt hjärta slår ditt namn
-Som om inget någonsin var brutet
-
- Jag är sjuk av att sakna dig
- Sjuk av varje andetag
- Det är som om världen lutar
- Och jag faller varje dag
- Jag är sjuk av våra minnen
- De river upp mitt inre hav
- Om kärlek är en öppen himmel
- Är jag stormen du lämnade kvar
-
-Hur botar man en längtan
-Som växer när man ber den gå
-Hur tystar man ett hjärta
-Som bara vill förstå
-Jag ropar fast du inte hör
-Jag viskar fast du gått
-Och varje natt jag blundar
-Är det dig jag håller om
-
- Jag är sjuk av att sakna dig
- Sjuk men lever ändå
- Med ditt namn som bränner
- I varje slag som slår
- Jag är sjuk av våra minnen
- Men de är allt jag har
- Om kärlek var mitt andetag
- Så är jag utan luft kvar
-
-Och när morgonen kommer
-Står jag ensam där igen
-Sjuk av dig i varje tanke
-Tills natten faller än
-`
-    }
-  ],
-  showPlaceholder: false
-    },
-    farval7: {
-      menuTitle: "FtV: 7. Dyrbara ting",
-      title: "Dyrbara ting",
-      blocks: [
-     {
-      type: "image",
-      src: "assets/covers/Farväl 3k.jpg",
-      size: "small",
-      caption: "Publicerad 3e mars 2026"
-    },
-    {
-      type: "text",
-      content: `<i>Ett helt album med tio spår: intim, visbaserad singer-songwriter-pop med den svenska vistraditionen i ryggen.</i>
-      
-      <a href="https://open.spotify.com/track/7BJEA7xmQ9i3mOIjeLJ6Ze?si=ebfe87d969c14824" target="_blank" rel="noopener noreferrer">Spotify</a>`
-    },
-    {
-      type: "divider"
-    },
-    {
-      type: "text",
-      content: `Det finns ett rum jag aldrig öppnar
-Där orden bränner som eld
-Där skratten ekar tomma
-Och ingen vill veta vem jag var
-
-De sa att jag var för mycket
-För högljudd, för svag, för fri
-Jag bar deras blickar som stenar
-I fickorna inuti
-
-Jag lärde mig stå helt stilla
-När marken skakade under mig
-Log som om inget kändes
-Fast hjärtat ropade nej
-
-Men varje gång jag böjde mig
-Växte en storm i mitt bröst
-En viskning genom mörkret:
-Du är mer än deras röst
-
- Jag är inte deras dyrbara ting
- Inte en skärva de kan slå itu
- Jag är blodet som brusar i natten
- En eld som vägrar ge upp nu
-
- Och alla ord de kastade
- Faller som damm omkring
- Jag är inte deras dyrbara ting
-
-De ville forma min spegel
-Så den passade deras bild
-En lydig skugga i hörnet
-En längtan som hölls still
-
-Men under huden brann något
-En hunger efter luft
-Ett namn som ingen kunde
-Ta ifrån min egen röst
-
-Och varje sår de lämnade
-sprickor där ljus kom in
-En sanning jag bar i tystnad:
-Jag tillhör bara mig själv, min vän
-
- Jag är inte deras dyrbara ting
- Inte en dröm de kan kasta bort
- Jag är stegen över isen
- När vintern varit alltför hård
-
- Och alla murar de byggde
- Rämnar inför min sång
- Jag är inte deras dyrbara ting
-
-Om jag darrar är det vinden
-Inte rädslan som styr
-Om jag gråter är det styrka
-Som bryter sig ur
-
-Jag bär mina ärr som fanor
-I ett land som glömt mitt namn
-Men jag står kvar i stormen
-Med hjärtat i min hand
-
- Jag är inte deras dyrbara ting
- Inte en skugga i någon annans ljus
- Jag är rösten som vägrar tystna
- När natten försöker göra mig tyst
-
- Och alla kedjor de smidde
- Rostar sönder runt min sång
- Jag är inte deras dyrbara ting
-
-Det finns ett rum som nu är öppet
-Där jag andas utan tvång
-Där mitt namn får klinga fritt
-I min egen sång
-`
-    }
-  ],
-  showPlaceholder: false
-    },
-    farval8: {
-      menuTitle: "FtV: 8. Aldrig förgöra mig",
-      title: "Aldrig förgöra mig",
-      blocks: [
-     {
-      type: "image",
-      src: "assets/covers/Farväl 3k.jpg",
-      size: "small",
-      caption: "Publicerad 3e mars 2026"
-    },
-    {
-      type: "text",
-      content: `<i>Ett helt album med tio spår: intim, visbaserad singer-songwriter-pop med den svenska vistraditionen i ryggen.
-      
-      Tillägnad Björn Afzelius. Jag är övertygad om att han hade haft en hel del att säga om världen så som den ser ut i dag.</i>
-      
-      <a href="https://open.spotify.com/track/6fPP7juYRzUw0bJaZs2aH3?si=8dfbd4e64ef14408" target="_blank" rel="noopener noreferrer">Spotify</a>`
-    },
-    {
-      type: "divider"
-    },
-    {
-      type: "text",
-      content: `Jag hör dina steg i korridoren
-Som ekar genom varje rum
-En skugga över våra drömmar
-En röst som säger: böj dig, var stum
-
-Du talar om trygghet och ordning
-Om murar som skyddar vårt land
-Men bakom de välvalda fraserna
-Finns järn i din öppna hand
-Vi ser hur du formar berättelsen
-Till något vi knappt känner igen
-Du kallar det folkets vilja
-Men folket är mer än din penna
-
-Och varje gång vi tvekar
-Blir natten lite mer kompakt
-Men under ytan växer
-En kraft du aldrig har haft
-
- Du kan försöka förgöra mig
- Krossa min tro och mitt namn
- Men jag står kvar när stormen drar
- Med hjärtat i öppen famn
- Du kan försöka tysta mig
- Släcka varenda låga i mig
- Men så länge sanningen andas
- Kan du aldrig förgöra mig
-
-Du pekar ut en fiende
-Ger rädslan ett ansikte
-Så vi ska glömma frågorna
-Om makt och ansvar och svek
-Du bygger dina höga torn
-Av löften utan grund
-Men marken under fötterna
-Tillhör varenda en av oss
-
-Och varje gång du hotar
-Blir vi lite mer beredda
-För frihet föds i skuggor
-När ljuset blir förvridet
-
- Du kan försöka förgöra mig
- Krossa min tro och mitt namn
- Men jag står kvar när stormen drar
- Med hjärtat i öppen famn
- Du kan försöka tysta mig
- Släcka varenda låga i mig
- Men så länge sanningen andas
- Kan du aldrig förgöra mig
-
-Om jag faller finns det andra
-Som bär min sång vidare
-För varje gång du slår oss ner
-Reser vi oss starkare
-Vi är mer än dina rubriker
-Mer än din strategi
-Vi är röster i mörkret
-Som kräver vår demokrati
-
- Du kan försöka förgöra mig
- Krossa min tro och mitt namn
- Men vi står kvar när stormen drar
- Med hjärtan i öppen famn
- Du kan försöka tysta oss
- Men ekot lever kvar i dig
- Så länge friheten andas
- Kan du aldrig förgöra mig
-
-Och när din makt har bleknat bort
-Står sången ändå fri
-En enkel röst i vinden
-Som vägrar låta bli`
-    }
-  ],
-  showPlaceholder: false
-    },
-    farval9: {
-      menuTitle: "FtV: 9. Farväl till vapnen",
-      title: "Farväl till vapnen",
-      blocks: [
-     {
-      type: "image",
-      src: "assets/covers/Farväl 3k.jpg",
-      size: "small",
-      caption: "Publicerad 3e mars 2026"
-    },
-    {
-      type: "text",
-      content: `<i>Ett helt album med tio spår: intim, visbaserad singer-songwriter-pop med den svenska vistraditionen i ryggen.</i>
-      
-      <a href="https://open.spotify.com/track/0PHsVkHSmFWBJStvR579fx?si=765c7d8073d74999" target="_blank" rel="noopener noreferrer">Spotify</a>`
-    },
-    {
-      type: "divider"
-    },
-    {
-      type: "text",
-      content: `Vi stod så länge på varsin kant
-ord som föll som regn
-ingen vann, ingen gick
-bara tystnaden igen
-
-Alla våra små försvar
-alla våra hårda svar
-blev till murar mellan oss
-fast vi stod så nära kvar
-Jag såg tröttheten i din blick
-du såg den i min
-som om båda visste
-att striden inte leder hem
-
-Och någonstans i allt vi sa
-fanns något som blev kvar
-något stilla, något sant
-som aldrig riktigt försvann
-
- Så lägger vi ner våra vapen nu
- låter stoltheten få gå
- för allt jag vill när dagen dör
- är att du ändå står här då
- Om världen skaver hårt ibland
- och vägen känns för lång
- räcker det att vi två minns
- att en vän är starkare än ett bråk
-
-Vi bar orden som stenar
-genom varje gammalt sår
-men i mellanrummen fanns
-allt det vi aldrig förstår
-Hur man hittar hem igen
-utan att vinna först
-hur ett enkelt "stanna kvar"
-kan betyda allra mest
-
-Och kanske var det allt vi behövde
-att tystna en stund
-för att höra hjärtat slå
-bakom allt vårt försvar
-
- Så lägger vi ner våra vapen nu
- låter stoltheten få gå
- för allt jag vill när dagen dör
- är att du ändå står här då
- När framtiden öppnar sig
- som en morgon efter regn
- vet jag att vi hittar fram
- så länge du är min vän
-
-Alla år vi nästan tappat bort
-allt som ändå höll oss kvar
-kanske var det bara vägen
-till att förstå vad vi har
-
- Så låt oss lägga ner våra vapen nu
- ingen strid är värd vår tid
- för i allt som väntar längre fram
- vill jag gå där bredvid
- Om mörkret skulle komma igen
- och orden känns för små
- vet jag att vi hittar hem
- så länge vi två består
-
-Och när allt till slut blir stilla
-efter varje storm vi sett
-är det enkelt när jag tänker
-du är den bäste jag har mött`
-    }
-  ],
-  showPlaceholder: false
-    },
-    farval10: {
-      menuTitle: "FtV: 10. Tänk om...",
-      title: "Tänk om...",
-      blocks: [
-     {
-      type: "image",
-      src: "assets/covers/Farväl 3k.jpg",
-      size: "small",
-      caption: "Publicerad 3e mars 2026"
-    },
-    {
-      type: "text",
-      content: `<i>Ett helt album med tio spår: intim, visbaserad singer-songwriter-pop med den svenska vistraditionen i ryggen.</i>
-      
-      <a href="https://open.spotify.com/track/4zYes4wkFqVvc92Xry1Ial?si=93b4a94b07aa4df5" target="_blank" rel="noopener noreferrer">Spotify</a>`
-    },
-    {
-      type: "divider"
-    },
-    {
-      type: "text",
-      content: `Mm, en stilla morgon andas långsamt nu
-
-Tänk om gatorna var öppna
-Inte låsta av vårt tvivel
-Om vi delade på orden
-Som om tiden var snäll
-
-Kanske är det inte svårare
-Än att våga se varann
-Mellan rädslan och försvaret
-Finns en plats där hjärtat kan
-
-Föreställ dig, bara känn
-Att vi faller mjukt tillsammans
-Ingen kamp att vinna än
-Bara liv i samma andning
-
-Jag har sett hur drömmar tystnar
-När vi tror att hopp är slut
-Men i små, försiktiga steg
-Hittar modet alltid ut
-
-Vi är mer än våra murar
-Mer än namn och gamla sår
-När vi lyssnar utan svar
-Är vi redan där vi står
-
-Föreställ dig, bara känn
-Hur vi delar samma himmel
-Ingen roll vem som är vem
-När vi möts i samma enkelhet
-
-Om jag sjunger lågt i natten
-Är du kvar och hör min ton
-Kanske räcker det för världen
-Med en ärlig, enkel sång
-
-Föreställ dig, stanna kvar
-I ett ögonblick av nåd
-Vi behöver inte mer
-Än att tro på det vi har
-
-Så jag viskar, inte ber
-Vi kan börja här, med fred`
-    }
-  ],
-  showPlaceholder: false
-    },
+    
 
     hillWitch: {
       menuTitle: "Hill witch woman",
@@ -3448,95 +5377,7 @@ Skåne, vårt och öppet land`
   ],
   showPlaceholder: false
     },
-    cryARiver: {
-      menuTitle: "Cry a river",
-      title: "Cry a river",
-      blocks: [
-     {
-      type: "image",
-      src: "assets/covers/cry a river 1200.jpg",
-      size: "small",
-      caption: "Publicerad 10e maj 2026"
-    },
-    {
-      type: "text",
-      content: `<i></i>
-      
-      <a href="https://open.spotify.com/album/5vBYMUPzTCMbs41NP49mcy?si=5fy4HYwzQWKshL8Yt1tCiAy" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/UhuZLDtoeRY?si=hfdYrHFg9RFCfL40" target="_blank" rel="noopener noreferrer">YouTube</a>
-      
-I watch the headlines burn into the walls
-Another siren cutting through it all
-Hands built to hold now only push away
-A world of noise with nothing left to say
-The saints are tired, the guilty never sleep
-The promises are cheap, the damage runs so deep
-We made a home and filled it up with fear
-Now every broken echo lands right here
-
-If I could pull the dark out of the sky
-I’d drag it down and ask it why
-
- I would cry a river for the innocent
- For every little heart that never got a chance
- I would flood the streets with mercy and regret
- Till we learn to love what we keep trying to forget
- No more standing still while the cruel pretend
- No more letting tenderness come to an end
- If this world won’t change, then scream again
- For the kids, for the lost, let the healing begin
-
-They trade in pain and call it common sense
-Hide behind flags and fences and defense
-But every child that shivers in the rain
-Carries a weight they never should explain
-I see the hunger in the public light
-The quiet bruises dressed up for the night
-And all the grown-up wars we glorify
-Still leave the smallest ones to wonder why
-
-If I could tear the masks from every face
-I’d leave the truth there in their place
-
- I would cry a river for the innocent
- For every little heart that never got a chance
- I would flood the streets with mercy and regret
- Till we learn to love what we keep trying to forget
- No more standing still while the cruel pretend
- No more letting tenderness come to an end
- If this world won’t change, then scream again
- For the kids, for the lost, let the healing begin
-
-What did we build with our fists and our pride
-A louder machine with nowhere to hide
-So let the tears fall hard enough to show
-There’s still a pulse beneath the undertow
-Not one more child left out in the cold
-Not one more future bought and sold
-
- I would cry a river for the innocent
- For every little heart that never got a chance
- I would flood the streets with mercy and regret
- Till we learn to love what we keep trying to forget
- No more standing still while the cruel pretend
- No more letting tenderness come to an end
- If this world won’t change, then scream again
- For the kids, for the lost, let the healing begin
-
-
- For the kids, for the lost
- Let the healing begin
-      `
-    },
-    {
-      type: "divider"
-    },
-    {
-      type: "text",
-      content: `lyrics`
-    }
-  ],
-  showPlaceholder: false
-    },
+    
     moonlightMoves: {
       menuTitle: "Moonlight moves",
       title: "Moonlight moves",
@@ -3972,107 +5813,6 @@ Inga bromsar nu`
   showPlaceholder: false
     },
     
-    enFagel: {
-      menuTitle: "En fågel på skylten",
-      title: "En fågel på skylten",
-      blocks: [
-     {
-      type: "image",
-      src: "assets/covers/Fågel på skylt 3k.jpg",
-      size: "small",
-      caption: "Publicerad 23e juni 2026"
-    },
-    {
-      type: "text",
-      content: `<i>Till minnet av Svärmor.</i>
-      
-      <a href="https://open.spotify.com/track/69hzhYx6po2EDa4CDfpXOn?si=7318222eb0f14089" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/WWESj-WMTQ4" target="_blank" rel="noopener noreferrer">YouTube</a>`
-    },
-    {
-      type: "divider"
-    },
-    {
-      type: "text",
-      content: `Det låg något stilla i luften den dagen
-som om vägen redan visste mer än jag
-ett tecken i tystnad, ett hjärta som anade
-innan orden hann ifatt
-
-Du öppnade dörren som om jag hört hemma där
-ingen prövning i blicken, bara värme som bar
-allting blev enklare runt ditt bord och ditt skratt
-som om jag varit väntad från första minut
-Du gjorde plats utan att göra en sak av det
-lät mig falla in mjukt i er rytm och ert rum
-och åren gick stilla i ljuset från köket
-med en trygghet som aldrig bad om bevis
-
-Och jag bar på en känsla jag inte kunde säga
-som en viskning vid kanten av allt vi såg
-något följde med oss genom rutorna
-tyst och klart nog ändå
-
- En fågel på skylten, ensam men nära
- som om den stannat för att säga allt
- Jag såg dig i vinden, mild över vägen
- som ett farväl utan ett enda ord
- En fågel på skylten, stilla och säkert
- och hela mitt hjärta förstod
- att kärlek kan lämna ett tecken i luften
- och ändå stanna kvar här hos oss
-
-En fågel på skylten
-jag bär den ännu
-En fågel på skylten
-du stannar kvar nu
-
-Det finns sådana människor som ändrar ett hem
-utan stora gester, bara sättet de är
-du var motsatsen till allt världen varnade för
-mer som en hamn än en gräns att förstå
-Och varje sekund fick en mjukare yta
-när du fanns i bakgrunden, stilla och stark
-jag tänker på händer, på muggar med te, på skymning
-på hur välkommen kan kännas som ljus
-
-Nu går vägen vidare men bär dina avtryck
-i det enkla, i allt som du gav
-och ibland när det tystnar hör jag samma vinge
-över asfalten en gång till
-
- En fågel på skylten, ensam men nära
- som om den stannat för att säga allt
- Jag såg dig i vinden, mild över vägen
- som ett farväl utan ett enda ord
- En fågel på skylten, stilla och säkert
- och hela mitt hjärta förstod
- att kärlek kan lämna ett tecken i luften
- och ändå stanna kvar här hos oss
-
-Jag säger inte namnet högt
-men det rör sig i rummet ändå
-i kopparna, duken, kvällsljuset
-i allt som fick mjukna hos oss
-Vissa människor går aldrig helt
-de blir kvar som sättet man andas
-
- En fågel på skylten, ensam men nära
- som om den stannat för att säga allt
- Jag såg dig i vinden, mild över vägen
- som ett farväl utan ett enda ord
- En fågel på skylten, stilla och säkert
- och hela mitt hjärta förstod
- att kärlek kan lämna ett tecken i luften
- och ändå stanna kvar här hos oss
-
-En fågel på skylten
-i aftonens ljus
-det som är älskat
-lämnar aldrig oss`
-    }
-  ],
-  showPlaceholder: false
-    },
     
     iDennaLjuvaSommartid: {
       menuTitle: "I denna ljuva sommartid",
@@ -4171,280 +5911,9 @@ Så vill jag mer ej önska.`
   showPlaceholder: false
     },
     
-    zarathustra: {
-      menuTitle: "Also sprach Zarathustra",
-      title: "Also sprach Zarathustra",
-      blocks: [
-     {
-      type: "image",
-      src: "assets/covers/Also sprah Zarathustra 3k.jpg",
-      size: "small",
-      caption: "Publicerad 2e juli 2026"
-    },
-    {
-      type: "text",
-      content: `<i></i>
-      
-      <a href="https://open.spotify.com/album/5HJXslAY0YoHmjo88LjEGG?si=IBImLom_T-2rY1QyG0HYrQ" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/w-sS_3wq1lM?list=OLAK5uy_nVeV6hRz2JEPQHecvYC4cs5YKsMOEAm8g" target="_blank" rel="noopener noreferrer">YouTube</a>`
-    },
-    {
-      type: "divider"
-    },
-    {
-      type: "text",
-      content: `Jag steg ur nattens kalla sten
-med aska i min hand
-Jag bar min tystnad som en krona
-över sönderbränd mark
-Ingen himmel gav mig svar
-ingen lag bar mig hem
-så jag tände morgon i mitt bröst
-och lät mitt namn bli eld
-
-När mörkret säger böj ditt knä
-så svarar blodet: nej
-När avgrunden vill kalla mig
-går jag ett steg till
-
- Also Sprach Zarathustra
- så talade gryningen
- Bli den du är, bli den du är
- ur natt till övervind
- Also Sprach Zarathustra
- jag föds i ljuset nu
- Bli den du är, bli den du är
- jag blir, jag blir, jag blir
-
-Bli den du är
-Bli den du är
-Ingen krona ovanför
-elden växer här
-
-Jag kysste tvivlets bleka mun
-och drack dess bittra vin
-men varje sår blev ännu en dörr
-som öppnade mitt skinn
-Jag vill inte fly från jord
-jag vill bära hennes tyngd
-Om allt ska komma åter hit
-ska jag säga ja igen
-
-När rädslan bygger tempelvägg
-går jag rakt igenom sten
-När gamla namn vill äga mig
-bränner jag dem rent
-
- Also Sprach Zarathustra
- så talade gryningen
- Bli den du är, bli den du är
- ur natt till övervind
- Also Sprach Zarathustra
- jag föds i ljuset nu
- Bli den du är, bli den du är
- jag blir, jag blir, jag blir
-
-Ingen herre över mig
-ej att dömas förbi mitt blod
-Bara steget, bara sången
-bara solen genom jord
-Om världen återvänder
-ska jag åter säga ja
-
-Högre än min rädsla nu
-renare än gamla bud
-Bli den du är
-Bli den du är
-
- Also Sprach Zarathustra
- så talade gryningen
- Bli den du är, bli den du är
- ur natt till övervind
- Also Sprach Zarathustra
- jag föds i ljuset nu
- Bli den du är, bli den du är
- jag blir, jag blir, jag blir
- Also Sprach Zarathustra
- jag säger ja till liv
-
-Bli den du är
-Bli den du är
-När solen öppnar mörkret
-står jag kvar`
-    }
-  ],
-  showPlaceholder: false
-    },
     
-    cuteSide1: {
-      menuTitle: "The cute side of us (A): A-dada, I'm in love with you",
-      title: "A-dada, I'm in love with you",
-      blocks: [
-     {
-      type: "image",
-      src: "assets/covers/Cute side of us 3k.jpg",
-      size: "small",
-      caption: "Publicerad 6e juli 2026"
-    },
-    {
-      type: "text",
-      content: `<i>Jag och min frus seriefigursmotsvarigheter Bubu & Dudu (Yier & Bube) av Huang Xiao B</i>
-      
-      <a href="spotify" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="youtube" target="_blank" rel="noopener noreferrer">YouTube</a>`
-    },
-    {
-      type: "divider"
-    },
-    {
-      type: "text",
-      content: `
-A-dada...
-Mm-ah...
-You and me...
-
-I see you smile, my little star
-And every day I fall this hard
-When you look my way, my heart goes boom
-Like tiny flowers in my room
-A-dada, mmh-ah
-I just wanna stay with you
-In your little world so bright
-You turn my dark to pink tonight
-
-You are my sunshine, my cozy dream
-The softest part of everything
-When you hold me, the whole world slows
-And in my chest a sweet song grows
-
- A-dada, a-dada, I'm in love with you
- With your sleepy eyes and your funny little moves
- A-dada, a-dada, don't you know it's true
- Every tiny heartbeat says I belong with you
- A-dada, a-dada, I'm in love with you
- In the cutest little ways that only dreamers do
- A-dada, a-dada, every day feels new
- My little heart goes boom-boom back to you
-
-A-dada, mm-da-da
-A-dada, love you
-A-dada, mm-da-da
-Always back to you
-
-When you stumble, when you pout
-I just wanna kiss your worries out
-You're my honey, my little light
-My favorite thought at night
-Boo-boo, mm-da-da, hey
-You make my gray skies turn to play
-No big words, no grand parade
-Just this little love we made
-
-Even your silence feels so warm
-Like I am safe inside your arms
-No big noise, no shining show
-Just you and me and afterglow
-
- A-dada, a-dada, I'm in love with you
- With your fluffy heart and your gentle point of view
- A-dada, a-dada, don't you know it's true
- Every tiny heartbeat says I belong with you
- A-dada, a-dada, I'm in love with you
- In the cutest little ways that only dreamers do
- A-dada, a-dada, every day feels new
- My little heart goes boom-boom back to you
-
-If I could speak in only sounds
-I'd still sing your name out loud
-Mm-ah, da-da, stay with me
-You're my sweetest melody
-
- A-dada, a-dada, I'm in love with you
- With your sleepy eyes and your funny little moves
- A-dada, a-dada, forever me and you
- In a tiny world of love so soft and warm and true
- A-dada, a-dada, I'm in love with you
- In the cutest little ways that only dreamers do
- A-dada, a-dada, every day feels new
- My little heart goes boom-boom back to you
-
-A-dada...
-Mm-ah...
-Love you...
-You...`
-    }
-  ],
-  showPlaceholder: false
-    },
     
-    bubuDuduParadise: {
-      menuTitle: "The cute side of us (B): Bubu & Dudu Paradise",
-      title: "Bubu & Dudu Paradise",
-      blocks: [
-     {
-      type: "image",
-      src: "assets/covers/Cute side of us 3k.jpg",
-      size: "small",
-      caption: "Publicerad 6e juli 2026"
-    },
-    {
-      type: "text",
-      content: `<i></i>
-      
-      <a href="spotify" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="youtube" target="_blank" rel="noopener noreferrer">YouTube</a>`
-    },
-    {
-      type: "divider"
-    },
-    {
-      type: "text",
-      content: `As I scroll through another endless meme-filled night,
-There's Bubu chasing Dudu with impossible delight.
-One's making pancakes, one is setting things on fire,
-Somehow every single day they raise the chaos higher.
-Chocolate on the ceiling, flowers in the sink,
-Dudu's got a master plan—well... that's what they both think.
-One gives hugs, one gives shrugs, then both begin to cry,
-Thirty seconds later they're sharing apple pie.
-
-Life is weird,
-Life is sweet,
-Everything's a loop that's on repeat.
-
- We've been living in a Bubu & Dudu Paradise,
- Laughing through the trouble, making every moment nice.
- Trip, fall, bounce, somehow everything's alright,
- Turning little accidents to pure cartoon delight.
- We've been living in a Bubu & Dudu Paradise,
- Every day's a plot twist wrapped in cuddles and surprise.
- When the world gets far too serious outside,
- They just smile... and enjoy the ride.
-
-Bubu bought balloons that floated into space,
-Dudu tried to catch them with a very serious face.
-Rain became confetti, puddles turned to seas,
-They built a mighty cardboard ship with duct tape and belief.
-One says Trust me! One says No! Then together off they go.
-Logic packed its suitcase long ago and disappeared,
-Yet somehow all their nonsense's exactly why we're here.
-
-No villains.
-No glory.
-Just two fuzzy hearts inside a silly story.
-Every stumble, every grin,
-Every Oops! becomes a win.
-
- We're still living in a Bubu & Dudu Paradise,
- Trading little happy moments, never counting price.
- Every meme another chapter people can't ignore,
- Just when you think it's over... ...there is always one hug more.
- We're still living in a Bubu & Dudu Paradise,
- Tiny bits of happiness in oversized disguise.
- If the internet is chaos, noise and endless strife...
- They somehow found... the cute side of life.`
-    }
-  ],
-  showPlaceholder: false
-    },
-    
+        
     lampanIhallen: {
       menuTitle: "Lampan i hallen",
       title: "Lampan i hallen",
@@ -4625,309 +6094,7 @@ I already did.
   showPlaceholder: false
     },
     
-    sometimesIforget: {
-      menuTitle: "Sometimes I Forget",
-      title: "Sometimes I Forget",
-      blocks: [
-     {
-      type: "image",
-      src: "assets/covers/Sometimes I Forget - iconic 3k.jpg",
-      size: "small",
-      caption: "Publicerad 19e juli 2026"
-    },
-    {
-      type: "text",
-      content: `<i></i>
-      
-      <a href="https://open.spotify.com/album/5Y60XUGKNNnAFNrulYc4px?si=4RrHh6eVS2iGgB15tgVv6g" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/RHw4XaAGD0s?list=OLAK5uy_lT9NtoGC_E4sqhKLs9iJxkRx4nVtURftc" target="_blank" rel="noopener noreferrer">YouTube</a>`
-    },
-    {
-      type: "divider"
-    },
-    {
-      type: "text",
-      content: `Ooh
-Ooh
-
-Some mornings I still reach for my phone
-Halfway through your name before I know
-For a second, everything feels the same
-Then the silence brings me back again
-
-Sometimes I still turn down your old street
-Thinking I could knock and you would meet me
-Like the years never carried you away
-Like we still had more time left to waste
-
-I know the truth, I know it well
-But memory has its own way
-Of making me forget for just a breath
-That I cannot call you today
-
- Sometimes I forget you're gone
- I still think you're somewhere carrying on
- One more call, one more door
- One more message like before
-
- Sometimes I forget you're gone
- 'til the quiet tells me I was wrong
- You had too little time
- But you'll always have a place in mine
-
-Sometimes I forget
-Sometimes I forget
-For a moment, you're here
-Sometimes I forget
-
-There are stories only you would understand
-Little jokes that no one else could land
-And I save them without knowing what to do
-Like every road still finds its way to you
-
-People say the days will make it light
-But love does not disappear with time
-It just learns to live inside the space
-Between the missing and the memories we keep safe
-
-I know the truth, I know it well
-But memory has its own way
-Of making me believe for just a breath
-That you are one call away
-
- Sometimes I forget you're gone
- I still think you're somewhere carrying on
- One more call, one more door
- One more message like before
-
- Sometimes I forget you're gone
- 'til the quiet tells me I was wrong
- You had too little time
- But you'll always have a place in mine
-
-Maybe love is why the mind lets go
-Of the one thing that the heart already knows
-Just long enough to let me feel
-That what we had is living still
-
-And if I reach for you again
-It does not mean I have not learned
-It only means that losing you
-Cannot erase the love you earned
-
- Sometimes I forget you're gone
- I still think you're somewhere carrying on
- One more call, one more door
- One more message like before
-
- Sometimes I forget you're gone
- 'til the quiet tells me I was wrong
- You had too little time
- But you'll always have a place in mine
-
- Sometimes I forget
- For a moment, you're here
- Sometimes I forget
- But the love never disappears
-
-Sometimes I forget
-
-Maybe part of you is carrying on`
-    }
-  ],
-  showPlaceholder: false
-    },
-    
-    deDieInDiem: {
-      menuTitle: "De Die in Diem (A): De Die in Diem",
-      title: "De Die in Diem",
-      blocks: [
-     {
-      type: "image",
-      src: "assets/covers/De Die in Diem.jpg",
-      size: "small",
-      caption: "Publicerad 24e juli 2026"
-    },
-    {
-      type: "text",
-      content: `<i></i>
-      
-      <a href="https://open.spotify.com/track/5jmtDeXAL1THrVrtTs86k8?si=2c326c63f24f46fa" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/nTQz7jlZeR0?si=_Xbh3KyRlYZ5BW9z" target="_blank" rel="noopener noreferrer">YouTube</a>`
-    },
-    {
-      type: "divider"
-    },
-    {
-      type: "text",
-      content: `De die in diem, Domine,
-sustine me, sustine me.
-In manibus tuis vita mea,
-in pace tua requiescam.
-
-Lux matutina terram tangit,
-noxque lente iam recedit.
-Gratia tua in vento sonat,
-omnis vita tibi cantat.
-
-Sicut columba nidum quaerit,
-sicut larus litus quaerit,
-sic te quaerit cor meum,
-in manu tua requiescit.
-
-De die in diem, Domine,
-sustine me, sustine me.
-Per gaudium et per dolorem,
-manus tuae me ducant.
-
-Cum virtus mea deficit,
-cum viam tuam non video,
-de die in diem, Domine,
-sustine me.
-
-Cum procella mare movet,
-et nubes caelum tegunt,
-manum meam non relinquis,
-quamvis timor cor confringat.
-
-Pennam lassam tu cognoscis,
-vocem pauperis exaudis.
-Apud te vulnera sanantur,
-gratia tua me restaurat.
-
-Sicut avis supra fluctus
-in medio vento quiescit,
-sic in gratia quam dedisti
-anima mea portatur.
-
-Cuique diei das virtutem,
-cuique nocti das solamen.
-Sicut agnus apud pastorem,
-vocem tuam semper audio.
-
-De die in diem, Domine,
-sustine me.
-
-Cum vespera terras tegit,
-et labor diei tacet,
-omnia quae non intellego
-in corde tuo depono.
-
-Cum extrema aurora fulget
-et litus terrae iam recedit,
-ad lumen domus tuae volabo,
-ubi caritas semper ardet.
-
-De die in diem, Domine,
-sustine me, sustine me.
-In manibus tuis vita mea,
-in pace tua requiescam.
-
-Per gaudium et per dolorem,
-manus tuae me ducant.
-De die in diem, Domine,
-sustine me.
-
-Sustine me.
-Sustine me.
-In pace tua
-requiescam.`
-    }
-  ],
-  showPlaceholder: false
-    },
-    
-    deDie2: {
-      menuTitle: "De Die in Diem (B): En dag i sänder",
-      title: "En dag i sänder",
-      blocks: [
-     {
-      type: "image",
-      src: "assets/covers/De Die in Diem.jpg",
-      size: "small",
-      caption: "Publicerad 24e juli 2026"
-    },
-    {
-      type: "text",
-      content: `<i></i>
-      
-      <a href="https://open.spotify.com/track/3a9GKmM2HXG4lkzwOE7hO2?si=0ebf0ae33b3c4b20" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/7YMFKs1IhnM?si=pc1EN18fU64-_5zr" target="_blank" rel="noopener noreferrer">YouTube</a>`
-    },
-    {
-      type: "divider"
-    },
-    {
-      type: "text",
-      content: `När morgonljuset når vår jord
-och natten sakta viker,
-då hörs din nåd i vindens ord,
-i allt som lever och som rör sig.
-Som duvan söker hemmets ro,
-som måsen söker stranden,
-så söker hjärtat efter tro
-och vila i din hand.
-
- Bär mig, Gud, en dag i sänder,
- genom glädje, genom nöd.
- All min framtid står i händer
- som ger liv och dagligt bröd.
- När min egen kraft försvinner,
- när jag inte ser din stig,
- bär mig, Gud, en dag i sänder.
- En dag i sänder, bär du mig.
-
-När stormen går kring hav och land
-och mörka skyar samlas,
-du släpper aldrig barnets hand,
-fast mod och hopp kan ramla.
-Du ser den vinge som blev trött,
-du hör den svages böner.
-Hos dig blir sårat hjärta mött
-av nåd som helar, det isönder.
-
- Bär mig, Gud, en dag i sänder,
- genom glädje, genom nöd.
- All min framtid står i händer
- som ger liv och dagligt bröd.
- När min egen kraft försvinner,
- när jag inte ser din stig,
- bär mig, Gud, en dag i sänder.
- En dag i sänder, bär du mig.
-
-Som fågeln över vida hav
-kan vila mitt i vinden,
-så bärs jag av den nåd du gav
-när sorgen sluter grinden.
-Och varje dag du kallar fram
-får nog av kraft och trösten.
-Jag vilar stilla som ett lamm
-och känner herderösten.
-
-När afton över bygden går
-och dagens möda tystnar,
-jag lämnar allt jag ej förstår
-hos dig som alltid lyssnar.
-Och när min sista morgon gryr
-och jordens strand försvinner,
-mot hemmets ljus min ande flyr,
-där evig kärlek brinner.
-
- Bär mig, Gud, en dag i sänder,
- genom glädje, genom nöd.
- All min framtid står i händer
- som ger liv och dagligt bröd.
- När min egen kraft försvinner,
- när jag inte ser din stig,
- bär mig, Gud, en dag i sänder.
- En dag i sänder, bär du mig.
-
-En dag i sänder.
-En dag i sänder.
-Bär du mig.
-`
-    }
-  ],
-  showPlaceholder: false
-    },
-    
+        
     steelBeast: {
       menuTitle: "Steel Beast",
       title: "Steel Beast",
@@ -5139,307 +6306,10 @@ Arrivederci...`
   showPlaceholder: false
     },
 
-    waxAndFeather: {
-      menuTitle: "Wax and feather",
-      title: "Wax and feather",
-      blocks: [
-     {
-      type: "image",
-      src: "assets/covers/Wax and feather 1200.jpg",
-      size: "small",
-      caption: "Publicerad 21e augusti 2026"
-    },
-    {
-      type: "text",
-      content: `<i>På vår 16e bröllopsdag. Fjäderbröllop. Vax i England.</i>
-      
-      <a href="https://open.spotify.com/album/01Eryt36mDiIbGNfxtkYya?si=cT5inQ4GRNyKY7uOExXnuw" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/K36_qx1m8Uo" target="_blank" rel="noopener noreferrer">YouTube</a>`
-    },
-    {
-      type: "divider"
-    },
-    {
-      type: "text",
-      content: `Sixteen candles, sixteen lights…
-Wax and feather, bind us bright…
-
-Four times four, the sacred square,
-Geometry of heaven laid bare.
-Sixteen petals of the lunar rose,
-Completeness where the spirit grows.
-From Indian rites of passage old,
-Sixteen samskaras, life unfolds.
-The Tower falls so we may rise,
-Sixteen opens the cosmic eyes.
-
-In English lore the wax is warm,
-Sealing hearts against the storm.
-In Swedish tongue the feather flies,
-Light as soul beneath the skies.
-
- Sixteen! Sixteen! Our binding rite!
- Wax that holds and feather light!
- We seal our love in golden flame,
- Sixteen years and still the same!
- Four by four the circle turns,
- Eternal fire forever burns!
- Joyful anniversary song we raise—
- Sixteen blessings, endless days!
-
-Magic of the mind that shapes the real,
-Four-dimensional cube we feel.
-Sixteen vertices of higher space,
-Where thought and love find perfect place.
-Rites of moon in sixteen phases,
-Kalas shining through the ages.
-Centered hexagon of seven’s grace,
-Perfection smiling on our face.
-
-Wax of English binding true,
-Feather Swedish soft and new.
-Continued ritual, hand in hand,
-Across the years, across the land.
-
- Sixteen! Sixteen! Our binding rite!
- Wax that holds and feather light!
- We seal our love in golden flame,
- Sixteen years and still the same!
- Four by four the circle turns,
- Eternal fire forever burns!
- Joyful anniversary song we raise—
- Sixteen blessings, endless days!
-
-Wax to hold what must remain,
-Feather lifts us free of chain.
-Geometry of sacred sixteen,
-Myths and magic, pure and clean.
-Rites of joy, no shadow near—
-We bind again this precious year.
-
- Sixteen! Sixteen! Our binding rite!
- Wax that holds and feather light!
- We seal our love in golden flame,
- Sixteen years and still the same!
- Four by four the circle turns,
- Eternal fire forever burns!
- Joyful anniversary song we raise—
- Sixteen blessings… endless days!
-
-Wax and feather… sixteen true…
-Bound in joy… forever you…`
-    }
-  ],
-  showPlaceholder: false
-    },
-
+   
     
 
-    playbook: {
-      menuTitle: "The Playbook",
-      title: "The Playbook",
-      blocks: [
-     {
-      type: "image",
-      src: "assets/covers/Playbook 1200.jpg",
-      size: "small",
-      caption: "Publicerad 8e september 2026"
-    },
-    {
-      type: "text",
-      content: `<i>Världspolitisk kommentar.</i>
-      
-      <a href="https://open.spotify.com/album/7nLFd0EMrEHht84LQy8RCy?si=jvOu4-cgSbCL7vaTgmUjDQ" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/EL4xJC_BBI0?list=OLAK5uy_mrLb6aExVUbzlaLmAzmBsivBYQ0ppEqJk" target="_blank" rel="noopener noreferrer">YouTube</a>`
-    },
-    {
-      type: "divider"
-    },
-    {
-      type: "text",
-      content: `We do not raise the flag, we do not fire the gun
-We find the ones who already burn
-Give them money, give them maps, give them righteous fire
-Let them tear the grid while calling it desire
-They think they save the earth, they think they free the poor
-We only open doors and watch the flood pour
-Smugglers paid in silence, advocates paid in gold
-Every pure intention is a weapon we can hold
-
- Distract, annoy, hurt — never show the hand
- Let them fight each other on the ground we planned
- Point the finger nowhere, let the chaos grow
- The enemy remains the one they never know
-
-Fake the loudest voices, poison every cause
-Turn the crowd against the ones who still have claws
-Minor damage daily, never open war
-Just enough to break the will and open every door
-They will never see us in the smoke or in the cry
-We are only funding what they already believe
-While the lights go out and borders start to bleed
-We sit quiet counting every useful deed
-
- Distract, annoy, hurt — never show the hand
- Let them fight each other on the ground we planned
- Point the finger nowhere, let the chaos grow
- The enemy remains the one they never know
-
-No need for armies when the willing do the work
-No need for banners when the righteous do the dirt
-We write the script, they speak the lines with pride
-And never once ask who is standing off to the side
-
- Distract, annoy, hurt — the hand stays out of sight
- Let them burn their own house thinking they bring light
- When the dust has settled and the trust is gone
- We were never there… we only helped…`
-    }
-  ],
-  showPlaceholder: false
-    },
-
-    steelBeneathTheNorthernSky: {
-      menuTitle: "Steel beneath the Northern sky",
-      title: "Steel beneath the Northern sky",
-      blocks: [
-     {
-      type: "image",
-      src: "assets/covers/Steel beneath the northern sky 1200.jpg",
-      size: "small",
-      caption: "Publicerad 12e september 2026"
-    },
-    {
-      type: "text",
-      content: `<i></i>
-      
-      <a href="https://open.spotify.com/track/16naogOJMyzGqBOb1Ym1Fk?si=4cffdc070f2d40e4" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/D0ayO41UPAc" target="_blank" rel="noopener noreferrer">YouTube</a>`
-    },
-    {
-      type: "divider"
-    },
-    {
-      type: "text",
-      content: `From stone and flame,
-From winter iron,
-A shape has waited
-Above the tide.
-Cold morning gathers
-Along the water.
-The ropes lie ready.
-The sea stands wide.
-
-Hands drew the measure,
-Hands formed the ribs,
-Hammer and furnace,
-Bolt into skin.
-Under the banners
-No voice is careless.
-Every name spoken
-Carries within.
-Beyond the harbour,
-Beyond the beacon,
-Weather is turning
-Out on the grey.
-Still on the cradle,
-Still held by timber,
-She faces seaward,
-Waiting her day.
-
-Let every chain be counted.
-Let every line be clear.
-Let those who built her witness
-The water drawing near.
-
- Go now into the water,
- Steel beneath the northern sky.
- Take the weight the land has carried,
- Let the rising sea reply.
- Not for glory, not for thunder,
- But the watch that must be kept.
- From the yard into the current,
- From the cradle to the depth.
-
-Flags move above us.
-Breath turns to vapour.
-Faces are silent
-Along the quay.
-Welders and sailors,
-Mothers and fathers,
-Watch as the vessel
-Turns toward the sea.
-Names of the coastline,
-Islands and channels,
-Live in the charts
-And live in the bone.
-Soundings and headlands,
-Storm marks and lighthouses,
-All of the waters
-She soon will know.
-
-The blocks are standing ready.
-The final signal falls.
-The harbour holds one heartbeat.
-Then iron answers all.
-
- Go now into the water,
- Steel beneath the northern sky.
- Take the weight the land has carried,
- Let the rising sea reply.
- Not for glory, not for thunder,
- But the watch that must be kept.
- From the yard into the current,
- From the cradle to the depth.
-
-There is no promise in the ocean.
-There is no mercy in the gale.
-Only knowledge, nerve and patience,
-Only hands that must not fail.
-May the hull endure the pressure.
-May the engines answer true.
-May the ones who cross the darkness
-See the morning breaking through.
-
-Release the timber.
-Release the line.
-Open the water.
-Mark the time.
-Bow to the channel.
-Stern to the shore.
-One measured movement—
-Held no more.
-
-Now!
-Into the sea,
-Into the cold,
-Carry the living,
-Carry the bold.
-Under the flag,
-Under the rain,
-Leave what was stillness,
-Enter your name.
-
- Go now into the water,
- Steel beneath the northern sky.
- Take the weight the land has carried,
- Let the rising sea reply.
- Guard the passage, hold the distance,
- Through the darkness, through the foam.
- From the hands that shaped your body
- To the waters you will roam.
-
-The ropes fall quiet.
-The cradle stands bare.
-A wake moves outward
-Through the northern air.
-And where the steel
-First touched the sea,
-The widening water
-Keeps the memory.
-`
-    }
-  ],
-  showPlaceholder: false
-    },
-
+    
     
     sherAdler: {
       menuTitle: "You can solve every riddle but me",
@@ -5564,152 +6434,7 @@ we remain unsolved`
   showPlaceholder: false
     },
 
-    myCatherine: {
-      menuTitle: "My Catherine",
-      title: "My Catherine",
-      blocks: [
-     {
-      type: "image",
-      src: "assets/covers/My-Catherine 1200.jpg",
-      size: "small",
-      caption: "Publicerad 17e september 2026"
-    },
-    {
-      type: "text",
-      content: `<i>Till min fru under semesterresa till Aten.</i>
-      
-      <a href="https://open.spotify.com/album/6rmVULNgmUdszmGFULgTQ5?si=sxMWk0zxS6KNOPNRCz-96w" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/n13FR_bVLks" target="_blank" rel="noopener noreferrer">YouTube</a>`
-    },
-    {
-      type: "divider"
-    },
-    {
-      type: "text",
-      content: `My Catherine
-My Catherine
-
-Marble steps and broken columns rise
-Underneath the Athenian sky
-You walk where ancient shadows lie
-Where time and stone stand still
-
-Aphrodite calls your name
-Athena holds her wisdom flame
-But neither love nor glory
-Could ever pull my heart away
-
-Let them shine
-Let them call
-Let their kingdoms rise and fall
-Every temple fades away
-When I think of you
-
- My Catherine
- My Catherine
- Walking with the gods of Greece
-
- They can offer endless heaven
- They can lay crowns at your feet
- But my heart has made its choice
- Agápi mou, come home to me
-
- My Catherine
- Only you
- Only you
-
-Only you
-Only you
-My Catherine
-Only you
-
-Zeus can thunder from the mountain
-Poseidon shake the restless sea
-Hera watch you like a rival
-Dionysus raise his glass to thee
-
-But when the celebrations fade
-And every golden torch burns low
-Remember what you promised me
-Remember where your heart calls home
-
-Let them shine
-Let them call
-Let their kingdoms rise and fall
-Every temple fades away
-When I think of you
-
- My Catherine
- My Catherine
- Walking with the gods of Greece
-
- They can offer endless heaven
- They can lay crowns at your feet
- But my heart has made its choice
- Agápi mou, come home to me
-
- My Catherine
- Only you
- Only you
-
-Only you
-Only you
-My Catherine
-Only you
-
-Óchi theá
-Óchi theós
-
-No Goddess
-No God
-Could ever take your place
-
-Tha periméno
-I will wait
-Beneath these stars
-And say your name
-
-Catherine
-
-Let Olympus call you
-Let Athens know your name
-Let every god surround you
-
-My heart remains the same
-
- My Catherine
- My Catherine
- Walking with the gods of Greece
-
- They can offer endless heaven
- They can lay crowns at your feet
- But my heart has made its choice
- Agápi mou, come home to me
-
- My Catherine
- My Catherine
- Across the mountains, across the sea
-
- Let the whole world call your name
- You are everything to me
-
- My Catherine
- Only you
- Only you
-
-Only you
-Only you
-My Catherine
-Only you
-
-My Catherine
-
-Only you
-`
-    }
-  ],
-  showPlaceholder: false
-    },
-
+    
     summerEvening: {
       menuTitle: "Summer Evening",
       title: "Summer Evening",
@@ -5806,197 +6531,7 @@ Stay in the summer evening
   ],
   showPlaceholder: false
     },
-someAssemblyRequired: {
-      menuTitle: "Some assembly required...",
-      title: "Some assembly required...",
-      blocks: [
-     {
-      type: "image",
-      src: "assets/covers/Some assembly required 1200.jpg",
-      size: "small",
-      caption: "Publicerad 17e oktober 2026"
-    },
-    {
-      type: "text",
-      content: `<i></i>
-      
-      <a href="https://open.spotify.com/track/5J5FzurPjOxMj7dcS4kBXd?si=a6532c5ec5ce403f" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/HAyctnOjOTA?list=OLAK5uy_nPnNoEMcIAIcN2TSau9CjylD-KLDTHAys" target="_blank" rel="noopener noreferrer">YouTube</a>`
-    },
-    {
-      type: "divider"
-    },
-    {
-      type: "text",
-      content: `Before we start -
-if anybody recognises a relative,
-please wait until the end.
-
-They raised me up on Halloween
-From several shallow graves.
-The doctor said, “Why buy things new?
-Just think of what this saves!”
-My jaw belonged to someone who
-Had never learnt to stop.
-They buried him on Saturday -
-By Sunday, rents were up.
-
-My left hand was a pickpocket’s;
-They took it for his crimes.
-It seems to feel entitled to
-Your watch at certain times.
-
- Some assembly required,
- Some discretion advised.
- The picture on the packaging
- Was rather idealised.
- I’m not the man I used to be,
- Nor were the other nine.
- If something here belongs to you,
- Please form an orderly line.
-
-My pelvis was a lady’s,
-A celebrated belle.
-It still remembers how to dance;
-My feet remember hell.
-The left one was a sailor’s,
-The right, a parish priest’s.
-One takes me to the waterfront;
-The other flees the feasts.
-
-My knees belonged to someone who
-Would kneel for any fee.
-They’ve offered me a cabinet post -
-Without consulting me.
-
- Some assembly required,
- Some discretion advised.
- The picture on the packaging
- Was rather idealised.
- I’m not the man I used to be,
- Nor were the other nine.
- If something here belongs to you,
- Please form an orderly line.
-
-I asked him for a backbone
-From a statesman of renown.
-He searched the whole of Westminster;
-There wasn’t one around.
-He gave me an accountant’s:
-It keeps me stiff and straight.
-And though I’m dead, apparently
-My tax return is late.
-
-My skull was once a critic’s;
-It disapproves of this.
-My neck belonged to someone hanged -
-A strange thing to reminisce.
-My ribs came from a miser,
-And every time I cough,
-They clutch a little tighter,
-Lest something should fall off.
-
-I asked about a refund.
-He said, “I fear you’ll find
-We can’t accept returns from those
-Who’ve had a change of mind.”
-
- Some assembly required,
- Some discretion advised.
- The picture on the packaging
- Was rather idealised.
- I’m not the man I used to be,
- Nor were the other nine.
- If something here belongs to you,
- Please form an orderly line.
-
-Happy Halloween.
-Do leave something in the collection plate.
-
-My left hand will collect it anyway.`
-    }
-  ],
-  showPlaceholder: false
-    },
-    flickanMedLungsoten: {
-      menuTitle: "Flickan med lungsoten",
-      title: "Flickan med lungsoten",
-      blocks: [
-     {
-      type: "image",
-      src: "assets/covers/Flickan med lungsoten 1200.jpg",
-      size: "small",
-      caption: "Publicerad 17e oktober 2026"
-    },
-    {
-      type: "text",
-      content: `<i>Spekulativt - Farmor berättade väldigt lite om sitt unga liv.</i>
-      
-      <a href="https://open.spotify.com/track/64mMw7mdL2C2vgDcETDvlX?si=ec9bc2b2a6964616" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/UL518c2xn1I" target="_blank" rel="noopener noreferrer">YouTube</a>`
-    },
-    {
-      type: "divider"
-    },
-    {
-      type: "text",
-      content: `Mor vek min klänning så varsamt,
-den skulle hålla ett år till.
-Hon slätade tyget med handen.
-Jag stod bredvid och stod still.
-Hemma fick pengarna räknas,
-här räknades feber och dar.
-Jag såg genom fönstret i Lund
-hur människor gick som de var.
-
-De svepte en filt om benen.
-Jag låg i den kyliga luft
-som skulle ge kraft åt mitt bröst igen.
-Det luktade regn och fukt.
-En syster drog filten till rätta,
-hennes händer var varma en stund.
-Jag frågade inte om hemresan.
-Jag hade just frågat en gång.
-
- Det tar tid att bli frisk, sade syster.
- Det tar tid innan krafterna bär.
- Jag har lärt mig att vänta på livet.
- Kan du vänta en stund med mig här?
-
-Vi kunde få skrattet att börja
-åt nästan vad som helst.
-En blick när vi skulle vara stilla,
-ett ord som blev alldeles fel.
-Sen hördes en hostning i salen.
-Vi väntade tills den tog slut.
-Där ute gick barn genom grinden.
-Jag såg dem tills de gick ur syn.
-
- Det tar tid att bli frisk, sade syster.
- Det tar tid innan krafterna bär.
- Jag har lärt mig att vänta på livet.
- Kan du vänta en stund med mig här?
-
-Så kom det en dag då jag fick gå,
-med kläderna på, genom dörren.
-Och vägen låg öppen framför mina skor,
-så mycket längre än förr.
-Jag fick mina vanliga dagar,
-fick annat att tänka på.
-Det fanns så mycket att leva.
-Det fanns sådant jag lät bero.
-
- Det tar tid att bli frisk, sade syster.
- Det tar tid innan krafterna bär.
- Jag har lärt mig att vänta på livet.
- Kan du vänta en stund med mig här?
-
-Om jag inte berättar så mycket,
-om jag dröjer med handen i din,
-kan du sitta bredvid mig en stund.
-Jag vill själv få släppa dig in.`
-    }
-  ],
-  showPlaceholder: false
-    },
+    
 /*
     stubbe: {
       menuTitle: "titel",
@@ -10314,554 +10849,7 @@ Ja.
     
   },
 
-  carro: {
-    about: {
-      menuTitle: "Om",
-      title: "Carolines",
-      blocks: [
-     {
-      type: "image",
-      src: "https://granslandet.github.io/staden.png",
-      size: "small",
-      caption: `Projektnamn 'Gränsland'`
-    },
-    {
-      type: "text",
-      content: `Sångtexter av Caroline Nilsson som jag tonsatt och producerat.
-      
-      <a href="https://granslandet.github.io/" target="_blank" rel="noopener noreferrer">Hemsida - Gränsland</a>`
-    }
-     ],
-  showPlaceholder: false
-    },
-    
-
-
-    saknadA: {
-      menuTitle: "Saknad-1: Hon som var så levande nyss",
-      title: "Hon som var så levande nyss",
-      blocks: [
-     {
-      type: "image",
-      src: "assets/covers/Saknad 1200.jpg",
-      size: "small",
-      caption: "Publicerad 13e september 2026"
-    },
-    {
-      type: "text",
-      content: `<i>Text - Caroline Nilsson</i>
-      
-      <a href="https://open.spotify.com/track/25DkkPnVwJeJtCj0qsHsaB?si=b2d254d302194735" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/Tr5P-ctA6Jg" target="_blank" rel="noopener noreferrer">YouTube</a>`
-    },
-    {
-      type: "divider"
-    },
-    {
-      type: "text",
-      content: `Hur skulle du beskriva henne?
-Hon som var så levande nyss.
-
-Nattens irrande efter henne.
-Hennes doft, hennes skratt.
-Hennes lust till livet.
-
-Alltid så glad, där inget var omöjligt.
-För det var sån hon var.
-
-Hur skulle du beskriva henne?
-Hon som var så levande nyss.
-
-En vän så god.
-En maka, ens tvillingsjäl.
-En mor så älskad.
-
-Hur skulle du beskriva henne?
-Hon som var så levande nyss.
-
-En sol på himlen som skiner så klart.
-En vindpust i luften som viskar våra namn.
-Tårar när regnet faller.
-Efter de hon lämnat kvar
-och älskar så högt.
-
-Det är så jag skulle beskriva henne.
-Hon som var så levande nyss.`
-    }
-  ],
-  showPlaceholder: false
-    },
-
-    saknadB: {
-      menuTitle: "Saknad-2: När livets låga släcks",
-      title: "När livets låga släcks",
-      blocks: [
-     {
-      type: "image",
-      src: "assets/covers/Saknad 1200.jpg",
-      size: "small",
-      caption: "Publicerad 13e september 2026"
-    },
-    {
-      type: "text",
-      content: `<i>Text - Caroline Nilsson</i>
-      
-      <a href="https://open.spotify.com/track/0mvvhyD8m8uTHkte6LdBli?si=8c9f48f86ab64317" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/bfTYxlJ5D_s" target="_blank" rel="noopener noreferrer">YouTube</a>`
-    },
-    {
-      type: "divider"
-    },
-    {
-      type: "text",
-      content: `Hur kan det vara så 
-att du inte finns - mer?
-Hur kan en människa så god
-bara försvinna så fort?
-
-För jag undrar.
-Vem bestämde 
-att ditt liv skulle släckas?
-
- När livets låga släcks 
- för en människa så god.
- Som försvann från denna jord
- med sitt vackra leende.
-
- För när livets låga släcks
- blir livet plötsligt tomt.
- För du lämnade denna jord
- ...med ditt leende....
-
-Vi lever med minnet av dig kvar.
-En människa så snäll.
-När vi går på denna jord.
-Ditt leende finns kvar.
-Bland oss 
-som ensamma kvar.
-
- När livets låga släcks
- för en människa så god.
- Som försvann från denna jord
- med sitt vackra leende.
-
- För när livets låga släcks
- blir livet plötsligt tomt.
- För du lämnade denna jord
- ...med ditt leende....
-
-Jag vet att du är med .
-Att du följer oss på vår stig.
-Att du inte lämnar oss
-i denna ofantliga sorg.
-När livets låga släcks
-för en människa så god.
-
-Som försvann från denna jord,
-med sitt vackra leende.
-För när livets låga släcks
-blir livet plötsligt tomt.
-För du lämnade denna jord
-..med ditt leende...
-Jag vet att du är där
-och leder Ante sakta framåt.
-
-Att du viskar i hans öra.
-Du vet att han klarar det.
-Du sitter där på barnens sängkant.
-Torkar deras tårar.
-
- Stryker de ömt över håret.
- När livets låga släcks 
- för en människa så god.
- Som försvann från denna jord
- med sitt vackra leende.
- För när livets låga släcks
- blir livet plötsligt tomt.
- För du lämnade denna jord
- ...med ditt leende...`
-    }
-  ],
-  showPlaceholder: false
-    },
-
-    stopp: {
-      menuTitle: "Stopp",
-      title: "Stopp",
-      blocks: [
-     {
-      type: "image",
-      src: "assets/covers/Stopp 1200.jpg",
-      size: "small",
-      caption: "Publicerad 11e oktober 2026"
-    },
-    {
-      type: "text",
-      content: `<i>Text - Caroline Nilsson</i>
-      
-      Metal mix:
-      <a href="https://open.spotify.com/track/31c2cCcxJqFiEra118YI0x?si=7a4d78f29ff94ac8" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/Tw2gmhyla5o" target="_blank" rel="noopener noreferrer">YouTube</a>
-      
-      Softer mix:
-      <a href="https://open.spotify.com/track/2PF33ajrPSKFytmcEpurSG?si=c10c46300e7a473e" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/sAetq0e-GGY" target="_blank" rel="noopener noreferrer">YouTube</a>`
-    },
-    {
-      type: "divider"
-    },
-    {
-      type: "text",
-      content: `Stopp.
-Vrid tillbaka tiden.
-
-Alla måsten du är tvungen att ha,.
-Att livet skulle bli en massa krav.
-Inte som när du var barn.
-När livet var enkelt.
-
- Stopp —
- vrid tillbaka tiden.
- Varför hade vi så bråttom
- att bli stora?
- För det var ingen som sa
- hur det var.
- Ingen som sa
- hur det var.
-
-Att smärtan kunde vara så stark.
-Att sorgen kunde kännas
-som om den slets ur bröstet.
-
-Att tårarna aldrig ville ta slut.
-Att  inte våga säga
-hur det var.
-
- Stopp —
- vrid tillbaka tiden.
- Varför hade vi så bråttom
- att bli stora?
- För det var ingen som sa
- hur det var.
- Ingen som sa
- hur det var.
-
-För vad skulle hända
-om du bröt ihop?
-När  du tappar kontrollen
-totalt?
-
-Och gråter som ett barn …
-
-För att någon frågar
-hur du mår.
-
- Stopp —
- vrid tillbaka tiden.
- Varför hade vi så bråttom
- att bli stora?
- För det var ingen som sa
- hur det var.
- Ingen som sa
- hur det /verkligen/ var.
-
-Att sorgen skulle vara
-så brutal.`
-    }
-  ],
-  showPlaceholder: false
-    },
-
-    whenTomorrowComes: {
-      menuTitle: "When Tomorrow Comes",
-      title: "When Tomorrow Comes",
-      blocks: [
-     {
-      type: "image",
-      src: "assets/covers/When Tomorrow Comes 3-stil 1200.jpg",
-      size: "small",
-      caption: "Publicerad 15e oktober 2026"
-    },
-    {
-      type: "text",
-      content: `<i>Text - Caroline Nilsson</i>
-      
-      <a href="https://open.spotify.com/track/1RPhiFUbi2Mc0ywOB2QnVc?si=11a136f385f24ee7" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/TVK-EEy4s4s" target="_blank" rel="noopener noreferrer">YouTube</a>
-
-      80s pop mix:
-      <a href="https://open.spotify.com/track/5vyjXQWRdFcspUzAq2GEWc?si=9c604db3da54427f" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/f5SZQIYTIew" target="_blank" rel="noopener noreferrer">YouTube</a>
-      
-      80s hair metal mix:
-      <a href="https://open.spotify.com/track/5PrYt3yPxtOczsqflvzwk9?si=a44fdbf70d254651" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/KW6CzOAf4Zo" target="_blank" rel="noopener noreferrer">YouTube</a>
-      `
-    },
-    {
-      type: "divider"
-    },
-    {
-      type: "text",
-      content: `I can see your smile in the sun.
-I can hear you call my name in the wind.
-And when it rains, I wonder
-if it’s you who’s crying.
-
- So when tomorrow comes
- without you, my friend,
- I hope you know I’ll make it through the day.
- Even if you’re not here,
- I won’t forget you,
- for all our lovely memories 
- will stay with me.
-
-And even though it hurts,
-I can still smile when a memory comes to mind,
-when I take a walk
-down memory lane.
-
- So when tomorrow comes
- without you, my friend,
- I hope you know I’ll make it through the day.
- Even if you’re not here,
- I won’t forget you,
- for all our lovely memories
- will stay with me.
-
-I remember when Madonna was fat,
-when our children wrote B-F-F in the sand,
-when you got the nickname Jesus
-...
-because I’m walking
-down memory lane.
-
- So when tomorrow comes
- without you, my friend,
- I hope you know I’ll make it through the day.
- Even if you’re not here,
- I won’t forget you,
- for all our lovely memories 
- will stay with me.
-
-When I think of you,
-I smile.
-I remember you so happy,
-always with the biggest smile.
-That was who you were:
-a beautiful woman
-with the biggest heart and smile
-of anyone 
-I have ever known.
-
- So when tomorrow comes
- without you, my friend,
- I hope you know I’ll make it through the day.
- Even if you’re not here,
- I won’t forget you,
- for all our lovely memories 
- will stay with me.
-
-/will stay with me./`
-    }
-  ],
-  showPlaceholder: false
-    },
-
-    barnAvVarTid: {
-      menuTitle: "Barn av vår tid",
-      title: "Barn av vår tid",
-      blocks: [
-     {
-      type: "image",
-      src: "assets/covers/Barn av vår tid 1200.jpg",
-      size: "small",
-      caption: "Publicerad 1e december 2026"
-    },
-    {
-      type: "text",
-      content: `<i>Text - Caroline Nilsson</i>
-      
-      <a href="https://open.spotify.com/track/7wKXWKmissWSOlC6bzmWuE?si=daf5a4ab3cdb4905" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/_jb3tjglbXk" target="_blank" rel="noopener noreferrer">YouTube</a>
-      `
-    },
-    {
-      type: "divider"
-    },
-    {
-      type: "text",
-      content: `2026 och man skulle kunna tro
-att vi kommit längre.
-
-För hur ska vi lära våra barn?
-När vi som vuxna inte kan bete oss bättre?
-För hur ska barn av vår tid
-förstå värdet av…
-att vi alla är lika?
-När vuxna inte kan göra det?
-
- För vi är barn av vår tid.
- Men hur ser du mig?
- Jag är ett barn av vår tid.
-
-Så stopp, stanna upp en stund.
-Hur vill du ha det?
-2026?
-Vill du ha en värld där vi vuxna
-inte kan acceptera varandras olikheter?
-
- För vi är barn av vår tid.
- Men hur ser du mig?
- Jag är ett barn av vår tid.
-
-För jag undrar, hur ser du mig?
-Jag som aldrig känt mig annorlunda.
-Känner sen jag fick veta, ett obehag.
-Gillar ni inte varandra
-för olika religioner, läggning -
-ja då undrar jag: hur ser ni på mig då?
-
- För vi är barn av vår tid.
- Men hur ser du mig?
- Jag är ett barn av vår tid.
-
-För jag är ett barn av vår tid.
-2026  där jag trodde vi kommit längre.
-För jag är som hon skulle sagt:
-"Hon är bara liten och svart, nu går vi."
-Eller som när hon letade efter mig:
-"Har du sett en liten brun sak?"
-
-Men det är okej.
-Det har jag aldrig tagit illa vid mig av.
-
-Nä, det säger jag med glimten i ögat.
-
-Stopp, jag vill stanna tiden.
-Där alla är lika mycket värda.
-Oavsett religion, läggning eller hudfärg.
-Där jag inte känner illamående eller obehag.
-För jag trodde verkligen
-att vi 2026 kommit längre.
-
- För vi är barn av vår tid.
- Men hur ser du mig?
- Jag är ett barn av vår tid.
-
- För vi är barn av vår tid.
- Men hur ser du mig?
- Jag är ett barn av vår tid.
-
-Men hur ser du mig?`
-    }
-  ],
-  showPlaceholder: false
-    },
-    
-    vartTogJulkanslanVagen: {
-      menuTitle: "Vart tog julkänslan vägen?",
-      title: "Vart tog julkänslan vägen?",
-      blocks: [
-     {
-      type: "image",
-      src: "assets/covers/todo.jpg",
-      size: "small",
-      caption: "Publicerad e december 2026"
-    },
-    {
-      type: "text",
-      content: `<i>Text - Caroline Nilsson</i>
-      
-      <a href="here" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="here" target="_blank" rel="noopener noreferrer">YouTube</a>
-`
-    },
-    {
-      type: "divider"
-    },
-    {
-      type: "text",
-      content: `Jag sitter på sängkanten 
-och jag är skör.
-Jag känner hur tårarna är nära. 
-Och tröttheten smyger sig på.
-
-Det brukar vara den bästa tiden på året.
-När julmusiken spelas 
-och alla ljusen glittrar.
-Men jag orkar inte, 
-med pynt och ljusen. 
-Är det så här det ska vara?
-
-Jag som alltid älskat, 
-när ljuset det brinner. 
-Jag som pyntat, skrivit julkort.
-Så länge jag kan minnas. 
-
-Det brukar vara den bästa tiden på året.
-När julmusiken spelas 
-och alla ljusen glittrar.
-Men jag orkar inte, 
-med pynt och ljusen. 
-Är det så här det ska vara?
-
-Det sägs att när man är gammal, 
-ja då bryr man sig inte lika mycket längre.
-Men jag är inte så gammal 
-att jag skulle strunta i det än.
-Men jag känner för varje år 
-vart tog julkänslan vägen? 
-
-Det brukar vara den bästa tiden på året.
-När julmusiken spelas 
-och alla ljusen glittrar.
-Men jag orkar inte, 
-med pynt och ljusen. 
-Är det så här det ska vara?
-
-Jag har gjort plats för mitt tomteland.
-Men även om det är den första december så har inget kommit upp.
-
-Det brukar vara den bästa tiden på året.
-När julmusiken spelas 
-och alla ljusen glittrar.
-Men jag orkar inte, 
-med pynt och ljusen. 
-Är det så här det ska vara?
-
-Jag sitter på min sängkant.
-Med alla minnen. 
-Jag är skör och tårarna de brinner av trötthet.
-Jag som alltid brukade älska julen.
-Känner för varje år 
-att det är inte detsamma längre.`
-    }
-  ],
-  showPlaceholder: false
-    }
-    /*
-    nizze: {
-      menuTitle: "title",
-      title: "title",
-      blocks: [
-     {
-      type: "image",
-      src: "assets/covers/todo.jpg",
-      size: "small",
-      caption: "Publicerad 15e oktober 202"
-    },
-    {
-      type: "text",
-      content: `<i>Text - Caroline Nilsson</i>
-      
-      <a href="here" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="here" target="_blank" rel="noopener noreferrer">YouTube</a>
-`
-    },
-    {
-      type: "divider"
-    },
-    {
-      type: "text",
-      content: ``
-    }
-  ],
-  showPlaceholder: false
-    }
-  */
-    
-  },
+  
 
   other: {
     about: {
