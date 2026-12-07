@@ -435,6 +435,145 @@ Men hur ser du mig?`
   ],
   showPlaceholder: false
     },
+
+    enStjarnaTill: {
+      menuTitle: "En stjärna till",
+      title: "En stjärna till",
+      blocks: [
+     {
+      type: "image",
+        src: "assets/covers/En stjärna till 1200.jpg",
+        size: "small",
+        caption: "Publicerad 7e december 2026"
+      },
+    {
+      type: "text",
+      content: `<i>Text - Caroline Nilsson</i>
+      
+      <a href="https://open.spotify.com/track/7tvwO01g7tpqDQKCw3VEC2?si=ee68fe9e96e04793" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/T8f_6cFfmZA?si=jDjpXq9olb6I7WDU" target="_blank" rel="noopener noreferrer">YouTube</a>
+`
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `Det är snart jul
+och på radion sjungs det om ”All I want for christmas”.
+På tv börjar vi redan i november med julfilm.
+Barnens ögon glittrar av förväntan.
+
+ Men jag vill tända en stjärna till.
+ För de som inte längre finns ibland oss.
+ Och jag vill låta ljuset brinna för de som gått vidare.
+
+Barnen de räknar ner.
+Dagarna tills tomten kommer.
+Det ska bakas pepparkakor.
+Och husen doftar så gott.
+
+ Men jag vill tända en stjärna till.
+ För de som inte längre finns ibland oss.
+ Och jag vill låta ljuset brinna för de som gått vidare.
+
+Jag vill sjunga julsånger
+Till de som ensamma är.
+Jag vill baka julkakor med de som mist sin älskade.
+Jag vill klä granen med barnen som förlorat någon de har kär.
+
+ Men jag vill tända en stjärna till.
+ För de som inte längre finns ibland oss.
+ Och jag vill låta ljuset brinna för de som gått vidare.
+
+Jag vill se glädjen
+även hos de som ensamma är.
+Jag vill att de ska få julen.
+Så som de minns den.
+Innan deras älskade gick bort.
+Jag vill se barnens glädje
+trots att deras mamma inte finns mer.
+
+ Men jag vill tända en stjärna till.
+ För de som inte längre finns ibland oss.
+ Och jag vill låta ljuset brinna för de som gått vidare.
+
+ Men jag vill tända en stjärna till.
+ För de som inte längre finns ibland oss.
+ Och jag vill låta ljuset brinna för de som gått vidare.`
+    }
+  ],
+  showPlaceholder: false
+    },
+
+    oneMoreStar: {
+      menuTitle: "One more star",
+      title: "One more star",
+      blocks: [
+     {
+      type: "image",
+      src: "assets/covers/En stjärna till 1200.jpg",
+      size: "small",
+      caption: "Publicerad 7e december 2026"
+    },
+    {
+      type: "text",
+      content: `<i>Text - Caroline Nilsson</i>
+      
+      <a href="https://open.spotify.com/track/5k33QSAsmn1cmiXWTPN4f4?si=5c57a2e945c14602" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/unFpfCi__x4?si=7BHxHfQbRXI_w4St" target="_blank" rel="noopener noreferrer">YouTube</a>
+`
+    },
+    {
+      type: "divider"
+    },
+    {
+      type: "text",
+      content: `It's nearly Christmas
+And the radio plays “All I Want for Christmas”.
+On TV, the Christmas movies start in November.
+Children's eyes are shining with anticipation.
+
+ But I want to light up one more star.
+ For those who are no longer here with us.
+ Oh, I want to keep the light burning for all those who have passed on.
+
+The children are counting down.
+The days until Santa comes.
+There are gingerbread cookies to bake.
+And the houses smell so sweet.
+
+ But I want to light up one more star.
+ For those who are no longer here with us.
+ Oh, I want to keep the light burning for all those who have passed on.
+
+I want to sing Christmas songs
+For those who are all alone.
+I want to bake Christmas cookies with those who have lost someone they love.
+I want to trim the Christmas tree with children who've lost someone dear.
+
+ But I want to light up one more star.
+ For those who are no longer here with us.
+ Oh, I want to keep the light burning for all those who have passed on.
+
+I want to see the joy
+Even in those who are all alone.
+I want them to have Christmas.
+Just the way they remember.
+Before the one they loved had passed away.
+I want to see the children's joy
+Even though their mother is no longer here.
+
+ But I want to light up one more star.
+ For those who are no longer here with us.
+ And I want to keep the light burning for all those who have passed on.
+
+ But I want to light up one more star.
+ For those who are no longer here with us.
+ And I want to keep the light burning for all those who have passed on.
+`
+    }
+  ],
+  showPlaceholder: false
+    },
     
     vartTogJulkanslanVagen: {
       menuTitle: "Vart tog julkänslan vägen?",
@@ -442,15 +581,15 @@ Men hur ser du mig?`
       blocks: [
      {
       type: "image",
-      src: "assets/covers/todo.jpg",
+      src: "assets/covers/En stjärna till 1200.jpg",
       size: "small",
-      caption: "Publicerad e december 2026"
+      caption: "Publicerad 7e december 2026"
     },
     {
       type: "text",
       content: `<i>Text - Caroline Nilsson</i>
       
-      <a href="here" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="here" target="_blank" rel="noopener noreferrer">YouTube</a>
+      <a href="https://open.spotify.com/track/0qlA0VrTKRCivmf9R4T7DI?si=c6fce401c8314005" target="_blank" rel="noopener noreferrer">Spotify</a> <a href="https://youtu.be/pvKBwDl0ZBc?si=m6XAog88iKSke6vS" target="_blank" rel="noopener noreferrer">YouTube</a>
 `
     },
     {
