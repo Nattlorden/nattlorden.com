@@ -1528,5 +1528,52 @@ Det säger kanske något om både entusiasmen och tidsandan – en period där m
       showPlaceholder: true
     }, 
 
-  }
+  },
+
+  graphite: {
+    about: {
+      menuTitle: "Om",
+      title: "Graphite",
+      blocks: [
+    
+    {
+      type: "text",
+      content: `Det har varit en idé hos mig sedan långt tillbaka i tiden att kunna rendera i 3D men få det att se tecknat ut. Jag började med trådritat med hidden line removal på Atari ST för evigheter sedan, men nu är tekniken mogen för det och utvecklingsstödet lika så för snabbare prototypande/utveckling.
+      
+      Bilden nedan är alltså modellmässigen perfekt kub, sfär och cylinder på ett plan. All avvikelse från detta är enbart visuell och beror på den tecknade renderingen.      `
+    },
+    {
+      type: "image",
+      src: "assets/images/graphite_test.jpg",
+      alt: "Graphite demo run",
+      caption: "Graphite demo run."
+    }
+  ],
+  showPlaceholder: false
+    },
+
+    ar: {
+      menuTitle: "Graphite/AR",
+      title: "AR med Graphite",
+      blocks: [
+    
+    {
+      type: "text",
+      content: `Att testa Graphite med AR borde kunna bli en spännande upplevelse där den tecknade 3D-renderingen möter den verkliga världen. Det ger förhoppningsvis en unik känsla av djup och interaktivitet som är svår att uppnå med traditionella metoder.
+      
+      Att dessutom undersöka AR likt en grävande journalist för att kunna ge en upplevelse någotså nära det som det var en gång. Andra har gett sig på remakes väldigt trogna originalet, jag vill göra en hommage men samtidigt försöka tillföra något nytt. Både sådant som aldrig kom med men som tänkts och mina egna tankar om hur det skulle kunna vara bra om det fungerade.
+      I ett senare skede hoppas jag kunna använda hela motorn för att skapa mer komplexa och interaktiva AR-upplevelser som verkligen utnyttjar Graphites potential - och mina idéer.
+      
+      En liten teaser - som INTE är något Graphite kan göra på egen hand.`
+    },
+    {
+      type: "image",
+      src: "assets/images/ship.png",
+      alt: "AR teaser",
+      caption: "AR teaser."
+    }
+  ],
+  showPlaceholder: false
+    }
+  } 
 };
