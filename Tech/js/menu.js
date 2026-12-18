@@ -1,11 +1,13 @@
 const sectionLabels = {
   sv: {
     hifi: "Tech",
-    gear: "HiFi"
+    gear: "HiFi",
+    graphite: "Graphite"
   },
   en: {
     hifi: "Tech",
-    gear: "HiFi"
+    gear: "HiFi",
+    graphite: "Graphite"
   }
 };
 
@@ -25,6 +27,11 @@ const siteMeta = {
         title: "HiFi",
         tagline: "Hört, haft, drömt och udda",
         headerClass: "header-hifi"
+      },
+      graphite: {
+        title: "Graphite",
+        tagline: "Graphite engine & relaterad innehåll",
+        headerClass: "header-graphite"
       }
     }
   },
@@ -44,6 +51,11 @@ const siteMeta = {
         title: "HiFi",
         tagline: "Hört, haft, drömt och udda",
         headerClass: "header-hifi"
+      },
+      graphite: {
+        title: "Graphite",
+        tagline: "Graphite engine & related content",
+        headerClass: "header-graphite"
       }
     }
   }

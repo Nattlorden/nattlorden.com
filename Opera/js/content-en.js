@@ -193,7 +193,8 @@ Askungen
 Come from Away
 
 <h4>2026-2027</a>
-The Shining (September 6th)`
+The Shining (September 6th)
+Rusalka (December 6th)`
     },
     {
       type: "image",
@@ -291,9 +292,16 @@ Amanda Jenssen – Mejeriet, Lund, 2026-05-16
       Another nameless Ghost - Rockstage Malmöfestivalen 2026-08-14
 
       ...
+      
       Ankor,
-      Self Deception (support till)
+      Self Deception (support to)
       Amaranthe - Mejeriet Lund 2026-10-16
+
+      ...
+
+      Eastern High,
+      Liv Sin (support to)
+      Eleine - Mejeriet Lund 2026-12-05    (Release of "The Water Tastes of Blood" )
 
 
       `,

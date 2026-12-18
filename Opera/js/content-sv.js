@@ -195,6 +195,7 @@ Come from Away
 
 <h4>2026-2027</a>
 The Shining (6:e september)
+Rusalka (6:e december)
 `
     },
     {
@@ -294,11 +295,16 @@ The Shining (6:e september)
       Another nameless Ghost - Rockstage Malmöfestivalen 2026-08-14
 
       ...
+
       Ankor,
       Self Deception (support till)
       Amaranthe - Mejeriet Lund 2026-10-16
 
+      ...
 
+      Eastern High,
+      Liv Sin (support till)
+      Eleine - Mejeriet Lund 2026-12-05    (Release av "The Water Tastes of Blood" )
       `,
       showPlaceholder: true
     },
